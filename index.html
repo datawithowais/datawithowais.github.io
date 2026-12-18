@@ -101,6 +101,22 @@ h2{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
 .metro{--c:var(--metro)} .brt{--c:var(--brt)} .bus{--c:var(--bus)}
 .bus .fig b{color:#a87400}
 
+
+/* services */
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;border-top:6px solid var(--ink)}
+.offer{padding:30px 34px 32px 0;border-bottom:1px solid var(--rule)}
+.offer:nth-child(even){padding-left:34px;padding-right:0;border-left:1px solid var(--rule)}
+.offer h3{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.offer p{margin-top:8px;font-size:17px;color:#34444f}
+.offer .out{margin-top:14px;font-family:var(--sans);font-size:15px;color:var(--slate)}
+.offer .out b{color:var(--ink);font-weight:700}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px}
+.steps li{counter-increment:s;font-size:17px;color:#34444f}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:4px solid var(--brt);font-family:var(--sans);font-weight:800;font-size:17px;color:var(--ink);margin-bottom:12px}
+.steps b{display:block;font-family:var(--sans);font-size:18px;color:var(--ink);margin-bottom:4px}
+.who{margin-top:44px;font-size:17px;color:#34444f;max-width:48em}
+@media (max-width:820px){.offers{grid-template-columns:1fr}.offer,.offer:nth-child(even){padding:26px 0;border-left:0}.steps{grid-template-columns:1fr;gap:24px}}
+
 /* open data */
 .open{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px;padding-top:36px;border-top:1px solid var(--rule)}
 .open h3{font-size:21px;font-weight:700}
@@ -164,6 +180,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
   <div class="wrap">
     <a class="name" href="#">Muhammad Owais</a>
     <nav>
+      <a href="#services">Consulting</a>
       <a href="#studies">Studies</a>
       <a href="#experience">Experience</a>
       <a href="#credentials">Credentials</a>
@@ -181,8 +198,8 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
       <h1>Public transport, measured properly.</h1>
       <p class="intro">I turn timetables, fare and vehicle data into clear answers on service, fleet and ridership. More than eleven years in bus rapid transit and bus operations, now applied to networks around the world.</p>
       <div class="cta">
-        <a class="btn solid" href="mailto:awaisafridi55@gmail.com">Email me</a>
-        <a class="btn line" href="#studies">See the studies</a>
+        <a class="btn solid" href="mailto:awaisafridi55@gmail.com?subject=Call%20request">Book a 20-minute call</a>
+        <a class="btn line" href="#services">How I can help</a>
       </div>
     </div>
 
@@ -214,6 +231,43 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
         <figcaption>Each station is a published study. Select one to jump to it.</figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Consulting</h2>
+    <p class="lede">Four fixed-scope pieces of work for transit operators, city agencies, consultancies and development partners. Each ends in something your team can use the next day.</p>
+    <div class="offers">
+      <div class="offer">
+        <h3>GTFS feed build and check</h3>
+        <p>Turn stop lists, routes and timetables into a valid GTFS feed, or audit an existing one, so your service appears correctly in Google Maps and journey planners.</p>
+        <div class="out"><b>You get</b> a validated feed, an error list with fixes and a short service summary. <b>Typical time</b> 2 to 3 weeks.</div>
+      </div>
+      <div class="offer">
+        <h3>Service performance review</h3>
+        <p>What your timetable actually delivers: buses in service through the day, frequency, scheduled speed, coverage and weekend service, benchmarked against comparable systems.</p>
+        <div class="out"><b>You get</b> a report with charts, findings and the code. <b>Typical time</b> 2 weeks.</div>
+      </div>
+      <div class="offer">
+        <h3>Electric bus readiness check</h3>
+        <p>Test every bus duty in your timetable against battery range and charging time, and see which routes can switch now and what depot power they need.</p>
+        <div class="out"><b>You get</b> duty-by-duty results, scenarios by battery size and a charging summary. <b>Typical time</b> 3 weeks.</div>
+      </div>
+      <div class="offer">
+        <h3>Ridership and KPI dashboards</h3>
+        <p>Dashboards and forecasts built from your fare and vehicle data: ridership, kilometres, punctuality and contract KPIs, with forecasts tested against simple baselines.</p>
+        <div class="out"><b>You get</b> a working dashboard, KPI definitions and a forecast you can trust. <b>Typical time</b> 3 to 4 weeks.</div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>A short call</b>Twenty minutes to understand the question you need answered and the data you already hold.</li>
+      <li><b>A fixed proposal</b>Scope, deliverables, timeline and a fixed price in writing, usually within two working days.</li>
+      <li><b>Delivery and handover</b>Results, method and code handed over, with one review session for your team.</li>
+    </ol>
+    <p class="who">Work is delivered remotely, in English, through Sigmatecs. Your data stays yours and is used only for your project.</p>
+    <div class="cta"><a class="btn solid" href="mailto:awaisafridi55@gmail.com?subject=Call%20request">Book a 20-minute call</a></div>
   </div>
 </section>
 
