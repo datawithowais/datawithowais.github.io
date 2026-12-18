@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
 <title>Muhammad Owais | Transportation Data Scientist: public transport, BRT and metro analytics</title>
-<meta name="description" content="Muhammad Owais, transportation data scientist. Open analyses of metro, BRT and bus networks around the world from public timetable data: fleet, frequency, speed, electric bus feasibility and ridership forecasting.">
+<meta name="description" content="Muhammad Owais, senior data scientist consultant at Sigmatecs, specialising in public transport. Open analyses of metro, BRT and bus networks around the world: fleet, frequency, speed, electric bus feasibility and ridership forecasting.">
 <meta property="og:title" content="Muhammad Owais | Transportation Data Scientist">
 <meta property="og:description" content="Open analyses of metro, BRT and bus networks worldwide from public timetable data, plus ridership forecasting and electric bus feasibility.">
 <meta property="og:type" content="website">
@@ -13,316 +13,343 @@
 <meta property="og:image" content="https://datawithowais.github.io/world-metro-atlas/img/atlas-overview.png">
 <link rel="canonical" href="https://datawithowais.github.io/">
 <meta name="author" content="Muhammad Owais">
-<meta name="keywords" content="transportation data scientist, transit data scientist, public transport analytics, GTFS analysis, BRT, metro, electric bus, ridership forecasting, Muhammad Owais">
+<meta name="keywords" content="transportation data scientist, transit data scientist, public transport analytics, GTFS analysis, BRT, metro, electric bus, ridership forecasting, Sigmatecs, Muhammad Owais">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","jobTitle":"Transportation Data Scientist","description":"Data scientist for public transport and mobility: GTFS timetable analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","email":"mailto:awaisafridi55@gmail.com","alumniOf":"Riphah International University","sameAs":["https://www.linkedin.com/in/muhammad-owais-data-scientist/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","jobTitle":"Senior Data Scientist Consultant","worksFor":{"@type":"Organization","name":"Sigmatecs"},"description":"Data scientist for public transport and mobility: GTFS timetable analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","email":"mailto:awaisafridi55@gmail.com","alumniOf":"Riphah International University","sameAs":["https://www.linkedin.com/in/muhammad-owais-data-scientist/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#ffffff; --soft:#f6f7f9; --ink:#111827; --body:#374151; --muted:#6b7280;
-  --line:#e5e7eb; --accent:#0b4f9c; --accent-soft:#e8f0fa;
-  --max:1080px; --r:10px;
+  --paper:#ffffff; --tint:#f3f6f7; --ink:#13232f; --slate:#52616b; --rule:#dce2e6;
+  --metro:#b8312f; --brt:#127a5a; --bus:#d99a00; --link:#1f4e79;
+  --sans:"Overpass",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
+  --max:1120px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--body);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3,nav,.btn,.fig,.when,.legend,.group-title,dt,footer{font-family:var(--sans)}
 
-/* header */
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
-.brand:hover{text-decoration:none}
-nav a{color:var(--body);font-size:14px;font-weight:500;margin-left:26px}
-nav a:hover{color:var(--accent);text-decoration:none}
+/* top bar */
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.name{font-family:var(--sans);font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+nav a{font-size:15px;font-weight:600;color:var(--slate);text-decoration:none;margin-left:28px}
+nav a:hover{color:var(--ink)}
 
 /* hero */
-.hero{padding:84px 0 64px;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h1{font-size:46px;line-height:1.12;letter-spacing:-.025em;color:var(--ink);font-weight:700;max-width:760px}
-.lead{font-size:19px;color:var(--body);max-width:700px;margin-top:20px}
-.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--accent)}
-.btn.primary{background:var(--accent);color:#fff}
-.btn.ghost{color:var(--accent);background:#fff}
-.btn:hover{text-decoration:none;opacity:.92}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border:1px solid var(--line);border-radius:var(--r)}
-.facts div{padding:18px 20px;border-left:1px solid var(--line)}
-.facts div:first-child{border-left:0}
-.facts b{display:block;font-size:22px;color:var(--ink);letter-spacing:-.01em}
-.facts span{font-size:13.5px;color:var(--muted)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:56px}
+.role{font-family:var(--sans);font-size:17px;font-weight:600;color:var(--slate)}
+.role b{color:var(--ink);font-weight:700}
+h1{font-size:52px;line-height:1.06;font-weight:800;letter-spacing:-.03em;margin-top:14px;max-width:12ch}
+.intro{font-size:19px;color:#2c3c47;margin-top:22px;max-width:34em}
+.cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 22px 11px;border-radius:4px;text-decoration:none;border:2px solid var(--ink)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.line{color:var(--ink)}
+.btn:hover{background:var(--link);border-color:var(--link);color:#fff}
+
+/* map */
+.map figure{margin:0}
+.map svg{width:100%;height:auto;display:block;overflow:visible}
+.map .ln{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.map .st circle{fill:#fff;stroke-width:4;transition:r .15s}
+.map .st text{font-family:var(--sans);font-size:14px;font-weight:600;fill:var(--ink)}
+.map .st:hover circle,.map .st:focus-visible circle{r:11}
+.map .st:hover text{fill:var(--link);text-decoration:underline}
+.map .st:focus-visible{outline:none}
+.map .x rect{fill:#fff;stroke:var(--ink);stroke-width:3}
+.map .x text{font-family:var(--sans);font-size:13px;font-weight:800;fill:var(--ink)}
+.legend{display:flex;gap:26px;flex-wrap:wrap;font-size:14px;color:var(--slate);margin-top:18px;padding-left:4px}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+.legend i{display:inline-block;width:26px;height:6px;border-radius:3px}
+figcaption{font-family:var(--sans);font-size:14px;color:var(--slate);margin-top:6px;padding-left:4px}
+@media (prefers-reduced-motion:no-preference){
+  .map .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s cubic-bezier(.5,0,.2,1) forwards}
+  .map .ln.b{animation-delay:.25s}.map .ln.c{animation-delay:.5s}
+  .map .st,.map .x{opacity:0;animation:pop .4s ease-out forwards;animation-delay:1.25s}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pop{to{opacity:1}}
+}
 
 /* sections */
-section{padding:72px 0;border-bottom:1px solid var(--line)}
-section.alt{background:var(--soft)}
-h2{font-size:28px;letter-spacing:-.02em;color:var(--ink);font-weight:700}
-.sub{color:var(--muted);margin-top:8px;max-width:680px}
-.head{margin-bottom:36px}
+.band{padding:84px 0}
+.band.tint{background:var(--tint)}
+h2{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.lede{color:var(--slate);margin-top:10px;max-width:38em}
 
 /* studies */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;color:inherit;transition:border-color .15s,box-shadow .15s}
-.card:hover{text-decoration:none;border-color:#c7d2e0;box-shadow:0 6px 18px rgba(17,24,39,.06)}
-.card .img{aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.card img{width:100%;height:100%;object-fit:contain;padding:8px}
-.card .txt{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:17px;line-height:1.35;color:var(--ink);font-weight:600}
-.card p{font-size:14.5px;margin-top:8px;color:var(--body);flex:1}
-.tags{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
-.tags span{font-size:12px;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:20px;font-weight:500}
-.card.wide{grid-column:span 3;flex-direction:row}
-.card.wide .img{flex:1.25;aspect-ratio:auto;min-height:290px;border-bottom:0;border-right:1px solid var(--line)}
-.card.wide .txt{flex:1;padding:30px 32px;justify-content:center}
-.card.wide h3{font-size:22px}
-.card.wide p{flex:0;font-size:15.5px}
+.group{margin-top:56px}
+.group-title{display:flex;align-items:center;gap:14px;font-size:20px;font-weight:700}
+.group-title i{width:44px;height:8px;border-radius:4px;display:inline-block}
+.stops{list-style:none;margin-top:12px;position:relative}
+.stops::before{content:"";position:absolute;left:10px;top:26px;bottom:26px;width:6px;border-radius:3px;background:var(--c)}
+.stop{display:grid;grid-template-columns:26px 1fr 190px 210px;gap:28px;align-items:center;padding:24px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit;position:relative}
+.stops li:last-child .stop{border-bottom:0}
+.dot{width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--c);position:relative;z-index:1}
+.stop h3{font-size:21px;font-weight:700;line-height:1.3;color:var(--ink)}
+.stop p{font-size:16.5px;color:#34444f;margin-top:6px;max-width:36em}
+.stop:hover h3{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.fig b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--c)}
+.fig span{display:block;font-size:14px;color:var(--slate);margin-top:6px;line-height:1.35}
+.thumb{background:#fff;border:1px solid var(--rule);border-radius:4px;aspect-ratio:16/10;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:contain;padding:6px;display:block}
+.metro{--c:var(--metro)} .brt{--c:var(--brt)} .bus{--c:var(--bus)}
+.bus .fig b{color:#a87400}
 
 /* open data */
-.links{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
-.panel h3{font-size:17px;color:var(--ink);font-weight:600}
-.panel p{font-size:14.5px;margin:6px 0 12px}
+.open{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px;padding-top:36px;border-top:1px solid var(--rule)}
+.open h3{font-size:21px;font-weight:700}
+.open p{margin-top:6px;color:#34444f}
+.open a{font-family:var(--sans);font-weight:700;font-size:16px}
 
 /* experience */
-.role{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
-.role:first-of-type{border-top:0;padding-top:0}
-.when{font-size:14px;color:var(--muted);font-weight:500}
-.role h3{font-size:18px;color:var(--ink);font-weight:600}
-.org{font-size:14.5px;color:var(--muted);margin-top:2px}
-.role ul{margin:12px 0 0 18px}
-.role li{margin-top:6px;font-size:15px}
+.timeline{margin-top:40px;border-left:6px solid var(--ink);border-radius:3px;padding-left:34px}
+.job{position:relative;padding-bottom:38px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-49px;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.job.now::before{background:var(--ink)}
+.when{font-size:15px;font-weight:600;color:var(--slate)}
+.job h3{font-size:22px;font-weight:800;margin-top:2px;letter-spacing:-.01em}
+.org{font-family:var(--sans);font-size:16px;color:var(--slate);font-weight:600}
+.job ul{margin:12px 0 0 20px;max-width:44em}
+.job li{margin-top:6px;font-size:17px}
 
-/* about / skills */
-.two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
-.two p{margin-top:14px}
-dl{display:grid;grid-template-columns:130px 1fr;gap:10px 16px;font-size:15px}
-dt{color:var(--muted)}
-dd{color:var(--ink)}
+/* credentials */
+.cred{display:grid;grid-template-columns:1.1fr 1fr;gap:64px}
+.cred p{margin-top:16px;max-width:34em}
+dl{display:grid;grid-template-columns:140px 1fr;gap:16px 20px;margin-top:8px}
+dt{font-size:15px;font-weight:700;color:var(--slate);padding-top:2px}
+dd{font-size:17px}
 
 /* contact */
-.contact{text-align:center}
-.contact .sub{margin:10px auto 26px}
-.contact .actions{justify-content:center}
-footer{padding:28px 0;font-size:13.5px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:var(--muted);margin-left:18px}
+.contact h2{font-size:44px;max-width:16ch}
+.mail{display:inline-block;margin-top:26px;font-family:var(--sans);font-weight:800;font-size:30px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--brt);padding-bottom:2px}
+.mail:hover{color:var(--link);border-color:var(--link)}
+.elsewhere{margin-top:24px;font-family:var(--sans);font-size:16px;font-weight:600}
+.elsewhere a{margin-right:26px}
+footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(--slate)}
 
-@media (max-width:900px){
-  h1{font-size:36px}
-  .grid{grid-template-columns:1fr 1fr}
-  .card.wide{grid-column:span 2;flex-direction:column}
-  .card.wide .img{border-right:0;border-bottom:1px solid var(--line);min-height:0;aspect-ratio:16/9}
-  .two{grid-template-columns:1fr}
-  .facts{grid-template-columns:1fr 1fr}
-  .facts div:nth-child(3){border-left:0}
-  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  h1{max-width:16ch}
+  .stop{grid-template-columns:26px 1fr 150px;gap:20px}
+  .thumb{display:none}
+  .cred,.open{grid-template-columns:1fr;gap:36px}
 }
-@media (max-width:640px){
+@media (max-width:620px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
   nav{display:none}
-  .hero{padding:56px 0 48px}
-  h1{font-size:30px}
-  .lead{font-size:17px}
-  .grid,.links{grid-template-columns:1fr}
-  .card.wide{grid-column:span 1}
-  .role{grid-template-columns:1fr;gap:6px}
-  section{padding:56px 0}
+  h1{font-size:38px}
+  h2{font-size:28px}
+  .contact h2{font-size:32px}
+  .mail{font-size:21px}
+  .band{padding:60px 0}
+  .stop{grid-template-columns:26px 1fr;gap:18px}
+  .fig{grid-column:2}
+  .fig b{font-size:28px}
+  dl{grid-template-columns:1fr;gap:4px}
+  dd{margin-bottom:12px}
 }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top">Muhammad Owais</a>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#">Muhammad Owais</a>
     <nav>
       <a href="#studies">Studies</a>
-      <a href="#data">Open data</a>
       <a href="#experience">Experience</a>
-      <a href="#about">About</a>
+      <a href="#credentials">Credentials</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main>
 
-<div class="hero">
+<section class="hero">
   <div class="wrap">
-    <div class="eyebrow">Transportation Data Scientist</div>
-    <h1>I turn public transport data into decisions on service, fleet and ridership.</h1>
-    <p class="lead">More than eleven years inside bus rapid transit and bus operations, now applied to open timetable data from metro, BRT and bus networks around the world.</p>
-    <div class="actions">
-      <a class="btn primary" href="#studies">View the studies</a>
-      <a class="btn ghost" href="mailto:awaisafridi55@gmail.com">Email me</a>
+    <div>
+      <p class="role"><b>Senior Data Scientist Consultant</b> at Sigmatecs</p>
+      <h1>Public transport, measured properly.</h1>
+      <p class="intro">I turn timetables, fare and vehicle data into clear answers on service, fleet and ridership. More than eleven years in bus rapid transit and bus operations, now applied to networks around the world.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:awaisafridi55@gmail.com">Email me</a>
+        <a class="btn line" href="#studies">See the studies</a>
+      </div>
     </div>
-    <div class="facts">
-      <div><b>11+ years</b><span>in public transport operations data</span></div>
-      <div><b>60+ networks</b><span>analysed from open GTFS feeds</span></div>
-      <div><b>MS Data Science</b><span>Riphah International University, 2026</span></div>
-      <div><b>Remote</b><span>also open to KSA and UAE</span></div>
-    </div>
-  </div>
-</div>
 
-<section id="studies">
-  <div class="wrap">
-    <div class="head">
-      <h2>Studies</h2>
-      <p class="sub">Independent analyses built only from public data. Each report shows the method, the numbers and the code.</p>
-    </div>
-    <div class="grid">
+    <div class="map">
+      <figure>
+        <svg viewBox="0 0 560 420" role="img" aria-labelledby="maptitle">
+          <title id="maptitle">Network map of the studies: a metro line, a bus rapid transit line and a bus and demand line meeting at open GTFS data</title>
+          <path class="ln a" pathLength="1" stroke="var(--metro)" d="M30 210 H530"/>
+          <path class="ln b" pathLength="1" stroke="var(--brt)" d="M90 400 L470 20"/>
+          <path class="ln c" pathLength="1" stroke="var(--bus)" d="M280 400 V30"/>
 
-      <a class="card wide" href="https://datawithowais.github.io/world-metro-atlas/">
-        <div class="img"><img src="https://datawithowais.github.io/world-metro-atlas/img/atlas-overview.png" alt="Route length of the largest metro systems in the World Metro Atlas" loading="lazy"></div>
-        <div class="txt">
-          <h3>World Metro Atlas: 55 cities compared</h3>
-          <p>Metro and urban rail from Paris, New York and Tokyo to Santiago, Cairo and Bangkok, measured one way from their open timetables: lines, stations, peak trains per hour, service hours and speed, with a page for every city.</p>
-          <div class="tags"><span>GTFS</span><span>Metro</span><span>55 cities</span></div>
+          <a class="st" href="#s-dubai"><circle cx="120" cy="210" r="9" stroke="var(--metro)"/><text x="120" y="190" text-anchor="middle">Dubai</text></a>
+          <a class="st" href="#s-atlas"><circle cx="440" cy="210" r="9" stroke="var(--metro)"/><text x="440" y="190" text-anchor="middle">World Metro Atlas</text></a>
+
+          <a class="st" href="#s-brt3"><circle cx="170" cy="320" r="9" stroke="var(--brt)"/><text x="186" y="334">Bogotá, Rio</text><text x="186" y="352">and Brisbane</text></a>
+          <a class="st" href="#s-bogota"><circle cx="360" cy="130" r="9" stroke="var(--brt)"/><text x="376" y="135">Bogotá TransMilenio</text></a>
+          <a class="st" href="#s-ebus"><circle cx="420" cy="70" r="9" stroke="var(--brt)"/><text x="436" y="75">Electric bus test</text></a>
+
+          <a class="st" href="#s-pk"><circle cx="280" cy="80" r="9" stroke="var(--bus)"/><text x="264" y="78" text-anchor="end">Karachi, Peshawar</text><text x="264" y="96" text-anchor="end">and Islamabad</text></a>
+          <a class="st" href="#s-chicago"><circle cx="280" cy="340" r="9" stroke="var(--bus)"/><text x="296" y="345">Chicago ridership</text></a>
+
+          <g class="x"><rect x="252" y="198" width="56" height="24" rx="12"/><text x="280" y="215" text-anchor="middle">GTFS</text></g>
+        </svg>
+        <div class="legend">
+          <span><i style="background:var(--metro)"></i>Metro and rail</span>
+          <span><i style="background:var(--brt)"></i>Bus rapid transit</span>
+          <span><i style="background:var(--bus)"></i>Bus networks and demand</span>
         </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html">
-        <div class="img"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/charts/vehicles_in_service.png" alt="Buses in service through the day in Bogotá" loading="lazy"></div>
-        <div class="txt">
-          <h3>Bogotá TransMilenio: what the timetable says</h3>
-          <p>Fleet in use through the day, frequency, scheduled speed and busiest stations, plus 24 data errors to fix in the feed.</p>
-          <div class="tags"><span>BRT</span><span>GTFS</span></div>
-        </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/">
-        <div class="img"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/charts/scenarios.png" alt="Share of bus duties feasible by battery range" loading="lazy"></div>
-        <div class="txt">
-          <h3>Can a BRT fleet go electric on today's timetable?</h3>
-          <p>About 2,300 bus duties tested against battery range: 94% work with 250 km usable range on overnight charging, 53% with 200 km.</p>
-          <div class="tags"><span>Electric buses</span><span>Simulation</span></div>
-        </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html">
-        <div class="img"><img src="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/charts/buses_in_service_by_city.png" alt="Buses in service by city" loading="lazy"></div>
-        <div class="txt">
-          <h3>BRT compared: Bogotá, Rio de Janeiro, Brisbane</h3>
-          <p>One method, three systems: fleet peaks, scheduled speed, station loads and weekend service.</p>
-          <div class="tags"><span>BRT</span><span>Benchmarking</span></div>
-        </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html">
-        <div class="img"><img src="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/charts/bus_corridors_map.png" alt="Busiest bus corridors in Dubai" loading="lazy"></div>
-        <div class="txt">
-          <h3>Dubai metro, tram and bus</h3>
-          <p>Evening peak fleet, feeder bus frequency, weekend service, the busiest bus corridors and bus access to metro stations.</p>
-          <div class="tags"><span>Metro</span><span>Bus network</span></div>
-        </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html">
-        <div class="img"><img src="https://datawithowais.github.io/cta-bus-ridership-forecast/output/charts/backtest_all_routes.png" alt="Forecast against actual bus ridership in Chicago" loading="lazy"></div>
-        <div class="txt">
-          <h3>Chicago bus ridership forecast</h3>
-          <p>Daily ridership by route. A calendar model cuts error to 5.8%, against 7.9% to 10.9% for simple rules, and the report shows where it fails.</p>
-          <div class="tags"><span>Forecasting</span><span>Machine learning</span></div>
-        </div>
-      </a>
-
-      <a class="card" href="https://datawithowais.github.io/pakistan-transit-open-data/">
-        <div class="img"><img src="https://datawithowais.github.io/pakistan-transit-open-data/img/map_karachi.png" alt="Bus routes and walking coverage in Karachi" loading="lazy"></div>
-        <div class="txt">
-          <h3>Karachi, Peshawar BRT and Islamabad CDA Metro</h3>
-          <p>Route coverage, people within walking distance of a stop, stop spacing and frequency for three cities.</p>
-          <div class="tags"><span>Accessibility</span><span>Maps</span></div>
-        </div>
-      </a>
-
+        <figcaption>Each station is a published study. Select one to jump to it.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section id="data" class="alt">
+<section class="band tint" id="studies">
   <div class="wrap">
-    <div class="head">
-      <h2>Open data and code</h2>
-      <p class="sub">The tables and notebooks behind the studies are published for anyone to reuse.</p>
-    </div>
-    <div class="links">
-      <div class="panel">
-        <h3>Kaggle</h3>
-        <p>16 public datasets of scheduled service, and a notebook for each of 11 cities that charts frequency, service hours and coverage.</p>
-        <a href="https://www.kaggle.com/awaisakhan">kaggle.com/awaisakhan</a>
-      </div>
-      <div class="panel">
-        <h3>GitHub</h3>
-        <p>Full code for every study, from raw GTFS feed to report, so each number can be checked and rebuilt.</p>
-        <a href="https://github.com/datawithowais">github.com/datawithowais</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <h2>Studies</h2>
+    <p class="lede">Built only from public data, with the method, the numbers and the code open for anyone to check.</p>
 
-<section id="experience">
-  <div class="wrap">
-    <div class="head">
-      <h2>Experience</h2>
+    <div class="group metro">
+      <div class="group-title"><i style="background:var(--metro)"></i>Metro and rail</div>
+      <ul class="stops">
+        <li><a class="stop" id="s-atlas" href="https://datawithowais.github.io/world-metro-atlas/">
+          <span class="dot"></span>
+          <div><h3>World Metro Atlas</h3><p>Metro and urban rail from Paris, New York and Tokyo to Santiago, Cairo and Bangkok, measured one way: lines, stations, peak trains per hour, service hours and speed.</p></div>
+          <div class="fig"><b>55</b><span>cities compared on one method</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/world-metro-atlas/img/atlas-overview.png" alt="" loading="lazy"></div>
+        </a></li>
+        <li><a class="stop" id="s-dubai" href="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html">
+          <span class="dot"></span>
+          <div><h3>Dubai metro, tram and bus</h3><p>Evening peak fleet, feeder bus frequency, weekend service, the busiest bus corridors and bus access to metro stations.</p></div>
+          <div class="fig"><b>12,308</b><span>bus trips on a weekday, across 182 routes</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/charts/bus_corridors_map.png" alt="" loading="lazy"></div>
+        </a></li>
+      </ul>
     </div>
 
-    <div class="role">
-      <div class="when">2015 – present</div>
+    <div class="group brt">
+      <div class="group-title"><i style="background:var(--brt)"></i>Bus rapid transit</div>
+      <ul class="stops">
+        <li><a class="stop" id="s-bogota" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html">
+          <span class="dot"></span>
+          <div><h3>Bogotá TransMilenio: what the timetable says</h3><p>Fleet in use through the day, frequency, scheduled speed and the busiest stations of one of the world's largest BRT systems.</p></div>
+          <div class="fig"><b>24</b><span>errors found in the published feed</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/charts/vehicles_in_service.png" alt="" loading="lazy"></div>
+        </a></li>
+        <li><a class="stop" id="s-ebus" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/">
+          <span class="dot"></span>
+          <div><h3>Can a BRT fleet go electric on today's timetable?</h3><p>About 2,300 bus duties tested against battery range. With 200 km of usable range the figure falls to 53%; depot power is the critical path.</p></div>
+          <div class="fig"><b>94%</b><span>of duties work at 250 km range on overnight charging</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/charts/scenarios.png" alt="" loading="lazy"></div>
+        </a></li>
+        <li><a class="stop" id="s-brt3" href="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html">
+          <span class="dot"></span>
+          <div><h3>Bogotá, Rio de Janeiro and Brisbane compared</h3><p>One method, three systems: fleet peaks, scheduled speed, station loads and weekend service.</p></div>
+          <div class="fig"><b>328 km</b><span>a day per Rio bus, against 233 km in Bogotá</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/charts/buses_in_service_by_city.png" alt="" loading="lazy"></div>
+        </a></li>
+      </ul>
+    </div>
+
+    <div class="group bus">
+      <div class="group-title"><i style="background:var(--bus)"></i>Bus networks and demand</div>
+      <ul class="stops">
+        <li><a class="stop" id="s-pk" href="https://datawithowais.github.io/pakistan-transit-open-data/">
+          <span class="dot"></span>
+          <div><h3>Karachi, Peshawar BRT and Islamabad CDA Metro</h3><p>Route coverage, people within walking distance of a stop, stop spacing and frequency for three cities.</p></div>
+          <div class="fig"><b>26.5%</b><span>of Karachi lives within 500 m of a route</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/pakistan-transit-open-data/img/map_karachi.png" alt="" loading="lazy"></div>
+        </a></li>
+        <li><a class="stop" id="s-chicago" href="https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html">
+          <span class="dot"></span>
+          <div><h3>Chicago bus ridership forecast</h3><p>Daily ridership by route. Simple rules miss by 7.9% to 10.9%; the calendar model does better, and the report shows where it fails: holidays and snow.</p></div>
+          <div class="fig"><b>5.8%</b><span>forecast error across all routes</span></div>
+          <div class="thumb"><img src="https://datawithowais.github.io/cta-bus-ridership-forecast/output/charts/backtest_all_routes.png" alt="" loading="lazy"></div>
+        </a></li>
+      </ul>
+    </div>
+
+    <div class="open">
       <div>
+        <h3>Datasets and notebooks</h3>
+        <p>16 public datasets of scheduled service, and a notebook for each of 11 cities.</p>
+        <a href="https://www.kaggle.com/awaisakhan">Kaggle profile</a>
+      </div>
+      <div>
+        <h3>Code</h3>
+        <p>Every study can be rebuilt from the raw feed, so each number can be checked.</p>
+        <a href="https://github.com/datawithowais">GitHub profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="job now">
+        <div class="when">2018 to present</div>
+        <h3>Senior Data Scientist Consultant</h3>
+        <div class="org">Sigmatecs</div>
+        <ul>
+          <li>Transport and mobility analytics for operators and planners: timetable analysis, fleet and service performance, electric bus feasibility.</li>
+          <li>Demand and ridership forecasting with machine learning, validated against simple baselines.</li>
+          <li>Dashboards and KPI frameworks that management teams use to run operations.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="when">2015 to present</div>
         <h3>Senior Data Analyst, Public Transport</h3>
-        <div class="org">Public transport authority · bus rapid transit and bus network</div>
+        <div class="org">Public transport authority, bus rapid transit and bus network</div>
         <ul>
-          <li>Ridership, fleet and service performance reporting from fare collection (AFC) and vehicle location (AVL) data.</li>
-          <li>Field monitoring and inspection reporting systems used to track service quality across stations and routes.</li>
+          <li>Ridership, fleet and service performance reporting from fare collection and vehicle location data.</li>
+          <li>Field monitoring and inspection reporting used to track service quality across stations and routes.</li>
           <li>Schedule and fleet analysis, including route planning for electric buses.</li>
-          <li>Data checks for intelligent transport systems: fare validators, on-board units and passenger information.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="role">
-      <div class="when">2018 – 2026</div>
-      <div>
-        <h3>Independent Data Consultant</h3>
-        <div class="org">Sigmatecs · part-time</div>
-        <ul>
-          <li>Forecasting models, dashboards and KPI design for small businesses.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="about" class="alt">
-  <div class="wrap two">
+<section class="band tint" id="credentials">
+  <div class="wrap cred">
     <div>
-      <h2>About</h2>
-      <p>I am a data scientist who has spent his career in public transport. I know what an operations team needs from data: clear numbers on service delivered, fleet in use and passengers carried, and the reasons behind them.</p>
-      <p>My open studies apply that view to networks around the world, using the timetables that agencies publish. The aim is always the same: a result an operator or planner can act on.</p>
+      <h2>How I work</h2>
+      <p>Operations teams need plain numbers on service delivered, fleet in use and passengers carried, and the reasons behind them. I start from the question a manager has to answer, use the data the agency already holds, and show the method so the result can be trusted.</p>
+      <p>Available for transit data roles and consulting projects, remote or in Saudi Arabia and the UAE.</p>
     </div>
-    <div>
-      <dl>
-        <dt>Education</dt><dd>MS Data Science, Riphah International University (2026)<br>BSc Chemical Engineering, University of Gujrat (2013)</dd>
-        <dt>Certifications</dt><dd>Microsoft Power BI, Microsoft Azure AI, Google Data Analytics, Google Business Intelligence</dd>
-        <dt>Tools</dt><dd>Python (pandas, scikit-learn, LightGBM), SQL, GeoPandas, Power BI</dd>
-        <dt>Methods</dt><dd>GTFS analysis, forecasting, simulation, accessibility mapping</dd>
-        <dt>Languages</dt><dd>English, Urdu, Punjabi</dd>
-      </dl>
-    </div>
+    <dl>
+      <dt>Education</dt><dd>MS Data Science, Riphah International University, 2026</dd>
+      <dt>Certifications</dt><dd>Microsoft Power BI, Microsoft Azure AI, Google Data Analytics, Google Business Intelligence</dd>
+      <dt>Tools</dt><dd>Python (pandas, scikit-learn, LightGBM), SQL, GeoPandas, Power BI</dd>
+      <dt>Methods</dt><dd>GTFS analysis, forecasting, simulation, accessibility mapping</dd>
+      <dt>Languages</dt><dd>English, Urdu, Punjabi</dd>
+    </dl>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section class="band contact" id="contact">
   <div class="wrap">
-    <h2>Work with me</h2>
-    <p class="sub">Open to transit data roles and projects, remote or in KSA and the UAE. A short email with some context is the fastest way to reach me.</p>
-    <div class="actions">
-      <a class="btn primary" href="mailto:awaisafridi55@gmail.com">awaisafridi55@gmail.com</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">LinkedIn</a>
+    <h2>Have a network to measure? Let's talk.</h2>
+    <a class="mail" href="mailto:awaisafridi55@gmail.com">awaisafridi55@gmail.com</a>
+    <div class="elsewhere">
+      <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">LinkedIn</a>
+      <a href="https://github.com/datawithowais">GitHub</a>
+      <a href="https://www.kaggle.com/awaisakhan">Kaggle</a>
     </div>
   </div>
 </section>
@@ -330,10 +357,7 @@ footer a{color:var(--muted);margin-left:18px}
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© 2026 Muhammad Owais</span>
-    <span><a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">LinkedIn</a><a href="https://github.com/datawithowais">GitHub</a><a href="https://www.kaggle.com/awaisakhan">Kaggle</a></span>
-  </div>
+  <div class="wrap">© 2026 Muhammad Owais</div>
 </footer>
 
 </body>
