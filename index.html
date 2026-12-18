@@ -1,2615 +1,340 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#0a0e1a" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
 <title>Muhammad Owais | Transportation Data Scientist: public transport, BRT and metro analytics</title>
-<meta name="description" content="Muhammad Owais, transportation data scientist. Open analyses of metro, BRT and bus networks around the world from public timetable data: fleet, frequency, speed, electric bus feasibility and ridership forecasting." />
-
-<meta property="og:title" content="Muhammad Owais | Transportation Data Scientist" />
-<meta property="og:description" content="Open analyses of metro, BRT and bus networks worldwide from public timetable data, plus ridership forecasting and electric bus feasibility." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://datawithowais.github.io/" />
-<link rel="canonical" href="https://datawithowais.github.io/" />
-<meta name="author" content="Muhammad Owais" />
-<meta name="keywords" content="transportation data scientist, transit data scientist, public transport analytics, GTFS analysis, BRT, metro, electric bus, ridership forecasting, Muhammad Owais" />
+<meta name="description" content="Muhammad Owais, transportation data scientist. Open analyses of metro, BRT and bus networks around the world from public timetable data: fleet, frequency, speed, electric bus feasibility and ridership forecasting.">
+<meta property="og:title" content="Muhammad Owais | Transportation Data Scientist">
+<meta property="og:description" content="Open analyses of metro, BRT and bus networks worldwide from public timetable data, plus ridership forecasting and electric bus feasibility.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://datawithowais.github.io/">
+<meta property="og:image" content="https://datawithowais.github.io/world-metro-atlas/img/atlas-overview.png">
+<link rel="canonical" href="https://datawithowais.github.io/">
+<meta name="author" content="Muhammad Owais">
+<meta name="keywords" content="transportation data scientist, transit data scientist, public transport analytics, GTFS analysis, BRT, metro, electric bus, ridership forecasting, Muhammad Owais">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","jobTitle":"Transportation Data Scientist","description":"Data scientist for public transport and mobility: GTFS timetable analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","sameAs":["https://www.linkedin.com/in/muhammad-owais-data-scientist/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","jobTitle":"Transportation Data Scientist","description":"Data scientist for public transport and mobility: GTFS timetable analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","email":"mailto:awaisafridi55@gmail.com","alumniOf":"Riphah International University","sameAs":["https://www.linkedin.com/in/muhammad-owais-data-scientist/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
 </script>
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* ================================================================
-   TOKENS
-   ================================================================ */
-:root {
-  --bg: #0a0e1a;
-  --bg-elev: #0e1323;
-  --bg-card: #131a2c;
-  --bg-card-hover: #172138;
-  --line: rgba(255, 255, 255, 0.075);
-  --line-strong: rgba(255, 255, 255, 0.16);
-  --text: #eef1f7;
-  --text-dim: #a8b0c2;
-  --text-mute: #6b7690;
-  --accent: #e8b765;          /* primary — transit amber */
-  --accent-deep: #c9953f;
-  --accent-glow: rgba(232, 183, 101, 0.18);
-  --accent-2: #7dd3c0;         /* secondary — muted teal */
-  --accent-2-glow: rgba(125, 211, 192, 0.12);
-  --mint: #6cc9a8;
-  --radius: 14px;
-  --radius-lg: 22px;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+:root{
+  --bg:#ffffff; --soft:#f6f7f9; --ink:#111827; --body:#374151; --muted:#6b7280;
+  --line:#e5e7eb; --accent:#0b4f9c; --accent-soft:#e8f0fa;
+  --max:1080px; --r:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--body);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 
-  --font-display: 'Fraunces', 'Times New Roman', serif;
-  --font-body: 'Geist', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:700;color:var(--ink);font-size:16px;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav a{color:var(--body);font-size:14px;font-weight:500;margin-left:26px}
+nav a:hover{color:var(--accent);text-decoration:none}
 
-  --container: 1200px;
-  --pad-x: clamp(20px, 3.5vw, 48px);
-}
+/* hero */
+.hero{padding:84px 0 64px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-size:46px;line-height:1.12;letter-spacing:-.025em;color:var(--ink);font-weight:700;max-width:760px}
+.lead{font-size:19px;color:var(--body);max-width:700px;margin-top:20px}
+.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{color:var(--accent);background:#fff}
+.btn:hover{text-decoration:none;opacity:.92}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border:1px solid var(--line);border-radius:var(--r)}
+.facts div{padding:18px 20px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-size:22px;color:var(--ink);letter-spacing:-.01em}
+.facts span{font-size:13.5px;color:var(--muted)}
 
-/* ================================================================
-   RESET + BASE
-   ================================================================ */
-*,*::before,*::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font-body);
-  font-weight: 400;
-  line-height: 1.55;
-  overflow-x: hidden;
-  min-height: 100vh;
-}
-img { max-width: 100%; display: block; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
-::selection { background: var(--accent); color: var(--bg); }
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--soft)}
+h2{font-size:28px;letter-spacing:-.02em;color:var(--ink);font-weight:700}
+.sub{color:var(--muted);margin-top:8px;max-width:680px}
+.head{margin-bottom:36px}
 
-/* Grain */
-body::before {
-  content: '';
-  position: fixed; inset: 0; z-index: 999;
-  pointer-events: none; opacity: 0.03;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  mix-blend-mode: overlay;
-}
+/* studies */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;color:inherit;transition:border-color .15s,box-shadow .15s}
+.card:hover{text-decoration:none;border-color:#c7d2e0;box-shadow:0 6px 18px rgba(17,24,39,.06)}
+.card .img{aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:contain;padding:8px}
+.card .txt{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:17px;line-height:1.35;color:var(--ink);font-weight:600}
+.card p{font-size:14.5px;margin-top:8px;color:var(--body);flex:1}
+.tags{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:12px;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:20px;font-weight:500}
+.card.wide{grid-column:span 3;flex-direction:row}
+.card.wide .img{flex:1.25;aspect-ratio:auto;min-height:290px;border-bottom:0;border-right:1px solid var(--line)}
+.card.wide .txt{flex:1;padding:30px 32px;justify-content:center}
+.card.wide h3{font-size:22px}
+.card.wide p{flex:0;font-size:15.5px}
 
-/* Cursor spotlight */
-body::after {
-  content: '';
-  position: fixed; inset: 0; z-index: 0;
-  pointer-events: none;
-  background: radial-gradient(700px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(232, 183, 101, 0.055),
-    transparent 55%);
-  transition: background 0.15s;
-}
+/* open data */
+.links{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.panel h3{font-size:17px;color:var(--ink);font-weight:600}
+.panel p{font-size:14.5px;margin:6px 0 12px}
 
-/* ================================================================
-   UTILITIES
-   ================================================================ */
-.container {
-  max-width: var(--container);
-  margin: 0 auto;
-  padding-left: var(--pad-x);
-  padding-right: var(--pad-x);
-  position: relative;
-  z-index: 1;
-}
-.section {
-  padding-block: clamp(64px, 7.5vw, 100px);
-  position: relative;
-  z-index: 1;
-}
+/* experience */
+.role{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.role:first-of-type{border-top:0;padding-top:0}
+.when{font-size:14px;color:var(--muted);font-weight:500}
+.role h3{font-size:18px;color:var(--ink);font-weight:600}
+.org{font-size:14.5px;color:var(--muted);margin-top:2px}
+.role ul{margin:12px 0 0 18px}
+.role li{margin-top:6px;font-size:15px}
 
-.section-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--accent);
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 22px;
-}
-.section-label::before {
-  content: '';
-  width: 26px; height: 1px;
-  background: var(--accent);
-}
+/* about / skills */
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.two p{margin-top:14px}
+dl{display:grid;grid-template-columns:130px 1fr;gap:10px 16px;font-size:15px}
+dt{color:var(--muted)}
+dd{color:var(--ink)}
 
-.section-heading {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(32px, 4.6vw, 60px);
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  margin: 0 0 16px;
-  font-variation-settings: 'opsz' 144;
-}
-.section-heading em {
-  font-style: italic;
-  color: var(--accent);
-  font-weight: 400;
-}
-.section-heading .ampersand {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--accent);
-  font-size: 1.05em;
-  font-variation-settings: 'opsz' 144;
-  padding: 0 0.05em;
-}
-.section-sub {
-  font-size: 16px;
-  color: var(--text-dim);
-  max-width: 620px;
-  margin: 0 0 48px;
-}
+/* contact */
+.contact{text-align:center}
+.contact .sub{margin:10px auto 26px}
+.contact .actions{justify-content:center}
+footer{padding:28px 0;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted);margin-left:18px}
 
-/* Animated underline for any link */
-.link-u {
-  position: relative;
-  display: inline-block;
-}
-.link-u::after {
-  content: '';
-  position: absolute;
-  left: 0; bottom: -2px;
-  width: 100%; height: 1px;
-  background: currentColor;
-  transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 0.4s var(--ease);
-}
-.link-u:hover::after {
-  transform: scaleX(1);
-  transform-origin: left;
-}
-
-/* ================================================================
-   SCROLL PROGRESS
-   ================================================================ */
-.progress {
-  position: fixed;
-  top: 0; left: 0;
-  height: 2px;
-  width: 0%;
-  background: linear-gradient(90deg, var(--accent), var(--accent-deep));
-  z-index: 100;
-  transition: width 0.1s linear;
-}
-
-/* ================================================================
-   NAV
-   ================================================================ */
-.nav {
-  position: fixed;
-  top: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 80;
-  width: min(calc(100% - 32px), 980px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 10px 10px 22px;
-  background: rgba(10, 14, 26, 0.68);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  backdrop-filter: blur(16px) saturate(160%);
-  -webkit-backdrop-filter: blur(16px) saturate(160%);
-  transition: all 0.4s var(--ease);
-}
-.nav.is-scrolled {
-  background: rgba(10, 14, 26, 0.86);
-  border-color: var(--line-strong);
-  box-shadow: 0 8px 32px rgba(0,0,0,0.24);
-}
-
-.nav__brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-.nav__brand svg { width: 26px; height: 26px; }
-.nav__brand em {
-  font-style: italic;
-  color: var(--accent);
-  font-weight: 400;
-}
-
-.nav__links {
-  display: flex;
-  gap: 2px;
-  list-style: none;
-  margin: 0; padding: 0;
-}
-.nav__links a {
-  font-size: 13.5px;
-  color: var(--text-dim);
-  padding: 8px 14px;
-  border-radius: 100px;
-  transition: all 0.25s var(--ease);
-  position: relative;
-}
-.nav__links a:hover { color: var(--text); }
-.nav__links a.is-active {
-  color: var(--text);
-  background: rgba(255,255,255,0.05);
-}
-
-.nav__cta {
-  padding: 9px 20px 9px 18px;
-  font-size: 13px;
-  font-weight: 500;
-  background: var(--accent);
-  color: var(--bg);
-  border-radius: 100px;
-  transition: all 0.3s var(--ease);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-.nav__cta:hover {
-  background: #f5c878;
-  transform: translateY(-1px);
-  box-shadow: 0 10px 28px rgba(232,183,101,0.28);
-}
-
-.nav__toggle { display: none; }
-@media (max-width: 820px) {
-  .nav__links, .nav__cta { display: none; }
-  .nav { padding: 10px 14px; }
-  .nav__toggle {
-    display: flex; flex-direction: column; gap: 4px;
-    padding: 10px;
-  }
-  .nav__toggle span {
-    width: 18px; height: 1.5px; background: var(--text);
-    transition: transform 0.3s var(--ease);
-  }
-  .nav.is-open { border-radius: 20px; flex-direction: column; align-items: stretch; gap: 14px; }
-  .nav.is-open .nav__links {
-    display: flex; flex-direction: column;
-    padding: 8px 0 0; border-top: 1px solid var(--line);
-  }
-  .nav.is-open .nav__links a { padding: 12px 14px; }
-  .nav.is-open .nav__cta {
-    display: inline-flex; justify-content: center;
-    margin-top: 4px;
-  }
-}
-
-/* ================================================================
-   HERO
-   ================================================================ */
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 116px 0 92px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero__grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(to right, var(--line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
-  background-size: 84px 84px;
-  mask-image: radial-gradient(ellipse 80% 70% at center, #000 0%, transparent 75%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 70% at center, #000 0%, transparent 75%);
-  pointer-events: none;
-  opacity: 0.55;
-}
-
-.hero__orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(90px);
-  pointer-events: none;
-  opacity: 0.65;
-  animation: drift 18s ease-in-out infinite alternate;
-}
-.hero__orb--a {
-  width: 420px; height: 420px;
-  background: rgba(232, 183, 101, 0.22);
-  top: 8%; right: -100px;
-}
-.hero__orb--b {
-  width: 340px; height: 340px;
-  background: rgba(125, 211, 192, 0.1);
-  bottom: 8%; left: -120px;
-  animation-delay: -9s;
-}
-@keyframes drift {
-  0%   { transform: translate(0,0) scale(1); }
-  100% { transform: translate(40px, -30px) scale(1.12); }
-}
-
-.hero__inner {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 56px;
-  align-items: end;
-}
-@media (min-width: 1000px) {
-  .hero__inner {
-    grid-template-columns: 1.55fr 1fr;
-    gap: 64px;
-  }
-}
-
-/* Eyebrow with live dot */
-.hero__eyebrow {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 30px;
-}
-.hero__eyebrow .dot {
-  width: 7px; height: 7px;
-  background: var(--mint);
-  border-radius: 50%;
-  box-shadow: 0 0 12px var(--mint);
-  animation: pulse 2s infinite;
-}
-.hero__eyebrow .sep { color: var(--text-mute); }
-@keyframes pulse {
-  0%,100% { box-shadow: 0 0 0 0 rgba(108,201,168,0.6); }
-  70%     { box-shadow: 0 0 0 10px rgba(108,201,168,0); }
-}
-
-/* Hero title */
-.hero__title {
-  font-family: var(--font-display);
-  font-weight: 300;
-  font-size: clamp(42px, 7vw, 88px);
-  line-height: 0.98;
-  letter-spacing: -0.035em;
-  margin: 0 0 26px;
-  font-variation-settings: 'opsz' 144;
-}
-.hero__title .line { display: block; overflow: hidden; }
-.hero__title .word {
-  display: inline-block;
-  opacity: 0;
-  transform: translateY(110%);
-  animation: rise 1s var(--ease) forwards;
-}
-.hero__title .word:nth-child(2) { animation-delay: 0.1s; }
-.hero__title .word:nth-child(3) { animation-delay: 0.2s; }
-.hero__title em {
-  font-style: italic;
-  color: var(--accent);
-  font-weight: 400;
-  position: relative;
-}
-.hero__title .swipe {
-  display: inline-block;
-  position: relative;
-  background: linear-gradient(120deg, var(--accent) 40%, #fde2a7 60%, var(--accent) 80%);
-  background-size: 200% 100%;
-  -webkit-background-clip: text;
-          background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: shimmer 4s linear infinite;
-  font-style: italic;
-}
-@keyframes shimmer {
-  0%   { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
-}
-@keyframes rise {
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.hero__lede {
-  font-size: 17px;
-  color: var(--text-dim);
-  max-width: 540px;
-  line-height: 1.6;
-  margin: 0 0 34px;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease) 0.55s forwards;
-}
-.hero__lede strong { color: var(--text); font-weight: 500; }
-
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-.hero__cta {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease) 0.75s forwards;
-}
-
-/* Magnetic button wrap */
-.magnetic {
-  display: inline-block;
-  transition: transform 0.3s var(--ease);
-}
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 15px 26px;
-  border-radius: 100px;
-  font-size: 14.5px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  transition: all 0.3s var(--ease);
-  border: 1px solid transparent;
-  position: relative;
-  overflow: hidden;
-}
-.btn--primary {
-  background: var(--accent);
-  color: var(--bg);
-}
-.btn--primary::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.35), transparent);
-  transform: translateX(-100%);
-  transition: transform 0.7s var(--ease);
-}
-.btn--primary:hover { background: #f5c878; box-shadow: 0 14px 34px rgba(232,183,101,0.22); }
-.btn--primary:hover::before { transform: translateX(100%); }
-
-.btn--ghost {
-  background: transparent;
-  color: var(--text);
-  border-color: var(--line-strong);
-}
-.btn--ghost:hover {
-  background: rgba(255,255,255,0.04);
-  border-color: rgba(255,255,255,0.25);
-}
-.btn svg { transition: transform 0.3s var(--ease); }
-.btn:hover svg { transform: translateX(4px) translateY(-2px); }
-
-/* Hero card — "Currently" */
-.hero__card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 28px;
-  position: relative;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease) 0.95s forwards;
-  backdrop-filter: blur(10px);
-  overflow: hidden;
-}
-.hero__card::before {
-  content: '';
-  position: absolute; inset: 0;
-  border-radius: var(--radius-lg);
-  padding: 1px;
-  background: linear-gradient(135deg, rgba(232,183,101,0.35), transparent 40%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-          mask-composite: exclude;
-  pointer-events: none;
-}
-.hero__card-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  margin-bottom: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.hero__card-label .live {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-size: 10px;
-}
-.hero__card-label .live::before {
-  content: '';
-  width: 6px; height: 6px; border-radius: 50%;
-  background: var(--mint);
-  box-shadow: 0 0 8px var(--mint);
-  animation: pulse 2s infinite;
-}
-
-.metrics {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 14px;
-}
-.metric {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--line);
-  gap: 16px;
-}
-.metric:last-child { border-bottom: 0; padding-bottom: 0; }
-.metric__val {
-  font-family: var(--font-display);
-  font-size: 30px;
-  font-weight: 400;
-  letter-spacing: -0.025em;
-  color: var(--text);
-  line-height: 1;
-  font-variation-settings: 'opsz' 144;
-}
-.metric__val sup {
-  font-size: 0.5em;
-  color: var(--accent);
-  vertical-align: super;
-  margin-left: 3px;
-  font-style: italic;
-}
-.metric__label {
-  font-size: 13px;
-  color: var(--text-dim);
-  text-align: right;
-  max-width: 180px;
-  line-height: 1.4;
-}
-
-/* Hero footer ticker */
-.hero__ticker {
-  position: absolute;
-  bottom: 30px; left: 0; right: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-inline: var(--pad-x);
-  z-index: 2;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-}
-.hero__scroll {
-  display: flex; align-items: center; gap: 12px;
-  opacity: 0;
-  animation: fadeUp 0.9s var(--ease) 1.1s forwards;
-}
-.hero__scroll-line {
-  width: 44px; height: 1px;
-  background: var(--text-mute);
-  position: relative; overflow: hidden;
-}
-.hero__scroll-line::after {
-  content: ''; position: absolute; inset: 0;
-  background: var(--accent);
-  animation: scroll-line 2s var(--ease) infinite;
-}
-@keyframes scroll-line {
-  0%   { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
-}
-
-/* ================================================================
-   ABOUT
-   ================================================================ */
-.about {
-  background: var(--bg-elev);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.about__grid {
-  display: grid;
-  gap: 70px;
-  grid-template-columns: 1fr;
-}
-@media (min-width: 1000px) {
-  .about__grid { grid-template-columns: 1.35fr 1fr; gap: 80px; }
-}
-.about__text p {
-  font-size: 16px;
-  line-height: 1.72;
-  color: var(--text-dim);
-  margin: 0 0 18px;
-}
-.about__text p strong { color: var(--text); font-weight: 500; }
-
-/* Drop cap on first paragraph */
-.about__text p:first-of-type::first-letter {
-  font-family: var(--font-display);
-  font-size: 64px;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--accent);
-  float: left;
-  line-height: 0.85;
-  padding: 6px 10px 0 0;
-  font-variation-settings: 'opsz' 144;
-}
-
-.about__pull {
-  font-family: var(--font-display);
-  font-weight: 300;
-  font-style: italic;
-  font-size: clamp(19px, 1.7vw, 23px);
-  line-height: 1.38;
-  color: var(--text);
-  padding: 20px 0 20px 26px;
-  border-left: 2px solid var(--accent);
-  margin: 28px 0;
-  font-variation-settings: 'opsz' 144;
-}
-.about__pull::before {
-  content: '"';
-  font-size: 1.8em;
-  color: var(--accent);
-  line-height: 0;
-  vertical-align: -0.3em;
-  margin-right: 0.05em;
-}
-
-.facts {
-  display: grid;
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  align-self: start;
-}
-.fact {
-  background: var(--bg-elev);
-  padding: 18px 22px;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 16px;
-  transition: background 0.3s var(--ease);
-}
-.fact:hover { background: var(--bg-card); }
-.fact__key {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  flex-shrink: 0;
-}
-.fact__val {
-  font-size: 14px;
-  color: var(--text);
-  text-align: right;
-  font-weight: 500;
-}
-.fact__val .accent { color: var(--accent); }
-.fact__val .mint-dot {
-  display: inline-block;
-  width: 6px; height: 6px;
-  background: var(--mint);
-  border-radius: 50%;
-  margin-right: 6px;
-  vertical-align: middle;
-  box-shadow: 0 0 6px var(--mint);
-}
-
-/* ================================================================
-   EXPERIENCE TIMELINE
-   ================================================================ */
-.timeline {
-  position: relative;
-  margin-top: 20px;
-}
-.timeline::before {
-  content: '';
-  position: absolute;
-  left: 8px; top: 14px; bottom: 14px;
-  width: 1px;
-  background: linear-gradient(180deg, var(--accent) 0%, var(--line) 40%, transparent 100%);
-}
-.xp {
-  position: relative;
-  padding: 22px 0 26px 40px;
-  border-bottom: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 6px;
-  transition: all 0.3s var(--ease);
-}
-@media (min-width: 820px) {
-  .xp { grid-template-columns: 180px 1fr; gap: 36px; align-items: start; }
-}
-.xp:last-child { border-bottom: 0; }
-.xp::before {
-  content: '';
-  position: absolute;
-  left: 4px; top: 30px;
-  width: 9px; height: 9px;
-  background: var(--bg);
-  border: 2px solid var(--accent);
-  border-radius: 50%;
-  transition: all 0.3s var(--ease);
-}
-.xp:hover::before {
-  background: var(--accent);
-  box-shadow: 0 0 0 6px var(--accent-glow);
-}
-.xp__date {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  letter-spacing: 0.12em;
-  color: var(--text-mute);
-  text-transform: uppercase;
-  padding-top: 5px;
-  font-variant-numeric: tabular-nums;
-}
-.xp__date .present {
-  color: var(--accent);
-  font-weight: 500;
-}
-.xp__title {
-  font-family: var(--font-display);
-  font-size: 21px;
-  font-weight: 400;
-  margin: 0 0 4px;
-  letter-spacing: -0.01em;
-  color: var(--text);
-  font-variation-settings: 'opsz' 144;
-}
-.xp__org {
-  font-size: 13.5px;
-  color: var(--accent);
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.xp__org-sep {
-  width: 14px; height: 1px;
-  background: var(--accent);
-  opacity: 0.5;
-}
-.xp__org-type {
-  color: var(--text-mute);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.xp__desc {
-  font-size: 14px;
-  color: var(--text-dim);
-  line-height: 1.65;
-  margin: 0;
-}
-.xp__tags {
-  display: flex; flex-wrap: wrap; gap: 6px;
-  margin-top: 16px;
-}
-.xp__tag {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  padding: 4px 11px;
-  background: rgba(232,183,101,0.08);
-  color: var(--accent);
-  border: 1px solid rgba(232,183,101,0.16);
-  border-radius: 100px;
-  letter-spacing: 0.04em;
-  transition: all 0.25s var(--ease);
-}
-.xp__tag:hover {
-  background: rgba(232,183,101,0.16);
-  border-color: var(--accent-deep);
-}
-
-/* ================================================================
-   SERVICES
-   ================================================================ */
-.services {
-  background: var(--bg-elev);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.svcs {
-  display: grid;
-  gap: 16px;
-  grid-template-columns: 1fr;
-}
-@media (min-width: 820px)  { .svcs { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1200px) { .svcs { grid-template-columns: repeat(4, 1fr); } }
-
-.svc {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 26px 24px;
-  position: relative;
-  overflow: hidden;
-  transition: all 0.35s var(--ease);
-  min-height: 260px;
-  display: flex;
-  flex-direction: column;
-}
-/* Spotlight on hover — uses JS to set --sx, --sy */
-.svc::before {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: var(--radius-lg);
-  padding: 1px;
-  background: radial-gradient(320px circle at var(--sx, 0) var(--sy, 0),
-    rgba(232,183,101,0.6), transparent 40%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-          mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.3s var(--ease);
-  pointer-events: none;
-}
-.svc:hover::before { opacity: 1; }
-.svc:hover { transform: translateY(-4px); }
-
-.svc__num {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  color: var(--text-mute);
-  margin-bottom: 18px;
-  display: flex; justify-content: space-between;
-}
-.svc__num .tag {
-  color: var(--accent-2);
-  padding: 3px 9px;
-  background: var(--accent-2-glow);
-  border-radius: 100px;
-  font-size: 9.5px;
-}
-.svc__glyph {
-  width: 48px; height: 48px;
-  display: grid; place-items: center;
-  margin-bottom: 18px;
-  background: rgba(232,183,101,0.08);
-  border: 1px solid rgba(232,183,101,0.22);
-  border-radius: 12px;
-  color: var(--accent);
-}
-.svc__glyph svg { width: 22px; height: 22px; }
-.svc__title {
-  font-family: var(--font-display);
-  font-size: 21px;
-  font-weight: 400;
-  margin: 0 0 10px;
-  letter-spacing: -0.015em;
-  line-height: 1.2;
-  font-variation-settings: 'opsz' 144;
-}
-.svc__desc {
-  font-size: 13.5px;
-  color: var(--text-dim);
-  line-height: 1.6;
-  margin: 0 0 16px;
-  flex: 1;
-}
-.svc__tools {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  color: var(--text-mute);
-  letter-spacing: 0.02em;
-  padding-top: 12px;
-  border-top: 1px dashed var(--line);
-}
-
-/* ================================================================
-   SKILLS
-   ================================================================ */
-.skills__filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 40px;
-}
-.filter-btn {
-  padding: 9px 18px;
-  background: rgba(255,255,255,0.03);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  font-size: 13px;
-  color: var(--text-dim);
-  transition: all 0.25s var(--ease);
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-.filter-btn:hover { color: var(--text); border-color: var(--line-strong); }
-.filter-btn.is-active {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-  font-weight: 500;
-}
-.filter-btn .count {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  opacity: 0.7;
-  font-variant-numeric: tabular-nums;
-}
-.filter-btn.is-active .count { opacity: 0.85; }
-
-.skills__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
-  gap: 12px;
-}
-.skill {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 18px 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  text-align: center;
-  min-height: 104px;
-  transition: all 0.25s var(--ease);
-  position: relative;
-  animation: skillIn 0.5s var(--ease) both;
-}
-.skill:hover {
-  border-color: var(--accent-deep);
-  background: var(--bg-card-hover);
-  transform: translateY(-3px);
-}
-.skill__icon {
-  width: 30px; height: 30px;
-  display: grid; place-items: center;
-  color: var(--accent);
-}
-.skill__icon svg { width: 100%; height: 100%; }
-.skill__name {
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--text);
-  line-height: 1.25;
-}
-.skill.is-hidden { display: none; }
-@keyframes skillIn {
-  from { opacity: 0; transform: scale(0.9); }
-  to   { opacity: 1; transform: scale(1); }
-}
-
-/* ================================================================
-   PROJECTS
-   ================================================================ */
-.projects {
-  background: var(--bg-elev);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.proj--featured {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 36px;
-  padding: 36px;
-  background: linear-gradient(135deg, var(--bg-card), #0d1322);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  margin-bottom: 28px;
-  position: relative;
-  overflow: hidden;
-}
-@media (min-width: 900px) {
-  .proj--featured {
-    grid-template-columns: 1.1fr 1fr;
-    gap: 48px;
-    padding: 44px;
-  }
-}
-.proj--featured::before {
-  content: 'FEATURED';
-  position: absolute;
-  top: 24px; right: 24px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.3em;
-  color: var(--accent);
-  padding: 5px 12px;
-  border: 1px solid var(--accent-deep);
-  border-radius: 100px;
-  z-index: 3;
-}
-.proj__title {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(24px, 2.6vw, 32px);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
-  margin: 10px 0 14px;
-  font-variation-settings: 'opsz' 144;
-}
-.proj__desc {
-  font-size: 15px;
-  color: var(--text-dim);
-  line-height: 1.66;
-  margin: 0 0 22px;
-}
-.proj__stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  margin-bottom: 22px;
-}
-.proj__stat {
-  background: var(--bg-card);
-  padding: 16px 12px;
-  text-align: center;
-}
-.proj__stat-val {
-  font-family: var(--font-display);
-  font-size: 24px;
-  font-weight: 400;
-  color: var(--accent);
-  letter-spacing: -0.02em;
-  line-height: 1;
-  font-variation-settings: 'opsz' 144;
-}
-.proj__stat-label {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  margin-top: 6px;
-}
-
-/* Viz panel */
-.proj__viz {
-  background: #080c17;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 20px;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  min-height: 240px;
-  position: relative;
-  overflow: hidden;
-}
-.proj__viz::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(400px circle at 70% 30%, rgba(232,183,101,0.08), transparent 50%);
-  pointer-events: none;
-}
-.proj__viz-head {
-  display: flex; justify-content: space-between; align-items: center;
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--line);
-  position: relative;
-  z-index: 2;
-}
-.proj__viz-head span { color: var(--mint); }
-
-.proj-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 18px;
-}
-@media (min-width: 720px)  { .proj-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1100px) { .proj-grid { grid-template-columns: repeat(3, 1fr); } }
-
-.proj-card {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: all 0.3s var(--ease);
-  min-height: 240px;
-  position: relative;
-  overflow: hidden;
-}
-.proj-card::before {
-  content: '';
-  position: absolute; inset: -1px;
-  border-radius: var(--radius-lg);
-  padding: 1px;
-  background: radial-gradient(300px circle at var(--sx, 0) var(--sy, 0),
-    rgba(232,183,101,0.45), transparent 40%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-          mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.3s var(--ease);
-  pointer-events: none;
-}
-.proj-card:hover::before { opacity: 1; }
-.proj-card:hover { transform: translateY(-4px); }
-.proj-card__num {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.22em;
-  color: var(--text-mute);
-}
-.proj-card__title {
-  font-family: var(--font-display);
-  font-size: 20px;
-  font-weight: 400;
-  margin: 0;
-  letter-spacing: -0.015em;
-  line-height: 1.18;
-  font-variation-settings: 'opsz' 144;
-}
-.proj-card__desc {
-  font-size: 13.5px;
-  color: var(--text-dim);
-  line-height: 1.6;
-  flex: 1;
-}
-
-/* ================================================================
-   WRITING — pull quotes from LinkedIn
-   ================================================================ */
-.writing__grid {
-  display: grid;
-  gap: 18px;
-  grid-template-columns: 1fr;
-}
-@media (min-width: 860px) { .writing__grid { grid-template-columns: repeat(3, 1fr); } }
-
-.essay {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 26px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  transition: all 0.35s var(--ease);
-  position: relative;
-  overflow: hidden;
-}
-.essay:hover {
-  background: var(--bg-card-hover);
-  transform: translateY(-3px);
-  border-color: var(--line-strong);
-}
-.essay__quote-mark {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 60px;
-  line-height: 0.6;
-  color: var(--accent);
-  font-weight: 300;
-  font-variation-settings: 'opsz' 144;
-  height: 24px;
-}
-.essay__text {
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 300;
-  line-height: 1.4;
-  color: var(--text);
-  letter-spacing: -0.01em;
-  font-variation-settings: 'opsz' 144;
-  margin: 0;
-  flex: 1;
-}
-.essay__text em {
-  font-style: italic;
-  color: var(--accent);
-}
-.essay__meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: 18px;
-  border-top: 1px solid var(--line);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-}
-.essay__meta .platform {
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-/* ================================================================
-   CERTIFICATIONS MARQUEE
-   ================================================================ */
-.certs {
-  background: var(--bg-elev);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 48px 0;
-  overflow: hidden;
-  position: relative;
-}
-.certs__label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  text-align: center;
-  margin-bottom: 32px;
-}
-.certs__label strong { color: var(--accent); font-weight: 500; }
-
-.marquee {
-  display: flex;
-  overflow: hidden;
-  gap: 0;
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-.marquee__track {
-  display: flex;
-  gap: 0;
-  animation: marq 48s linear infinite;
-  flex-shrink: 0;
-  min-width: 100%;
-}
-.marquee:hover .marquee__track { animation-play-state: paused; }
-@keyframes marq {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-100%); }
-}
-.cert-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 22px;
-  margin: 0 8px;
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: 100px;
-  font-size: 13.5px;
-  color: var(--text-dim);
-  white-space: nowrap;
-  font-weight: 500;
-  transition: all 0.25s var(--ease);
-}
-.cert-pill:hover {
-  background: var(--bg-card-hover);
-  border-color: var(--accent-deep);
-  color: var(--text);
-}
-.cert-pill__badge {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.15em;
-  color: var(--accent);
-  padding: 2px 8px;
-  background: var(--accent-glow);
-  border-radius: 4px;
-}
-
-/* ================================================================
-   CONTACT
-   ================================================================ */
-.contact__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 56px;
-  align-items: start;
-}
-@media (min-width: 1000px) {
-  .contact__grid { grid-template-columns: 1fr 1.1fr; gap: 64px; }
-}
-.contact__intro p {
-  font-size: 16px;
-  color: var(--text-dim);
-  line-height: 1.65;
-  margin: 0 0 28px;
-  max-width: 480px;
-}
-.contact__channels {
-  display: grid; gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  margin-bottom: 28px;
-}
-.channel {
-  background: var(--bg-elev);
-  padding: 18px 20px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  transition: background 0.25s var(--ease);
-}
-.channel:hover { background: var(--bg-card); }
-.channel__icon {
-  width: 36px; height: 36px;
-  display: grid; place-items: center;
-  background: rgba(232,183,101,0.08);
-  border: 1px solid rgba(232,183,101,0.22);
-  border-radius: 10px;
-  color: var(--accent);
-  flex-shrink: 0;
-}
-.channel__icon svg { width: 16px; height: 16px; }
-.channel__info small {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  margin-bottom: 3px;
-}
-.channel__info strong {
-  font-weight: 500;
-  font-size: 14px;
-  color: var(--text);
-}
-
-.socials {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.socials a {
-  width: 44px; height: 44px;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  display: grid; place-items: center;
-  color: var(--text-dim);
-  transition: all 0.25s var(--ease);
-}
-.socials a:hover {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-.socials svg { width: 18px; height: 18px; }
-
-/* Form */
-.form {
-  background: linear-gradient(180deg, var(--bg-card), var(--bg-elev));
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 30px;
-}
-.form__row {
-  display: grid;
-  gap: 18px;
-  grid-template-columns: 1fr;
-  margin-bottom: 18px;
-}
-@media (min-width: 640px) { .form__row--2 { grid-template-columns: 1fr 1fr; } }
-
-.field { position: relative; }
-.field label {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  margin-bottom: 8px;
-}
-.field input,
-.field textarea {
-  width: 100%;
-  background: rgba(0,0,0,0.25);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 14px 15px;
-  font: inherit;
-  color: var(--text);
-  font-size: 15px;
-  transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
-  font-family: var(--font-body);
-}
-.field input:focus,
-.field textarea:focus {
-  outline: none;
-  border-color: var(--accent);
-  background: rgba(232,183,101,0.04);
-}
-.field textarea { resize: vertical; min-height: 130px; }
-
-.form__status {
-  margin-top: 16px;
-  padding: 12px 14px;
-  font-size: 13.5px;
-  border-radius: 10px;
-  line-height: 1.5;
-  opacity: 0;
-  transform: translateY(-4px);
-  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
-  pointer-events: none;
-}
-.form__status.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-  pointer-events: auto;
-}
-.form__status--ok {
-  background: rgba(108, 201, 168, 0.08);
-  border: 1px solid rgba(108, 201, 168, 0.3);
-  color: var(--mint);
-}
-.form__status--err {
-  background: rgba(239, 108, 108, 0.08);
-  border: 1px solid rgba(239, 108, 108, 0.3);
-  color: #ef8c8c;
-}
-.form__status a { color: inherit; text-decoration: underline; }
-
-/* ================================================================
-   FOOTER
-   ================================================================ */
-.footer {
-  padding: 44px var(--pad-x) 32px;
-  border-top: 1px solid var(--line);
-  position: relative;
-  z-index: 1;
-}
-.footer__inner {
-  max-width: var(--container);
-  margin: 0 auto;
-  display: grid;
-  gap: 32px;
-  grid-template-columns: 1fr;
-}
-@media (min-width: 800px) {
-  .footer__inner { grid-template-columns: 1.5fr 1fr 1fr; align-items: start; }
-}
-.footer__brand {
-  font-family: var(--font-display);
-  font-size: clamp(32px, 3.6vw, 48px);
-  font-weight: 300;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  margin: 0 0 14px;
-  font-variation-settings: 'opsz' 144;
-}
-.footer__brand em { color: var(--accent); font-style: italic; }
-.footer__tag {
-  font-size: 14px;
-  color: var(--text-mute);
-  max-width: 340px;
-  line-height: 1.5;
-}
-.footer__col h4 {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--text-mute);
-  margin: 0 0 14px;
-  font-weight: 500;
-}
-.footer__col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-.footer__col a {
-  font-size: 14px;
-  color: var(--text-dim);
-  transition: color 0.2s var(--ease);
-}
-.footer__col a:hover { color: var(--accent); }
-
-.footer__bottom {
-  max-width: var(--container);
-  margin: 40px auto 0;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  color: var(--text-mute);
-}
-
-/* ================================================================
-   REVEAL
-   ================================================================ */
-.reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
-}
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+@media (max-width:900px){
+  h1{font-size:36px}
+  .grid{grid-template-columns:1fr 1fr}
+  .card.wide{grid-column:span 2;flex-direction:column}
+  .card.wide .img{border-right:0;border-bottom:1px solid var(--line);min-height:0;aspect-ratio:16/9}
+  .two{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){border-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:640px){
+  nav{display:none}
+  .hero{padding:56px 0 48px}
+  h1{font-size:30px}
+  .lead{font-size:17px}
+  .grid,.links{grid-template-columns:1fr}
+  .card.wide{grid-column:span 1}
+  .role{grid-template-columns:1fr;gap:6px}
+  section{padding:56px 0}
 }
 </style>
 </head>
 <body>
 
-<!-- Scroll progress -->
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<!-- ==================== NAV ==================== -->
-<nav class="nav" id="nav" aria-label="Primary">
-  <a href="#hero" class="nav__brand">
-    <!-- Custom monogram -->
-    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <rect x="1" y="1" width="38" height="38" rx="10" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
-      <text x="20" y="26" font-family="Fraunces, serif" font-weight="500" font-size="18" text-anchor="middle" fill="currentColor" font-style="italic">M</text>
-      <circle cx="30" cy="30" r="2" fill="#e8b765"/>
-    </svg>
-    Muhammad Owais<em>.</em>
-  </a>
-  <ul class="nav__links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#studies">Open studies</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#writing">Writing</a></li>
-  </ul>
-  <a href="#contact" class="nav__cta">
-    Get in touch
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17l10-10M7 7h10v10"/></svg>
-  </a>
-  <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- ==================== HERO ==================== -->
-<header class="hero" id="hero">
-  <div class="hero__grid" aria-hidden="true"></div>
-  <div class="hero__orb hero__orb--a" aria-hidden="true"></div>
-  <div class="hero__orb hero__orb--b" aria-hidden="true"></div>
-
-  <div class="container hero__inner">
-    <div class="hero__copy">
-      <div class="hero__eyebrow">
-        <span class="dot" aria-hidden="true"></span>
-        <span>Available for hire</span>
-        <span class="sep">·</span>
-        <span>KSA · UAE · USA · Remote</span>
-      </div>
-
-      <h1 class="hero__title">
-        <span class="line"><span class="word">Data that moves</span></span>
-        <span class="line"><span class="word">the <span class="swipe">operations</span> floor</span></span>
-        <span class="line"><span class="word">— not just the <em>deck</em>.</span></span>
-      </h1>
-
-      <p class="hero__lede">
-        I'm <strong>Muhammad Owais</strong> — a Data Scientist and AI/ML specialist with <strong>11+ years</strong> in transportation analytics, operational intelligence, and predictive systems. I build the dashboards, models, and pipelines that decision-makers actually use.
-      </p>
-
-      <div class="hero__cta">
-        <span class="magnetic" data-magnetic>
-          <a href="#projects" class="btn btn--primary">
-            See my work
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17l10-10M7 7h10v10"/></svg>
-          </a>
-        </span>
-        <a href="#contact" class="btn btn--ghost">Let's talk</a>
-      </div>
-    </div>
-
-    <aside class="hero__card" aria-label="Currently">
-      <div class="hero__card-label">
-        <span>Currently</span>
-        <span class="live">Live</span>
-      </div>
-      <ul class="metrics">
-        <li class="metric">
-          <span class="metric__val" data-count="11" data-suffix="+">0</span>
-          <span class="metric__label">Years shipping data systems</span>
-        </li>
-        <li class="metric">
-          <span class="metric__val">$100K<sup>+</sup></span>
-          <span class="metric__label">Ad spend optimized (Amazon PPC)</span>
-        </li>
-        <li class="metric">
-          <span class="metric__val" data-count="20" data-suffix="+">0</span>
-          <span class="metric__label">Microsoft &amp; Google certifications</span>
-        </li>
-        <li class="metric">
-          <span class="metric__val">3.74<span style="font-size:0.5em;color:var(--accent);margin-left:4px;font-style:italic">GPA</span></span>
-          <span class="metric__label">MS Data Science, 2026</span>
-        </li>
-      </ul>
-    </aside>
-  </div>
-
-  <div class="hero__ticker">
-    <div class="hero__scroll">
-      <span class="hero__scroll-line"></span>
-      <span>Scroll</span>
-    </div>
-    <div>v 3.0 · 2026</div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Muhammad Owais</a>
+    <nav>
+      <a href="#studies">Studies</a>
+      <a href="#data">Open data</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
 </header>
 
-<!-- ==================== ABOUT ==================== -->
-<section class="section about" id="about">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>01 · About</span></div>
-      <h2 class="section-heading">A decade at the edge of <em>operations</em> <span class="ampersand">&amp;</span> analytics.</h2>
-    </div>
+<main id="top">
 
-    <div class="about__grid">
-      <div class="about__text reveal">
-        <p>
-          Results-driven Data Analyst and Operations professional with <strong>11+ years</strong> in public transport operations on a large BRT network, where I turn raw AFC-BSS and AVLS telemetry — ridership, fleet health, dwell times, schedule adherence — into the dashboards and forecasts the control room actually runs on.
-        </p>
-        <p>
-          Alongside transit, I consult independently through <strong>Sigmatecs</strong> across data science, BI, and performance marketing engagements — including <strong>$100K+ Amazon PPC portfolios</strong> optimized through statistical bidding models.
-        </p>
-        <blockquote class="about__pull">
-          A 95% accurate model that nobody acts on equals zero value. The real product isn't the model — it's the decision it changes.
-        </blockquote>
-        <p>
-          Microsoft-certified in Power BI and Azure AI, Google-certified in Data Analytics and BI, and currently completing an <strong>MS in Data Science</strong> specializing in ML, deep learning, NLP, and cloud. Open to senior data roles across KSA, UAE, and remote.
-        </p>
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Transportation Data Scientist</div>
+    <h1>I turn public transport data into decisions on service, fleet and ridership.</h1>
+    <p class="lead">More than eleven years inside bus rapid transit and bus operations, now applied to open timetable data from metro, BRT and bus networks around the world.</p>
+    <div class="actions">
+      <a class="btn primary" href="#studies">View the studies</a>
+      <a class="btn ghost" href="mailto:awaisafridi55@gmail.com">Email me</a>
+    </div>
+    <div class="facts">
+      <div><b>11+ years</b><span>in public transport operations data</span></div>
+      <div><b>60+ networks</b><span>analysed from open GTFS feeds</span></div>
+      <div><b>MS Data Science</b><span>Riphah International University, 2026</span></div>
+      <div><b>Remote</b><span>also open to KSA and UAE</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="studies">
+  <div class="wrap">
+    <div class="head">
+      <h2>Studies</h2>
+      <p class="sub">Independent analyses built only from public data. Each report shows the method, the numbers and the code.</p>
+    </div>
+    <div class="grid">
+
+      <a class="card wide" href="https://datawithowais.github.io/world-metro-atlas/">
+        <div class="img"><img src="https://datawithowais.github.io/world-metro-atlas/img/atlas-overview.png" alt="Route length of the largest metro systems in the World Metro Atlas" loading="lazy"></div>
+        <div class="txt">
+          <h3>World Metro Atlas: 55 cities compared</h3>
+          <p>Metro and urban rail from Paris, New York and Tokyo to Santiago, Cairo and Bangkok, measured one way from their open timetables: lines, stations, peak trains per hour, service hours and speed, with a page for every city.</p>
+          <div class="tags"><span>GTFS</span><span>Metro</span><span>55 cities</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html">
+        <div class="img"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/charts/vehicles_in_service.png" alt="Buses in service through the day in Bogotá" loading="lazy"></div>
+        <div class="txt">
+          <h3>Bogotá TransMilenio: what the timetable says</h3>
+          <p>Fleet in use through the day, frequency, scheduled speed and busiest stations, plus 24 data errors to fix in the feed.</p>
+          <div class="tags"><span>BRT</span><span>GTFS</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/">
+        <div class="img"><img src="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/charts/scenarios.png" alt="Share of bus duties feasible by battery range" loading="lazy"></div>
+        <div class="txt">
+          <h3>Can a BRT fleet go electric on today's timetable?</h3>
+          <p>About 2,300 bus duties tested against battery range: 94% work with 250 km usable range on overnight charging, 53% with 200 km.</p>
+          <div class="tags"><span>Electric buses</span><span>Simulation</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html">
+        <div class="img"><img src="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/charts/buses_in_service_by_city.png" alt="Buses in service by city" loading="lazy"></div>
+        <div class="txt">
+          <h3>BRT compared: Bogotá, Rio de Janeiro, Brisbane</h3>
+          <p>One method, three systems: fleet peaks, scheduled speed, station loads and weekend service.</p>
+          <div class="tags"><span>BRT</span><span>Benchmarking</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html">
+        <div class="img"><img src="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/charts/bus_corridors_map.png" alt="Busiest bus corridors in Dubai" loading="lazy"></div>
+        <div class="txt">
+          <h3>Dubai metro, tram and bus</h3>
+          <p>Evening peak fleet, feeder bus frequency, weekend service, the busiest bus corridors and bus access to metro stations.</p>
+          <div class="tags"><span>Metro</span><span>Bus network</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html">
+        <div class="img"><img src="https://datawithowais.github.io/cta-bus-ridership-forecast/output/charts/backtest_all_routes.png" alt="Forecast against actual bus ridership in Chicago" loading="lazy"></div>
+        <div class="txt">
+          <h3>Chicago bus ridership forecast</h3>
+          <p>Daily ridership by route. A calendar model cuts error to 5.8%, against 7.9% to 10.9% for simple rules, and the report shows where it fails.</p>
+          <div class="tags"><span>Forecasting</span><span>Machine learning</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="https://datawithowais.github.io/pakistan-transit-open-data/">
+        <div class="img"><img src="https://datawithowais.github.io/pakistan-transit-open-data/img/map_karachi.png" alt="Bus routes and walking coverage in Karachi" loading="lazy"></div>
+        <div class="txt">
+          <h3>Karachi, Peshawar BRT and Islamabad CDA Metro</h3>
+          <p>Route coverage, people within walking distance of a stop, stop spacing and frequency for three cities.</p>
+          <div class="tags"><span>Accessibility</span><span>Maps</span></div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section id="data" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>Open data and code</h2>
+      <p class="sub">The tables and notebooks behind the studies are published for anyone to reuse.</p>
+    </div>
+    <div class="links">
+      <div class="panel">
+        <h3>Kaggle</h3>
+        <p>16 public datasets of scheduled service, and a notebook for each of 11 cities that charts frequency, service hours and coverage.</p>
+        <a href="https://www.kaggle.com/awaisakhan">kaggle.com/awaisakhan</a>
       </div>
-
-      <ul class="facts reveal">
-        <li class="fact"><span class="fact__key">Role</span> <span class="fact__val">Transit operations &amp; analytics</span></li>
-        <li class="fact"><span class="fact__key">Works</span> <span class="fact__val">Remote · on-site in KSA / UAE</span></li>
-        <li class="fact"><span class="fact__key">Education</span> <span class="fact__val">MS Data Science · <span class="accent">3.74 GPA</span></span></li>
-        <li class="fact"><span class="fact__key">Focus</span> <span class="fact__val">Transit · BI · ML · NLP</span></li>
-        <li class="fact"><span class="fact__key">Languages</span> <span class="fact__val">English · Urdu · Punjabi</span></li>
-        <li class="fact"><span class="fact__key">Open to</span> <span class="fact__val"><span class="mint-dot"></span>KSA · UAE · Remote</span></li>
-      </ul>
+      <div class="panel">
+        <h3>GitHub</h3>
+        <p>Full code for every study, from raw GTFS feed to report, so each number can be checked and rebuilt.</p>
+        <a href="https://github.com/datawithowais">github.com/datawithowais</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== EXPERIENCE ==================== -->
-<section class="section" id="experience">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>02 · Experience</span></div>
-      <h2 class="section-heading">Where I've <em>shipped</em>.</h2>
-      <p class="section-sub">Eleven years of building data infrastructure that runs in production — not in notebooks.</p>
+<section id="experience">
+  <div class="wrap">
+    <div class="head">
+      <h2>Experience</h2>
     </div>
 
-    <div class="timeline reveal">
-
-      <article class="xp">
-        <div class="xp__date">Feb 2015 — <span class="present">Present</span></div>
-        <div>
-          <h3 class="xp__title">Operations Supervisor &amp; Analytics Lead</h3>
-          <div class="xp__org">
-            Public transport authority · BRT network
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">Full-time</span>
-          </div>
-          <p class="xp__desc">
-            Lead operational intelligence for the BRT network across five corridors. Own the analytical stack — from Python / SQL anomaly detection on AFC-BSS and AVLS data, to Power BI dashboards that senior leadership and government stakeholders rely on daily. Designed demand forecasting models that drive schedule and headway optimization, and led end-to-end deployment of Intelligent Transportation Systems (POS, OBUs, fare validators, route boards) integrated with the central command software.
-          </p>
-          <div class="xp__tags">
-            <span class="xp__tag">Python · SQL</span>
-            <span class="xp__tag">Power BI</span>
-            <span class="xp__tag">Forecasting</span>
-            <span class="xp__tag">ITS / AFC-BSS</span>
-            <span class="xp__tag">Fleet Optimization</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="xp">
-        <div class="xp__date">Jan 2024 — Apr 2026</div>
-        <div>
-          <h3 class="xp__title">Data &amp; AI Consultant</h3>
-          <div class="xp__org">
-            Sigmatecs
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">Self-employed · Hybrid</span>
-          </div>
-          <p class="xp__desc">
-            Consulting engagements spanning predictive modeling, BI strategy, and operational analytics for SMEs. Build and deploy forecasting models with scikit-learn / LightGBM, design Power BI reporting layers, translate business problems into analytical frameworks, and advise on data infrastructure and KPI design for non-technical stakeholders.
-          </p>
-          <div class="xp__tags">
-            <span class="xp__tag">Consulting</span>
-            <span class="xp__tag">LightGBM</span>
-            <span class="xp__tag">Power BI</span>
-            <span class="xp__tag">EDA</span>
-            <span class="xp__tag">KPI Design</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="xp">
-        <div class="xp__date">Jan 2021 — Dec 2023</div>
-        <div>
-          <h3 class="xp__title">Senior Data Analyst · E-commerce</h3>
-          <div class="xp__org">
-            Sigmatecs
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">Part-time</span>
-          </div>
-          <p class="xp__desc">
-            Amazon PPC optimization and statistical analysis for advertising portfolios exceeding <strong style="color:var(--accent)">$100K annual spend</strong>. Built demand-forecasting and bidding models that reduced ACoS while scaling revenue, and automated executive dashboards tracking Amazon Attribution data in real time.
-          </p>
-          <div class="xp__tags">
-            <span class="xp__tag">Amazon PPC</span>
-            <span class="xp__tag">Statistical Modeling</span>
-            <span class="xp__tag">SQL</span>
-            <span class="xp__tag">Excel · VBA</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="xp">
-        <div class="xp__date">Oct 2018 — Dec 2020</div>
-        <div>
-          <h3 class="xp__title">Performance Marketing Analyst</h3>
-          <div class="xp__org">
-            Sigmatecs
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">Part-time</span>
-          </div>
-          <p class="xp__desc">
-            Data-driven SEO, SEM, and paid media analytics. Ran A/B tests, refined targeting through user-behavior analysis, and reported multi-channel attribution and ROI to clients. Foundation for every analytics dashboard I've built since.
-          </p>
-          <div class="xp__tags">
-            <span class="xp__tag">Google Analytics</span>
-            <span class="xp__tag">Meta Ads</span>
-            <span class="xp__tag">A/B Testing</span>
-            <span class="xp__tag">Attribution</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="xp">
-        <div class="xp__date">Jan 2024 — Jan 2026</div>
-        <div>
-          <h3 class="xp__title">MS Data Science</h3>
-          <div class="xp__org">
-            Riphah International University
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">GPA 3.74</span>
-          </div>
-          <p class="xp__desc">
-            Coursework spanning Machine Learning, Deep Learning, NLP, Cloud Computing, Statistical &amp; Mathematical Methods, Tools &amp; Techniques in Data Science, Social Network Analysis, Agentic AI, Generative AI &amp; LLMs, IoT Security, and Research Methods.
-          </p>
-          <div class="xp__tags">
-            <span class="xp__tag">ML / DL</span>
-            <span class="xp__tag">NLP</span>
-            <span class="xp__tag">Cloud</span>
-            <span class="xp__tag">GenAI / LLMs</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="xp">
-        <div class="xp__date">2009 — 2013</div>
-        <div>
-          <h3 class="xp__title">B.S.c Engineering</h3>
-          <div class="xp__org">
-            University of Gujrat
-            <span class="xp__org-sep"></span>
-            <span class="xp__org-type">Foundation</span>
-          </div>
-          <p class="xp__desc">
-            Engineering foundation in analytical thinking, process optimization, and quantitative problem solving — the mindset I still apply to every data problem.
-          </p>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SERVICES ==================== -->
-<section class="section services" id="services">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>03 · Services</span></div>
-      <h2 class="section-heading">What I <em>ship</em>.</h2>
-      <p class="section-sub">Four capabilities I've refined over a decade — the ones I default to on day one of a new engagement.</p>
-    </div>
-
-    <div class="svcs">
-
-      <article class="svc reveal" data-spot>
-        <div class="svc__num"><span>/ 01</span> <span class="tag">CORE</span></div>
-        <div class="svc__glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M3 20h18M6 16V8m4 8V5m4 11v-7m4 7v-10"/>
-          </svg>
-        </div>
-        <h3 class="svc__title">Transit &amp; Operations Analytics</h3>
-        <p class="svc__desc">End-to-end intelligence for fleet-heavy operations — ridership forecasting, schedule adherence, headway planning, fleet utilization, and ITS integration.</p>
-        <div class="svc__tools">Python · SQL · AFC-BSS · AVLS · PIS</div>
-      </article>
-
-      <article class="svc reveal" data-spot>
-        <div class="svc__num"><span>/ 02</span></div>
-        <div class="svc__glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>
-          </svg>
-        </div>
-        <h3 class="svc__title">BI &amp; Executive Dashboards</h3>
-        <p class="svc__desc">Decision-grade dashboards in Power BI — from data modeling and DAX to row-level security, drill-through, and rollout. Built to be used, not just delivered.</p>
-        <div class="svc__tools">Power BI · DAX · M · Tableau · Looker</div>
-      </article>
-
-      <article class="svc reveal" data-spot>
-        <div class="svc__num"><span>/ 03</span></div>
-        <div class="svc__glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>
-          </svg>
-        </div>
-        <h3 class="svc__title">Predictive Modeling &amp; ML</h3>
-        <p class="svc__desc">Forecasting, classification, anomaly detection, and NLP pipelines — with feature engineering, benchmark suites, and explainability baked in so stakeholders trust the output.</p>
-        <div class="svc__tools">Scikit-learn · LightGBM · TensorFlow · Prophet</div>
-      </article>
-
-      <article class="svc reveal" data-spot>
-        <div class="svc__num"><span>/ 04</span> <span class="tag">GROWTH</span></div>
-        <div class="svc__glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/>
-          </svg>
-        </div>
-        <h3 class="svc__title">E-commerce &amp; Marketing Analytics</h3>
-        <p class="svc__desc">Amazon PPC optimization, conversion analysis, and multi-channel attribution. Models that actually lower ACoS while growing revenue — validated against six-figure ad budgets.</p>
-        <div class="svc__tools">Amazon Ads · GA4 · Meta · A/B Testing</div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SKILLS ==================== -->
-<section class="section" id="skills">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>04 · Skills</span></div>
-      <h2 class="section-heading">The <em>stack</em> I build with.</h2>
-      <p class="section-sub">Production-tested across transit systems, BI rollouts, and independent consulting. Filter by category.</p>
-    </div>
-
-    <div class="skills__filters reveal" role="tablist"></div>
-    <div class="skills__grid" id="skillsGrid"></div>
-  </div>
-</section>
-
-
-<!-- ==================== OPEN STUDIES ==================== -->
-<section class="section projects" id="studies">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>Open transit studies</span></div>
-      <h2 class="section-heading">Public transport, <em>from open data</em>.</h2>
-      <p class="section-sub">Independent analyses of metro, BRT and bus networks around the world, built only from public timetable data. Code and data tables are open on <a href="https://github.com/datawithowais" style="color:var(--accent)">GitHub</a> and <a href="https://www.kaggle.com/awaisakhan" style="color:var(--accent)">Kaggle</a>.</p>
-    </div>
-    <div class="proj-grid">
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 01</span>
-        <h3 class="proj-card__title">Bogotá TransMilenio: what the timetable says</h3>
-        <p class="proj-card__desc">Fleet in use through the day, frequency, scheduled speed, busiest stations and 24 data errors to fix, from the open GTFS feed of one of the world's largest BRT systems.</p>
-        <div class="xp__tags"><span class="xp__tag">GTFS</span><span class="xp__tag">BRT</span><span class="xp__tag">Python</span></div>
-      </a>
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 02</span>
-        <h3 class="proj-card__title">Can a BRT fleet go electric on today's timetable?</h3>
-        <p class="proj-card__desc">About 2,300 bus duties tested against battery range: 94% work on overnight charging with 250 km usable range, 53% with 200 km. Depot power is the critical path.</p>
-        <div class="xp__tags"><span class="xp__tag">Electric buses</span><span class="xp__tag">Charging</span><span class="xp__tag">Simulation</span></div>
-      </a>
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 03</span>
-        <h3 class="proj-card__title">Dubai metro, tram and bus: open timetable analysis</h3>
-        <p class="proj-card__desc">Evening peak fleet, feeder bus frequency, weekend service, the busiest bus corridors and station access, from Dubai RTA's open GTFS feed.</p>
-        <div class="xp__tags"><span class="xp__tag">GTFS</span><span class="xp__tag">Metro</span><span class="xp__tag">Bus network</span></div>
-      </a>
-
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 04</span>
-        <h3 class="proj-card__title">BRT around the world: Bogotá, Rio de Janeiro, Brisbane</h3>
-        <p class="proj-card__desc">One method, three systems: fleet peaks, scheduled speed, station loads and weekend service. Rio's faster buses cover 328 km a day against 233 km in Bogotá.</p>
-        <div class="xp__tags"><span class="xp__tag">GTFS</span><span class="xp__tag">BRT</span><span class="xp__tag">Comparison</span></div>
-      </a>
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 05</span>
-        <h3 class="proj-card__title">How many people will ride tomorrow? Chicago bus forecast</h3>
-        <p class="proj-card__desc">Daily ridership by route from open CTA data. A calendar model cuts error to 5.8% against 7.9% to 10.9% for simple rules, and the report shows where it fails: holidays and snow.</p>
-        <div class="xp__tags"><span class="xp__tag">Forecasting</span><span class="xp__tag">Machine learning</span><span class="xp__tag">Ridership</span></div>
-      </a>
-
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/pakistan-transit-open-data/" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 06</span>
-        <h3 class="proj-card__title">Peshawar BRT, Karachi and Islamabad CDA Metro from open data</h3>
-        <p class="proj-card__desc">Route coverage, people living within walking distance of a stop, stop spacing and frequency for three cities: 26.5% of Karachi and 24.3% of Islamabad live within 500 m of a route.</p>
-        <div class="xp__tags"><span class="xp__tag">Open data</span><span class="xp__tag">Accessibility</span><span class="xp__tag">Maps</span></div>
-      </a>
-
-      <a class="proj-card reveal" data-spot href="https://datawithowais.github.io/world-metro-atlas/" target="_blank" rel="noopener" style="display:block">
-        <span class="proj-card__num">/ 07</span>
-        <h3 class="proj-card__title">World Metro Atlas: 55 cities compared</h3>
-        <p class="proj-card__desc">Metro and urban rail systems from Paris, New York and Tokyo to Santiago, Cairo and Bangkok, measured one way from their open timetables: lines, stations, peak trains per hour, service hours and speed, with a page for every city.</p>
-        <div class="xp__tags"><span class="xp__tag">GTFS</span><span class="xp__tag">Metro</span><span class="xp__tag">55 cities</span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== PROJECTS ==================== -->
-<section class="section projects" id="projects">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>05 · Projects</span></div>
-      <h2 class="section-heading">Selected <em>work</em>.</h2>
-      <p class="section-sub">A mix of production deployments, analytics rollouts, and independent builds.</p>
-    </div>
-
-    <!-- Featured: EV Bus + ITS -->
-    <article class="proj--featured reveal">
+    <div class="role">
+      <div class="when">2015 – present</div>
       <div>
-        <div class="section-label" style="margin-bottom:14px"><span>Flagship · 2023–Present</span></div>
-        <h3 class="proj__title">EV Bus Route Feasibility &amp; Full ITS Deployment</h3>
-        <p class="proj__desc">
-          Led end-to-end feasibility analysis and route performance modeling for electric bus integration on a city bus network — then delivered full Intelligent Transportation System infrastructure: POS, OBUs, fare validators, route information boards, and AVLS/AFC-BSS integration with the central command and control centre.
-        </p>
-        <div class="proj__stats">
-          <div class="proj__stat"><div class="proj__stat-val">5</div><div class="proj__stat-label">Corridors</div></div>
-          <div class="proj__stat"><div class="proj__stat-val">ITS</div><div class="proj__stat-label">Full Stack</div></div>
-          <div class="proj__stat"><div class="proj__stat-val">EV</div><div class="proj__stat-label">Feasibility</div></div>
-        </div>
-        <div class="xp__tags">
-          <span class="xp__tag">ITS</span>
-          <span class="xp__tag">AFC-BSS · AVLS · PIS</span>
-          <span class="xp__tag">Route Modeling</span>
-          <span class="xp__tag">Power BI</span>
-        </div>
-      </div>
-
-      <!-- SVG viz -->
-      <div class="proj__viz">
-        <div class="proj__viz-head">
-          <span>ROUTE PERFORMANCE · 5 CORRIDORS</span>
-          <span>LIVE ●</span>
-        </div>
-        <svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;position:relative;z-index:2">
-          <defs>
-            <linearGradient id="ln" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stop-color="#e8b765" stop-opacity="0.5"/>
-              <stop offset="100%" stop-color="#e8b765" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <g stroke="rgba(255,255,255,0.06)" stroke-dasharray="2 4">
-            <line x1="30" y1="30"  x2="335" y2="30"/>
-            <line x1="30" y1="80"  x2="335" y2="80"/>
-            <line x1="30" y1="130" x2="335" y2="130"/>
-            <line x1="30" y1="180" x2="335" y2="180"/>
-          </g>
-          <g fill="#6b7690" font-family="JetBrains Mono, monospace" font-size="9">
-            <text x="0" y="33">100</text>
-            <text x="0" y="83">75</text>
-            <text x="0" y="133">50</text>
-            <text x="0" y="183">25</text>
-          </g>
-          <!-- Area under curve -->
-          <path d="M30,90 L90,70 L150,80 L210,40 L270,55 L330,35 L330,180 L30,180 Z" fill="url(#ln)" opacity="0.6"/>
-          <!-- Main line -->
-          <polyline points="30,90 90,70 150,80 210,40 270,55 330,35"
-            fill="none" stroke="#e8b765" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- Points -->
-          <g fill="#e8b765">
-            <circle cx="30"  cy="90" r="3"/>
-            <circle cx="90"  cy="70" r="3"/>
-            <circle cx="150" cy="80" r="3"/>
-            <circle cx="210" cy="40" r="4" stroke="#0a0e1a" stroke-width="2"/>
-            <circle cx="270" cy="55" r="3"/>
-            <circle cx="330" cy="35" r="3"/>
-          </g>
-          <g fill="#6b7690" font-family="JetBrains Mono, monospace" font-size="8">
-            <text x="26"  y="200">R01</text>
-            <text x="86"  y="200">R02</text>
-            <text x="146" y="200">R03</text>
-            <text x="206" y="200" fill="#e8b765">R04</text>
-            <text x="266" y="200">R05</text>
-            <text x="320" y="200">AVG</text>
-          </g>
-          <line x1="214" y1="40" x2="214" y2="28" stroke="#e8b765" stroke-width="1"/>
-          <text x="214" y="23" fill="#e8b765" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">94%</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- Project grid -->
-    <div class="proj-grid">
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 02</span>
-        <h3 class="proj-card__title">Bus Scheduling Optimization System</h3>
-        <p class="proj-card__desc">Python-based scheduling tools that aligned fleet dispatch with passenger demand patterns — improving headway consistency and reducing deadhead kilometres across corridors.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Python</span>
-          <span class="xp__tag">Optimization</span>
-          <span class="xp__tag">Demand Forecasting</span>
-        </div>
-      </article>
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 03</span>
-        <h3 class="proj-card__title">Operational KPI Dashboard</h3>
-        <p class="proj-card__desc">Real-time Power BI dashboards for fleet performance, schedule adherence, and multi-corridor ridership — the single surface senior leadership reviews every morning.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Power BI</span>
-          <span class="xp__tag">SQL</span>
-          <span class="xp__tag">Executive Reporting</span>
-        </div>
-      </article>
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 04</span>
-        <h3 class="proj-card__title">Seasonal &amp; Ramazan Schedule Analytics</h3>
-        <p class="proj-card__desc">Demand-responsive scheduling models for seasonal and festival periods — delivering cleaner headway intervals and improved fleet utilization validated against historical ridership.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Time Series</span>
-          <span class="xp__tag">Statsmodels</span>
-          <span class="xp__tag">Python</span>
-        </div>
-      </article>
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 05</span>
-        <h3 class="proj-card__title">Amazon Advertising Analytics</h3>
-        <p class="proj-card__desc">PPC optimization across <strong style="color:var(--accent)">$100K+ annual ad spend</strong>. Bid strategy modeling, keyword analysis, and performance forecasting — delivering measurable ACoS reduction.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Amazon Ads</span>
-          <span class="xp__tag">Statistical Modeling</span>
-          <span class="xp__tag">Attribution</span>
-        </div>
-      </article>
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 06</span>
-        <h3 class="proj-card__title">Global Economic &amp; Health Intelligence Dashboard</h3>
-        <p class="proj-card__desc">Independent build: Prophet-based forecasting, K-Means/DBSCAN clustering, Isolation Forest anomaly detection, and sentiment tracking — wrapped in a glassmorphism Streamlit UI.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Prophet</span>
-          <span class="xp__tag">Streamlit</span>
-          <span class="xp__tag">Plotly · 3D</span>
-        </div>
-      </article>
-
-      <article class="proj-card reveal" data-spot>
-        <span class="proj-card__num">/ 07</span>
-        <h3 class="proj-card__title">ITS Data Integrity Framework</h3>
-        <p class="proj-card__desc">Detection and resolution of anomalies across ITS-generated datasets — protecting the integrity of operational reporting that government stakeholders depend on.</p>
-        <div class="xp__tags">
-          <span class="xp__tag">Data Quality</span>
-          <span class="xp__tag">Python</span>
-          <span class="xp__tag">SQL</span>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ==================== WRITING ==================== -->
-<section class="section" id="writing">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>06 · Writing</span></div>
-      <h2 class="section-heading">Thoughts on <em>shipping</em> data.</h2>
-      <p class="section-sub">A few pieces from my LinkedIn — the themes I come back to when working with data teams.</p>
-    </div>
-
-    <div class="writing__grid">
-
-      <article class="essay reveal">
-        <div class="essay__quote-mark">"</div>
-        <p class="essay__text">
-          A 95% accurate model that <em>nobody acts on</em> equals zero value. The real product isn't the model — it's the decision it changes.
-        </p>
-        <div class="essay__meta">
-          <span>Oct 2025</span>
-          <span class="platform">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.8 5 6.3V21h-4v-5.3c0-1.3 0-3-1.8-3-1.9 0-2.2 1.4-2.2 2.9V21H9z"/></svg>
-            LinkedIn
-          </span>
-        </div>
-      </article>
-
-      <article class="essay reveal">
-        <div class="essay__quote-mark">"</div>
-        <p class="essay__text">
-          Data doesn't make decisions; <em>people do</em>. The best data work often happens away from the keyboard — in meetings, site visits, and casual conversations.
-        </p>
-        <div class="essay__meta">
-          <span>Aug 2025</span>
-          <span class="platform">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.8 5 6.3V21h-4v-5.3c0-1.3 0-3-1.8-3-1.9 0-2.2 1.4-2.2 2.9V21H9z"/></svg>
-            LinkedIn
-          </span>
-        </div>
-      </article>
-
-      <article class="essay reveal">
-        <div class="essay__quote-mark">"</div>
-        <p class="essay__text">
-          AI won't replace you — but your <em>old mindset</em> might. Prompt engineering is the new soft skill; AI fluency is the new digital literacy.
-        </p>
-        <div class="essay__meta">
-          <span>Jun 2025</span>
-          <span class="platform">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.8 5 6.3V21h-4v-5.3c0-1.3 0-3-1.8-3-1.9 0-2.2 1.4-2.2 2.9V21H9z"/></svg>
-            LinkedIn
-          </span>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ==================== CERTIFICATIONS MARQUEE ==================== -->
-<section class="certs" id="certs" aria-label="Certifications">
-  <div class="certs__label">
-    <strong>20+</strong> &nbsp;·&nbsp; Microsoft, Google &amp; Specialization Certifications &nbsp;·&nbsp; Verified
-  </div>
-  <div class="marquee" aria-hidden="false">
-    <div class="marquee__track" id="marqueeTrack">
-      <!-- injected by JS (duplicated for seamless loop) -->
-    </div>
-  </div>
-</section>
-
-<!-- ==================== CONTACT ==================== -->
-<section class="section" id="contact">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label"><span>07 · Contact</span></div>
-      <h2 class="section-heading">Let's build something <em>useful</em>.</h2>
-    </div>
-
-    <div class="contact__grid">
-      <div class="contact__intro reveal">
-        <p>
-          Looking for a senior data role, a BI rebuild, or a transit-analytics engagement? My inbox is open. The fastest path: a short email with context — I respond within 24 hours.
-        </p>
-
-        <ul class="contact__channels">
-          <li class="channel">
-            <span class="channel__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9 6 9-6M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>
-            </span>
-            <div class="channel__info">
-              <small>Email</small>
-              <a href="mailto:awaisafridi55@gmail.com" class="link-u"><strong>awaisafridi55@gmail.com</strong></a>
-            </div>
-          </li> 
-          <li class="channel">
-            <span class="channel__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </span>
-            <div class="channel__info">
-              <small>Location</small>
-              <strong>Open to KSA · UAE · Remote</strong>
-            </div>
-          </li>
+        <h3>Senior Data Analyst, Public Transport</h3>
+        <div class="org">Public transport authority · bus rapid transit and bus network</div>
+        <ul>
+          <li>Ridership, fleet and service performance reporting from fare collection (AFC) and vehicle location (AVL) data.</li>
+          <li>Field monitoring and inspection reporting systems used to track service quality across stations and routes.</li>
+          <li>Schedule and fleet analysis, including route planning for electric buses.</li>
+          <li>Data checks for intelligent transport systems: fare validators, on-board units and passenger information.</li>
         </ul>
-
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.8 5 6.3V21h-4v-5.3c0-1.3 0-3-1.8-3-1.9 0-2.2 1.4-2.2 2.9V21H9z"/></svg>
-          </a>
-          <a href="mailto:awaisafridi55@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9 6 9-6M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>
-          </a>
-        </div>
       </div>
+    </div>
 
-      <form class="form reveal" id="contactForm" method="POST" action="https://formspree.io/f/mvzdlaql">
-        <div class="form__row form__row--2">
-          <div class="field">
-            <label for="name">Full Name *</label>
-            <input id="name" name="name" type="text" required placeholder="Your name" />
-          </div>
-          <div class="field">
-            <label for="email">Email *</label>
-            <input id="email" name="email" type="email" required placeholder="you@company.com" />
-          </div>
-        </div>
-        <div class="form__row">
-          <div class="field">
-            <label for="subject">Subject *</label>
-            <input id="subject" name="subject" type="text" required placeholder="e.g. Senior Data Analyst role · KSA" />
-          </div>
-        </div>
-        <div class="form__row">
-          <div class="field">
-            <label for="message">Message *</label>
-            <textarea id="message" name="message" rows="5" required placeholder="Tell me about the problem you're solving…"></textarea>
-          </div>
-        </div>
-        <span class="magnetic" data-magnetic style="display:block">
-          <button type="submit" class="btn btn--primary" id="submitBtn" style="width:100%;justify-content:center;padding:16px">
-            <span class="btn__label">Send Message</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17l10-10M7 7h10v10"/></svg>
-          </button>
-        </span>
-        <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
-      </form>
+    <div class="role">
+      <div class="when">2018 – 2026</div>
+      <div>
+        <h3>Independent Data Consultant</h3>
+        <div class="org">Sigmatecs · part-time</div>
+        <ul>
+          <li>Forecasting models, dashboards and KPI design for small businesses.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== FOOTER ==================== -->
-<footer class="footer">
-  <div class="footer__inner">
+<section id="about" class="alt">
+  <div class="wrap two">
     <div>
-      <h2 class="footer__brand">Muhammad Owais<em>.</em></h2>
-      <p class="footer__tag">Transportation Data Scientist · AI &amp; ML. Open to KSA, UAE and remote engagements.</p>
+      <h2>About</h2>
+      <p>I am a data scientist who has spent his career in public transport. I know what an operations team needs from data: clear numbers on service delivered, fleet in use and passengers carried, and the reasons behind them.</p>
+      <p>My open studies apply that view to networks around the world, using the timetables that agencies publish. The aim is always the same: a result an operator or planner can act on.</p>
     </div>
-    <div class="footer__col">
-      <h4>Navigate</h4>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Projects</a></li>
-      </ul>
-    </div>
-    <div class="footer__col">
-      <h4>Elsewhere</h4>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="mailto:awaisafridi55@gmail.com">Email</a></li>
-              </ul>
+    <div>
+      <dl>
+        <dt>Education</dt><dd>MS Data Science, Riphah International University (2026)<br>BSc Chemical Engineering, University of Gujrat (2013)</dd>
+        <dt>Certifications</dt><dd>Microsoft Power BI, Microsoft Azure AI, Google Data Analytics, Google Business Intelligence</dd>
+        <dt>Tools</dt><dd>Python (pandas, scikit-learn, LightGBM), SQL, GeoPandas, Power BI</dd>
+        <dt>Methods</dt><dd>GTFS analysis, forecasting, simulation, accessibility mapping</dd>
+        <dt>Languages</dt><dd>English, Urdu, Punjabi</dd>
+      </dl>
     </div>
   </div>
-  <div class="footer__bottom">
-    <div>© 2026 · Muhammad Owais · All rights reserved</div>
-    <div><a href="#hero" class="link-u">Back to top ↑</a></div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Work with me</h2>
+    <p class="sub">Open to transit data roles and projects, remote or in KSA and the UAE. A short email with some context is the fastest way to reach me.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:awaisafridi55@gmail.com">awaisafridi55@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Muhammad Owais</span>
+    <span><a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">LinkedIn</a><a href="https://github.com/datawithowais">GitHub</a><a href="https://www.kaggle.com/awaisakhan">Kaggle</a></span>
   </div>
 </footer>
 
-<!-- ============================================================
-     SCRIPTS
-     ============================================================ -->
-<script>
-/* ==================== Cursor spotlight ==================== */
-document.addEventListener('pointermove', (e) => {
-  document.body.style.setProperty('--mx', e.clientX + 'px');
-  document.body.style.setProperty('--my', e.clientY + 'px');
-});
-
-/* ==================== Scroll progress + nav bg ==================== */
-const progress = document.getElementById('progress');
-const nav = document.getElementById('nav');
-document.addEventListener('scroll', () => {
-  const h = document.documentElement;
-  const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-  progress.style.width = pct + '%';
-  nav.classList.toggle('is-scrolled', h.scrollTop > 60);
-}, { passive: true });
-
-/* ==================== Mobile nav ==================== */
-const navToggle = document.getElementById('navToggle');
-navToggle?.addEventListener('click', () => {
-  nav.classList.toggle('is-open');
-  navToggle.setAttribute('aria-expanded', nav.classList.contains('is-open'));
-});
-document.querySelectorAll('.nav__links a').forEach(a => {
-  a.addEventListener('click', () => nav.classList.remove('is-open'));
-});
-
-/* ==================== Active nav link ==================== */
-const sections = document.querySelectorAll('section[id], header[id]');
-const navLinks = document.querySelectorAll('.nav__links a');
-const navObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      const id = e.target.getAttribute('id');
-      navLinks.forEach(l => l.classList.toggle('is-active',
-        l.getAttribute('href') === '#' + id));
-    }
-  });
-}, { rootMargin: '-40% 0px -55% 0px' });
-sections.forEach(s => navObs.observe(s));
-
-/* ==================== Reveal on scroll ==================== */
-const revealObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('is-visible');
-      revealObs.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
-
-/* ==================== Animated counters ==================== */
-const counters = document.querySelectorAll('[data-count]');
-const countObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target;
-    const target = parseFloat(el.dataset.count);
-    const suffix = el.dataset.suffix || '';
-    const dur = 1500;
-    const start = performance.now();
-    const tick = (now) => {
-      const t = Math.min(1, (now - start) / dur);
-      const eased = 1 - Math.pow(1 - t, 3);
-      el.textContent = Math.round(target * eased) + suffix;
-      if (t < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-    countObs.unobserve(el);
-  });
-}, { threshold: 0.5 });
-counters.forEach(c => countObs.observe(c));
-
-/* ==================== Magnetic buttons ==================== */
-document.querySelectorAll('[data-magnetic]').forEach(wrap => {
-  const strength = 0.25;
-  wrap.addEventListener('pointermove', (e) => {
-    const rect = wrap.getBoundingClientRect();
-    const x = (e.clientX - rect.left - rect.width / 2) * strength;
-    const y = (e.clientY - rect.top - rect.height / 2) * strength;
-    wrap.style.transform = `translate(${x}px, ${y}px)`;
-  });
-  wrap.addEventListener('pointerleave', () => {
-    wrap.style.transform = 'translate(0,0)';
-  });
-});
-
-/* ==================== Card spotlight (services + project cards) ==================== */
-document.querySelectorAll('[data-spot]').forEach(card => {
-  card.addEventListener('pointermove', (e) => {
-    const rect = card.getBoundingClientRect();
-    card.style.setProperty('--sx', (e.clientX - rect.left) + 'px');
-    card.style.setProperty('--sy', (e.clientY - rect.top) + 'px');
-  });
-});
-
-/* ==================== Skills data + render ==================== */
-const skillsData = [
-  // Languages
-  { name: 'Python',     cat: 'Lang' },
-  { name: 'SQL',        cat: 'Lang' },
-  { name: 'JavaScript', cat: 'Lang' },
-  { name: 'R',          cat: 'Lang' },
-  { name: 'DAX',        cat: 'Lang' },
-  { name: 'M (Power Query)', cat: 'Lang' },
-
-  // ML / AI
-  { name: 'Scikit-learn', cat: 'ML' },
-  { name: 'TensorFlow',   cat: 'ML' },
-  { name: 'Keras',        cat: 'ML' },
-  { name: 'LightGBM',     cat: 'ML' },
-  { name: 'Prophet',      cat: 'ML' },
-  { name: 'NLTK',         cat: 'ML' },
-  { name: 'SpaCy',        cat: 'ML' },
-  { name: 'Deep Learning', cat: 'ML' },
-  { name: 'NLP',          cat: 'ML' },
-  { name: 'Time Series',  cat: 'ML' },
-
-  // BI & Viz
-  { name: 'Power BI',     cat: 'BI' },
-  { name: 'Tableau',      cat: 'BI' },
-  { name: 'Matplotlib',   cat: 'BI' },
-  { name: 'Seaborn',      cat: 'BI' },
-  { name: 'Plotly',       cat: 'BI' },
-  { name: 'Excel (adv)',  cat: 'BI' },
-  { name: 'Google Sheets', cat: 'BI' },
-
-  // Data
-  { name: 'Pandas',       cat: 'Data' },
-  { name: 'NumPy',        cat: 'Data' },
-  { name: 'SQL DBs',      cat: 'Data' },
-  { name: 'ETL',          cat: 'Data' },
-  { name: 'Data Wrangling', cat: 'Data' },
-  { name: 'EDA',          cat: 'Data' },
-
-  // Cloud / Dev
-  { name: 'AWS (S3, EC2)', cat: 'Cloud' },
-  { name: 'Azure',         cat: 'Cloud' },
-  { name: 'Azure AI',      cat: 'Cloud' },
-  { name: 'Git',           cat: 'Cloud' },
-  { name: 'Jupyter',       cat: 'Cloud' },
-  { name: 'Google Colab',  cat: 'Cloud' },
-
-  // Domain
-  { name: 'ITS',               cat: 'Domain' },
-  { name: 'AFC-BSS',           cat: 'Domain' },
-  { name: 'AVLS',              cat: 'Domain' },
-  { name: 'Fleet Optimization', cat: 'Domain' },
-  { name: 'Demand Forecasting', cat: 'Domain' },
-  { name: 'Amazon PPC',         cat: 'Domain' },
-  { name: 'KPI Design',         cat: 'Domain' },
-  { name: 'GA4 · Meta Ads',     cat: 'Domain' },
-];
-
-const categories = ['All', 'Lang', 'ML', 'BI', 'Data', 'Cloud', 'Domain'];
-const catLabels = {
-  All: 'All',
-  Lang: 'Languages',
-  ML: 'AI / ML',
-  BI: 'BI & Viz',
-  Data: 'Data',
-  Cloud: 'Cloud & Dev',
-  Domain: 'Domain'
-};
-
-const filterWrap = document.querySelector('.skills__filters');
-const grid = document.getElementById('skillsGrid');
-
-categories.forEach((c, i) => {
-  const count = c === 'All' ? skillsData.length : skillsData.filter(s => s.cat === c).length;
-  const btn = document.createElement('button');
-  btn.className = 'filter-btn' + (i === 0 ? ' is-active' : '');
-  btn.dataset.cat = c;
-  btn.innerHTML = `${catLabels[c]} <span class="count">${count}</span>`;
-  filterWrap.appendChild(btn);
-});
-
-function skillIcon(name) {
-  const initials = name.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase();
-  return `<svg viewBox="0 0 40 40">
-    <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.35"/>
-    <text x="20" y="25" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="currentColor">${initials}</text>
-  </svg>`;
-}
-
-function renderSkills(filter = 'All') {
-  grid.innerHTML = '';
-  const list = filter === 'All' ? skillsData : skillsData.filter(s => s.cat === filter);
-  list.forEach((s, idx) => {
-    const el = document.createElement('div');
-    el.className = 'skill';
-    el.style.animationDelay = (idx * 25) + 'ms';
-    el.innerHTML = `
-      <div class="skill__icon" aria-hidden="true">${skillIcon(s.name)}</div>
-      <div class="skill__name">${s.name}</div>
-    `;
-    grid.appendChild(el);
-  });
-}
-renderSkills('All');
-
-filterWrap.addEventListener('click', (e) => {
-  const btn = e.target.closest('.filter-btn');
-  if (!btn) return;
-  filterWrap.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('is-active'));
-  btn.classList.add('is-active');
-  renderSkills(btn.dataset.cat);
-});
-
-/* ==================== Certifications marquee ==================== */
-const certs = [
-  { name: 'Google Data Analytics',         badge: 'PRO' },
-  { name: 'Google Business Intelligence',  badge: 'PRO' },
-  { name: 'Google Project Management',     badge: 'PRO' },
-  { name: 'Microsoft Power BI',            badge: 'MS' },
-  { name: 'Copilot for Power BI',          badge: 'MS' },
-  { name: 'Azure AI Fundamentals',         badge: 'MS' },
-  { name: 'Azure AI Services',             badge: 'MS' },
-  { name: 'Fundamentals of ML',            badge: 'MS' },
-  { name: 'Generative AI Fundamentals',    badge: 'MS' },
-  { name: 'Responsible GenAI',             badge: 'MS' },
-  { name: 'Azure Document Intelligence',   badge: 'MS' },
-  { name: 'Data Analytics Foundations',    badge: 'DL.AI' },
-  { name: 'Business Metrics · Duke',       badge: 'DUKE' },
-  { name: 'Data Science Math · Duke',      badge: 'DUKE' },
-  { name: 'Excel for Business · Macquarie', badge: 'MQ' },
-  { name: 'Creative & Critical Thinking',  badge: 'IBM' },
-  { name: 'Delivering with Agility',       badge: 'IBM' },
-  { name: 'DigiSkills BI · DSTP2.0',       badge: 'PK' },
-];
-
-const track = document.getElementById('marqueeTrack');
-function makeCertPill(c) {
-  return `<span class="cert-pill"><span class="cert-pill__badge">${c.badge}</span>${c.name}</span>`;
-}
-// Duplicate for seamless loop
-track.innerHTML = certs.map(makeCertPill).join('') + certs.map(makeCertPill).join('');
-
-/* ==================== Contact form — Formspree AJAX ==================== */
-const contactForm = document.getElementById('contactForm');
-const submitBtn   = document.getElementById('submitBtn');
-const formStatus  = document.getElementById('formStatus');
-const btnLabel    = submitBtn.querySelector('.btn__label');
-
-contactForm.addEventListener('submit', async (e) => {
-  e.preventDefault();
-
-  // Reset status
-  formStatus.className = 'form__status';
-  formStatus.textContent = '';
-
-  // Disable button + show sending state
-  submitBtn.disabled = true;
-  btnLabel.textContent = 'Sending…';
-
-  try {
-    const response = await fetch(contactForm.action, {
-      method: 'POST',
-      body: new FormData(contactForm),
-      headers: { 'Accept': 'application/json' }
-    });
-
-    if (response.ok) {
-      contactForm.reset();
-      formStatus.textContent = 'Thanks — your message has landed. I respond within 24 hours.';
-      formStatus.className = 'form__status form__status--ok is-visible';
-    } else {
-      const data = await response.json().catch(() => ({}));
-      const msg = (data.errors && data.errors.map(err => err.message).join(', '))
-        || 'Something went wrong. Please email me directly at awaisafridi55@gmail.com.';
-      formStatus.textContent = msg;
-      formStatus.className = 'form__status form__status--err is-visible';
-    }
-  } catch (err) {
-    formStatus.innerHTML = 'Network error — please email me directly at <a href="mailto:awaisafridi55@gmail.com">awaisafridi55@gmail.com</a>.';
-    formStatus.className = 'form__status form__status--err is-visible';
-  } finally {
-    submitBtn.disabled = false;
-    btnLabel.textContent = 'Send Message';
-  }
-});
-</script>
 </body>
 </html>
