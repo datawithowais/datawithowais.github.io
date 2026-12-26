@@ -6,6 +6,7 @@
 - [About Muhammad Owais](https://datawithowais.github.io/about/): who he is, what he studies, how to cite him
 
 ## Studies
+- [London buses are losing riders, most of all where service was cut](https://datawithowais.github.io/london-bus-performance/): 606 routes. Weekday riders fell 6.7% between autumn 2023 and autumn 2025. The typical route lost 15% where service was cut by more than 10%, and 6% where service stayed the same. Includes speed, extra waiting and people on board by stop.
 - [The riders missing from New York's bus numbers](https://datawithowais.github.io/new-york-bus-performance/): 345 routes, October 2026. Published ridership counts only paying riders; about 47% do not pay. Adds speed and reliability by route.
 - [Chicago Bus Route Performance](https://datawithowais.github.io/chicago-bus-performance/): 124 routes, September 2026. 40.9 riders per bus hour; growing, shrinking and quiet routes.
 - [World Metro Atlas](https://datawithowais.github.io/world-metro-atlas/): metro and urban rail in 55 cities on one method
