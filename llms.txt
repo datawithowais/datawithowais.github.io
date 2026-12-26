@@ -16,6 +16,14 @@
 - [Peshawar, Karachi and Islamabad](https://datawithowais.github.io/pakistan-transit-open-data/): coverage and walking access
 - [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
 
+## Articles
+- [Half of bus riders use the routes that come every ten minutes](https://datawithowais.github.io/articles/frequent-bus-routes/): In New York and Chicago, fewer than a quarter of bus routes run every ten minutes at midday. They carry almost half of all riders.
+- [How fast do city buses go?](https://datawithowais.github.io/articles/how-fast-do-city-buses-go/): New York buses average 8.1 mph (13 km/h) on weekdays, stops included, almost the same as in 2019. How that compares with Chicago and three bus rapid transit systems.
+- [What is a good number of riders per bus hour?](https://datawithowais.github.io/articles/riders-per-bus-hour/): The typical Chicago bus route carries 39 riders for every hour a bus is in service. How to work it out, what counts as high or low, and when the number misleads.
+- [How to measure bus reliability: four numbers and what they miss](https://datawithowais.github.io/articles/how-to-measure-bus-reliability/): Service delivered, even spacing, extra waiting time and trips on plan, explained with New York results. A network can run 95% of its buses and still leave riders waiting.
+- [Why ridership numbers do not agree](https://datawithowais.github.io/articles/what-ridership-numbers-count/): A ridership figure can count payments, door sensors or estimates. In New York, counting only people who pay leaves out nearly half of bus riders.
+- [Can an electric bus cover a full day of service?](https://datawithowais.github.io/articles/electric-bus-range/): Tested on 2,306 daily bus duties in Bogotá. With 250 km of usable range, 94% work on overnight charging alone. At 200 km it falls to 53%.
+
 ## Data
 - [Where to download bus ridership by route](https://datawithowais.github.io/bus-ridership-by-route/): checked guide to 11 open sources
 - [All datasets](https://datawithowais.github.io/#datasets)
