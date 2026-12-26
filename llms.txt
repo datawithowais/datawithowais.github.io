@@ -44,6 +44,10 @@
 ## Metro maps
 - [Metro and light rail maps of 290 cities](https://datawithowais.github.io/cities/): every line and station by name, from OpenStreetMap, with JSON for each city at https://datawithowais.github.io/cities/CITY/map.json
 
+## Bus maps
+- [London bus map](https://datawithowais.github.io/london-bus-map/): 670 routes, stops in order, live buses
+- [New York bus map](https://datawithowais.github.io/new-york-bus-map/): 345 routes, stops in order, riders and speed
+
 ## Data
 - [Bus rapid transit ridership and route data](https://datawithowais.github.io/brt-ridership-data/): Sunway BRT, New York Select Bus and Pittsburgh busway riders; Bogotá, Rio and Brisbane routes; CSV
 - [Where to download bus ridership by route](https://datawithowais.github.io/bus-ridership-by-route/): checked guide to 11 open sources

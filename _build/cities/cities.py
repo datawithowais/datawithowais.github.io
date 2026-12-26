@@ -19,7 +19,7 @@ def feeds(c):
         ok=mun or (b and b[0]<=c['lat']<=b[1] and b[2]<=c['lon']<=b[3] and (b[1]-b[0])*(b[3]-b[2])<2.5 and f['location.country_code']==c['cc'])
         if ok: o.append(f)
     return sorted(o,key=lambda f:(f['data_type']!='gtfs',f['provider']))[:14]
-STUDY={'london':[('london-bus-performance/','London bus routes compared')],'new-york':[('new-york-bus-performance/','New York bus routes compared')],'chicago':[('chicago-bus-performance/','Chicago bus routes compared')],'bogota':[('transmilenio-gtfs-analysis/output/ebus/','Electric bus test for TransMilenio')],'dubai':[('dubai-transit-gtfs-analysis/output/report.html','Dubai metro, bus and tram service')],'kuala-lumpur':[('brt-ridership-data/','Sunway BRT riders by station')]}
+STUDY={'london':[('london-bus-map/','London bus map with live buses'),('london-bus-performance/','London bus routes compared')],'new-york':[('new-york-bus-map/','New York bus map, every route and stop'),('new-york-bus-performance/','New York bus routes compared')],'chicago':[('chicago-bus-performance/','Chicago bus routes compared')],'bogota':[('transmilenio-gtfs-analysis/output/ebus/','Electric bus test for TransMilenio')],'dubai':[('dubai-transit-gtfs-analysis/output/report.html','Dubai metro, bus and tram service')],'kuala-lumpur':[('brt-ridership-data/','Sunway BRT riders by station')]}
 used=set();CT=[]
 for o in OUT:
     c=dict(o['city']); c['name']=FIX.get(c['name'],c['name']); st=[i for i,s in enumerate(o['S']) if s['L']]
