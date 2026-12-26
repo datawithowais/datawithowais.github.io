@@ -1,0 +1,27 @@
+name: Tell search engines about new articles
+on:
+  push:
+    branches: [main]
+    paths: ['feed.xml']
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the page to be live, then send IndexNow
+        run: |
+          python3 - <<'PY'
+          import json,time,urllib.request as r
+          S='https://datawithowais.github.io/';K='59ffda9a1a1f94345e9d6e93d6fb3eed'
+          u=S+'articles/'+json.load(open('_build/articles.json',encoding='utf-8'))[0]['slug']+'/'
+          for _ in range(40):
+              try:
+                  if r.urlopen(u,timeout=20).status==200: break
+              except Exception: pass
+              time.sleep(15)
+          else: raise SystemExit('page not live: '+u)
+          q=r.Request('https://api.indexnow.org/indexnow',json.dumps({'host':'datawithowais.github.io','key':K,'keyLocation':S+K+'.txt','urlList':[S,S+'articles/',u]}).encode(),{'Content-Type':'application/json; charset=utf-8'})
+          print(u,r.urlopen(q,timeout=30).status)
+          PY

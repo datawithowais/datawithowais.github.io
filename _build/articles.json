@@ -1,0 +1,86 @@
+[
+ {
+  "slug": "metro-first-last-train-times",
+  "title": "What time does the metro close? First and last trains in 54 systems",
+  "desc": "Weekday first and last train times for 54 metro and urban rail systems, from Paris and Berlin to Dubai, Santiago and Toronto. Marseille closes first, at 21:30.",
+  "t": "2026-12-26T18:04:00Z"
+ },
+ {
+  "slug": "most-frequent-metro-lines",
+  "title": "The most frequent metro lines tend to have no driver",
+  "desc": "Trains leave every 80 seconds in Lille. Of the nine most frequent metro lines in 54 systems with open schedules, seven run without a driver.",
+  "t": "2026-12-26T18:02:00Z"
+ },
+ {
+  "slug": "fastest-and-slowest-metros",
+  "title": "The fastest and slowest metros in 55 systems",
+  "desc": "San Francisco’s BART averages 56 km/h with stops. The Paris Metro manages 26. What decides how fast a metro feels, with the figure for every system.",
+  "t": "2026-12-26T18:00:00Z"
+ },
+ {
+  "slug": "sunday-metro-service",
+  "title": "Which metros cut the most trains on Sunday?",
+  "desc": "The typical metro runs about seven Sunday trains for every ten on a weekday. In some cities it is fewer than five. Figures for 46 systems.",
+  "t": "2026-12-26T17:58:00Z"
+ },
+ {
+  "slug": "bus-ridership-2026",
+  "title": "Bus ridership in 2026: New York and Chicago grew while London shrank",
+  "desc": "Weekday bus riders rose 3.7% in New York and 2.3% in Chicago in a year, while London’s bus journeys fell 3%. A look at four systems with open data.",
+  "t": "2026-12-26T17:50:00Z"
+ },
+ {
+  "slug": "slowest-london-bus-routes",
+  "title": "The ten slowest busy bus routes in London",
+  "desc": "Route 22 from Putney Common to Oxford Circus is scheduled at 5.6 mph. These are the ten slowest London bus routes with at least 5,000 riders a day.",
+  "t": "2026-12-26T17:45:00Z"
+ },
+ {
+  "slug": "fullest-london-buses-rush-hour",
+  "title": "The fullest London bus routes at their busiest hour",
+  "desc": "On route 117, 92% of places are taken for a whole hour in the morning. The ten London bus routes that get fullest, where it happens and when.",
+  "t": "2026-12-26T17:40:00Z"
+ },
+ {
+  "slug": "slowest-new-york-bus-routes",
+  "title": "New York’s slowest busy bus routes in 2026",
+  "desc": "The M42 averages 4.9 mph on weekdays. The ten slowest New York bus routes that carry at least 10,000 people a day, and how they compare with 2019.",
+  "t": "2026-12-26T17:35:00Z"
+ },
+ {
+  "slug": "frequent-bus-routes",
+  "title": "Half of bus riders use the routes that come every ten minutes",
+  "desc": "In New York and Chicago, fewer than a quarter of bus routes run every ten minutes at midday. They carry almost half of all riders.",
+  "t": "2026-12-26T16:00:00Z"
+ },
+ {
+  "slug": "how-fast-do-city-buses-go",
+  "title": "How fast do city buses go?",
+  "desc": "New York buses average 8.1 mph (13 km/h) on weekdays, stops included, almost the same as in 2019. How that compares with Chicago and three bus rapid transit systems.",
+  "t": "2026-12-26T15:55:00Z"
+ },
+ {
+  "slug": "riders-per-bus-hour",
+  "title": "What is a good number of riders per bus hour?",
+  "desc": "The typical Chicago bus route carries 39 riders for every hour a bus is in service. How to work it out, what counts as high or low, and when the number misleads.",
+  "t": "2026-12-26T15:50:00Z"
+ },
+ {
+  "slug": "how-to-measure-bus-reliability",
+  "title": "How to measure bus reliability: four numbers and what they miss",
+  "desc": "Service delivered, even spacing, extra waiting time and trips on plan, explained with New York results. A network can run 95% of its buses and still leave riders waiting.",
+  "t": "2026-12-26T15:45:00Z"
+ },
+ {
+  "slug": "what-ridership-numbers-count",
+  "title": "Why ridership numbers do not agree",
+  "desc": "A ridership figure can count payments, door sensors or estimates. In New York, counting only people who pay leaves out nearly half of bus riders.",
+  "t": "2026-12-26T15:40:00Z"
+ },
+ {
+  "slug": "electric-bus-range",
+  "title": "Can an electric bus cover a full day of service?",
+  "desc": "Tested on 2,306 daily bus duties in Bogotá. With 250 km of usable range, 94% work on overnight charging alone. At 200 km it falls to 53%.",
+  "t": "2026-12-26T15:35:00Z"
+ }
+]
