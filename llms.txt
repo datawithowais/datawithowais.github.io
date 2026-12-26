@@ -1,0 +1,24 @@
+# Muhammad Owais: public transport studies and open data
+
+> Muhammad Owais is a data scientist who studies public transport: bus route performance, bus rapid transit, metro service, electric buses and ridership data. This site holds his studies and free datasets. Each study gives its method, limits and data.
+
+## About
+- [About Muhammad Owais](https://datawithowais.github.io/about/): who he is, what he studies, how to cite him
+
+## Studies
+- [The riders missing from New York's bus numbers](https://datawithowais.github.io/new-york-bus-performance/): 345 routes, October 2026. Published ridership counts only paying riders; about 47% do not pay. Adds speed and reliability by route.
+- [Chicago Bus Route Performance](https://datawithowais.github.io/chicago-bus-performance/): 124 routes, September 2026. 40.9 riders per bus hour; growing, shrinking and quiet routes.
+- [World Metro Atlas](https://datawithowais.github.io/world-metro-atlas/): metro and urban rail in 55 cities on one method
+- [Dubai metro, tram and bus](https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html): what the published schedule shows
+- [TransMilenio, Bogota](https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html): scheduled service of a large BRT system
+- [Electric bus test for TransMilenio](https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/): 2,300 bus duties against battery range
+- [Bogota, Rio de Janeiro and Brisbane BRT compared](https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html)
+- [Peshawar, Karachi and Islamabad](https://datawithowais.github.io/pakistan-transit-open-data/): coverage and walking access
+- [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
+
+## Data
+- [Where to download bus ridership by route](https://datawithowais.github.io/bus-ridership-by-route/): checked guide to 11 open sources
+- [All datasets](https://datawithowais.github.io/#datasets)
+- [New York route performance CSV](https://datawithowais.github.io/new-york-bus-performance/data/route_performance.csv)
+- [Chicago route performance CSV](https://datawithowais.github.io/chicago-bus-performance/data/route_performance.csv)
+- [Kaggle](https://www.kaggle.com/awaisakhan)

@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://datawithowais.github.io/</loc></url>
-  <url><loc>https://datawithowais.github.io/new-york-bus-performance/</loc></url>
-  <url><loc>https://datawithowais.github.io/chicago-bus-performance/</loc></url>
+  <url><loc>https://datawithowais.github.io/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://datawithowais.github.io/about/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://datawithowais.github.io/bus-ridership-by-route/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://datawithowais.github.io/new-york-bus-performance/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://datawithowais.github.io/chicago-bus-performance/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://datawithowais.github.io/transmilenio-gtfs-analysis/output/report.html</loc></url>
   <url><loc>https://datawithowais.github.io/transmilenio-gtfs-analysis/output/ebus/</loc></url>
   <url><loc>https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html</loc></url>
