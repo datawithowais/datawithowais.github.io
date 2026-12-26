@@ -2,6 +2,12 @@
 
 Pick the one with the clearest real finding. Vary city and subject from day to day. Drop a topic if the data shows nothing interesting.
 
+## Read first: what the data files leave out
+- Chicago `monthly_weekday_riders.csv` holds only the 124 routes running today. For city totals use `network_weekday_riders.csv`, which has every route. Routes withdrawn since 2001 are missing from the route file.
+- Chicago changed its rider count from January 2025. It raised the 2025 bus total by 8.5%. Comparisons across that date mix two methods: say so, or avoid them. September 2025 against September 2026 is fine.
+- Chicago's count includes riders recorded as not paying. New York's does not.
+- Before calling a sum of routes a city total, check it against a published total.
+
 ## London (london-bus-performance/data/)
 - [ ] London routes where riders wait longest beyond the plan (extra_wait_min against its standard)
 - [ ] The London routes that gained riders, and why some gains are only route changes

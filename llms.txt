@@ -18,7 +18,7 @@
 - [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
 
 ## Articles
-- [Chicago lost more bus riders before 2020 than it is still missing](https://datawithowais.github.io/articles/chicago-bus-riders-lost-before-2020/): Weekday bus boardings in Chicago fell by 204,000 from 2008 to 2019. The gap between 2019 and 2026 is smaller, even allowing for a new way of counting.
+- [Chicago lost more bus riders before 2020 than it is still missing](https://datawithowais.github.io/articles/chicago-bus-riders-lost-before-2020/): Weekday bus boardings in Chicago fell by 274,000 from 2008 to 2019. The gap between 2019 and 2026 is smaller, even allowing for a new way of counting.
 - [What time does the metro close? First and last trains in 54 systems](https://datawithowais.github.io/articles/metro-first-last-train-times/): Weekday first and last train times for 54 metro and urban rail systems, from Paris and Berlin to Dubai, Santiago and Toronto. Marseille closes first, at 21:30.
 - [The most frequent metro lines tend to have no driver](https://datawithowais.github.io/articles/most-frequent-metro-lines/): Trains leave every 80 seconds in Lille. Of the nine most frequent metro lines in 54 systems with open schedules, seven run without a driver.
 - [The fastest and slowest metros in 55 systems](https://datawithowais.github.io/articles/fastest-and-slowest-metros/): San Francisco’s BART averages 56 km/h with stops. The Paris Metro manages 26. What decides how fast a metro feels, with the figure for every system.
