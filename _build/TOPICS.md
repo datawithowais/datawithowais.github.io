@@ -16,7 +16,7 @@ Pick the one with the clearest real finding. Vary city and subject from day to d
 - [ ] New York express buses: how fast are they
 ## Chicago (chicago-bus-performance/data/)
 - [ ] Chicago bus routes gaining riders fastest
-- [ ] Chicago bus ridership over 25 years: what never came back
+- [x] Chicago bus ridership over 25 years: what never came back (2026-12-26)
 - [ ] Chicago's quietest bus routes for the service they get
 ## Bus rapid transit (brt-ridership-data/data/, and https://github.com/datawithowais/brt-cities-gtfs-comparison folder output/)
 - [ ] Where people travel on the Sunway BRT: the busiest station pairs
@@ -33,3 +33,6 @@ Pick the one with the clearest real finding. Vary city and subject from day to d
 - [ ] Saturday metro service compared
 - [ ] Barcelona, Lisbon or Milan line by line
 - [ ] Dubai Metro and the city's buses (https://github.com/datawithowais/dubai-transit-gtfs-analysis)
+## Ideas added later
+- [ ] Chicago route 79 and other big routes: ridership since 2001, month by month
+- [ ] Chicago: which few bus routes carry more people than in 2008 (check route changes first)
