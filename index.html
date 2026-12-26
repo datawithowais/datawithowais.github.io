@@ -172,6 +172,12 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
   dl{grid-template-columns:1fr;gap:4px}
   dd{margin-bottom:12px}
 }
+.dsets{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.ds{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:16px;margin-top:16px}
+.ds th,.ds td{text-align:left;padding:10px 10px 8px 0;border-bottom:1px solid var(--rule);font-weight:400}
+.ds thead th{font-size:14px;font-weight:600;color:var(--slate)}.ds tbody th{font-weight:600}
+.srcs{margin-top:28px;max-width:46em}
+@media(max-width:900px){.dsets{grid-template-columns:1fr;gap:44px}.ds{font-size:15px}}
 </style>
 </head>
 <body>
@@ -182,6 +188,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
     <nav>
       <a href="#services">Consulting</a>
       <a href="#studies">Studies</a>
+      <a href="#datasets">Datasets</a>
       <a href="#experience">Experience</a>
       <a href="#credentials">Credentials</a>
       <a href="#contact">Contact</a>
@@ -321,6 +328,12 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
     <div class="group bus">
       <div class="group-title"><i style="background:var(--bus)"></i>Bus networks and demand</div>
       <ul class="stops">
+        <li><a class="stop" id="s-chicago-routes" href="chicago-bus-performance/">
+          <span class="dot"></span>
+          <div><h3>Chicago Bus Route Performance</h3><p>A live dashboard: which routes are filling up, which are losing riders and which are quiet for the service they get. Every figure can be downloaded.</p></div>
+          <div class="fig"><b>40.9</b><span>riders for every hour a bus is in service, 124 routes</span></div>
+          <div class="thumb"><img src="chicago-bus-performance/preview.png" alt="" loading="lazy"></div>
+        </a></li>
         <li><a class="stop" id="s-pk" href="https://datawithowais.github.io/pakistan-transit-open-data/">
           <span class="dot"></span>
           <div><h3>Karachi, Peshawar BRT and Islamabad CDA Metro</h3><p>Route coverage, people within walking distance of a stop, stop spacing and frequency for three cities.</p></div>
@@ -335,23 +348,48 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
         </a></li>
       </ul>
     </div>
-
-    <div class="open">
-      <div>
-        <h3>Datasets and notebooks</h3>
-        <p>16 public datasets of scheduled service, and a notebook for each of 11 cities.</p>
-        <a href="https://www.kaggle.com/awaisakhan">Kaggle profile</a>
-      </div>
-      <div>
-        <h3>Code</h3>
-        <p>Every study can be rebuilt from the raw feed, so each number can be checked.</p>
-        <a href="https://github.com/datawithowais">GitHub profile</a>
-      </div>
-    </div>
   </div>
 </section>
 
-<section class="band" id="experience">
+<section class="band" id="datasets">
+  <div class="wrap">
+    <h2>Datasets</h2>
+    <p class="lede">18 open datasets for anyone who studies or runs public transport. Download them, check them and use them in your own work.</p>
+    <div class="dsets">
+      <div>
+        <div class="group-title"><i style="background:var(--metro)"></i>Metro and rail</div>
+        <table class="ds"><thead><tr><th>Dataset</th><th>Data</th><th>Charts</th><th>Results</th></tr></thead><tbody>
+          <tr><th scope="row">New York Subway</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/new-york-subway-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/new-york-subway-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/new-york.html">Study</a></td></tr>
+          <tr><th scope="row">Paris Metro</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/paris-metro-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/paris-metro-in-10-charts-gtfs-service-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/paris.html">Study</a></td></tr>
+          <tr><th scope="row">Tokyo Toei Subway</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/tokyo-toei-subway-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/tokyo-toei-subway-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/tokyo-toei.html">Study</a></td></tr>
+          <tr><th scope="row">Berlin U-Bahn</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/berlin-u-bahn-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/berlin-u-bahn-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/berlin.html">Study</a></td></tr>
+          <tr><th scope="row">Madrid Metro</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/madrid-metro-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/madrid-metro-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/madrid.html">Study</a></td></tr>
+          <tr><th scope="row">Santiago Metro</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/santiago-metro-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/santiago-metro-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/santiago.html">Study</a></td></tr>
+          <tr><th scope="row">Bangkok rail transit</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/bangkok-rail-transit-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/bangkok-rail-transit-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/bangkok.html">Study</a></td></tr>
+          <tr><th scope="row">Kuala Lumpur rail transit</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/kuala-lumpur-rail-transit-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/kuala-lumpur-rail-in-10-charts-gtfs-analysis">Notebook</a></td><td><a href="world-metro-atlas/cities/kuala-lumpur.html">Study</a></td></tr>
+        </tbody></table>
+      </div>
+      <div>
+        <div class="group-title"><i style="background:var(--bus)"></i>Bus and bus rapid transit</div>
+        <table class="ds"><thead><tr><th>Dataset</th><th>Data</th><th>Charts</th><th>Results</th></tr></thead><tbody>
+          <tr><th scope="row">Chicago route performance</th><td><a href="chicago-bus-performance/data/route_performance.csv" download>CSV</a></td><td></td><td><a href="chicago-bus-performance/">Study</a></td></tr>
+          <tr><th scope="row">Chicago ridership forecasts</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/chicago-bus-ridership-forecasts-and-backtests">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/can-you-trust-chicago-bus-ridership-forecasts">Notebook</a></td><td><a href="cta-bus-ridership-forecast/output/report.html">Study</a></td></tr>
+          <tr><th scope="row">Chicago forecast ranges</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/chicago-bus-ridership-prediction-intervals">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/when-chicago-bus-routes-miss-together">Notebook</a></td><td></td></tr>
+          <tr><th scope="row">Bogotá BRT schedule and electric bus</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/bogota-brt-timetable-kpis-and-e-bus-feasibility">Kaggle</a></td><td></td><td><a href="transmilenio-gtfs-analysis/output/report.html">Study</a></td></tr>
+          <tr><th scope="row">Bogotá, Rio and Brisbane BRT</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/brt-systems-compared-bogota-rio-brisbane">Kaggle</a></td><td></td><td><a href="brt-cities-gtfs-comparison/output/report.html">Study</a></td></tr>
+          <tr><th scope="row">Dubai metro, tram and bus</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/dubai-metro-tram-and-bus-timetable-analysis">Kaggle</a></td><td></td><td><a href="dubai-transit-gtfs-analysis/output/report.html">Study</a></td></tr>
+          <tr><th scope="row">Peshawar BRT</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/peshawar-brt-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/peshawar-brt-in-8-charts-gtfs-analysis">Notebook</a></td><td><a href="pakistan-transit-open-data/peshawar.html">Study</a></td></tr>
+          <tr><th scope="row">Karachi bus network</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/karachi-bus-network-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/karachi-bus-network-in-8-charts-gtfs-analysis">Notebook</a></td><td><a href="pakistan-transit-open-data/karachi.html">Study</a></td></tr>
+          <tr><th scope="row">Islamabad CDA Metro</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/islamabad-cda-metro-gtfs-service-data">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/islamabad-cda-metro-in-9-charts-gtfs-analysis">Notebook</a></td><td><a href="pakistan-transit-open-data/islamabad.html">Study</a></td></tr>
+          <tr><th scope="row">Access to transit, three cities</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/peshawar-karachi-islamabad-transit-access">Kaggle</a></td><td></td><td><a href="pakistan-transit-open-data/">Study</a></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <p class="srcs">The data is also on <a href="https://www.kaggle.com/awaisakhan">Kaggle</a>. The code behind every study is on <a href="https://github.com/datawithowais">GitHub</a>, so each number can be checked.</p>
+  </div>
+</section>
+
+<section class="band tint" id="experience">
   <div class="wrap">
     <h2>Experience</h2>
     <div class="timeline">
@@ -379,7 +417,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
   </div>
 </section>
 
-<section class="band tint" id="credentials">
+<section class="band" id="credentials">
   <div class="wrap cred">
     <div>
       <h2>How I work</h2>
