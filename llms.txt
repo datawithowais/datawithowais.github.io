@@ -24,6 +24,13 @@
 - [Why ridership numbers do not agree](https://datawithowais.github.io/articles/what-ridership-numbers-count/): A ridership figure can count payments, door sensors or estimates. In New York, counting only people who pay leaves out nearly half of bus riders.
 - [Can an electric bus cover a full day of service?](https://datawithowais.github.io/articles/electric-bus-range/): Tested on 2,306 daily bus duties in Bogotá. With 250 km of usable range, 94% work on overnight charging alone. At 200 km it falls to 53%.
 
+## Calculators
+- [Bus fleet size calculator](https://datawithowais.github.io/tools/bus-fleet-size-calculator/): How many buses does a route need? Enter length, speed, layover and frequency to get buses in service, spares and round trip time, with the formula.
+- [Bus frequency calculator](https://datawithowais.github.io/tools/bus-frequency-calculator/): How often should a bus run? Enter peak riders at the busiest point, bus capacity and planned load to get buses per hour and minutes between buses.
+- [Electric bus range calculator](https://datawithowais.github.io/tools/electric-bus-range-calculator/): Will an electric bus last the day? Enter battery size, usable share, battery health and energy use to get real range, shortfall and charging time.
+- [Riders per bus hour calculator](https://datawithowais.github.io/tools/riders-per-bus-hour-calculator/): Work out riders per bus hour for a bus route and see how it ranks against 124 Chicago routes and 342 New York routes.
+- [Glossary](https://datawithowais.github.io/glossary/): 30 public transport terms in plain English
+
 ## Data
 - [Bus rapid transit ridership and route data](https://datawithowais.github.io/brt-ridership-data/): Sunway BRT, New York Select Bus and Pittsburgh busway riders; Bogotá, Rio and Brisbane routes; CSV
 - [Where to download bus ridership by route](https://datawithowais.github.io/bus-ridership-by-route/): checked guide to 11 open sources
