@@ -1,0 +1,866 @@
+month,route,route_name,day_type,average_daily_riders,days
+2017-01,G2,West Busway,saturday,932.2,4
+2017-02,G2,West Busway,saturday,1063.5,4
+2017-03,G2,West Busway,saturday,944.5,4
+2017-04,G2,West Busway,saturday,1042.6,5
+2017-05,G2,West Busway,saturday,1114.2,4
+2017-06,G2,West Busway,saturday,1183.5,4
+2017-07,G2,West Busway,saturday,1065.6,5
+2017-08,G2,West Busway,saturday,1115.5,4
+2017-09,G2,West Busway,saturday,1094.4,5
+2017-10,G2,West Busway,saturday,1090.5,4
+2017-11,G2,West Busway,saturday,930.2,4
+2017-12,G2,West Busway,saturday,849.4,5
+2018-01,G2,West Busway,saturday,711.8,4
+2018-02,G2,West Busway,saturday,924.2,4
+2018-03,G2,West Busway,saturday,936.2,5
+2018-04,G2,West Busway,saturday,1021.2,4
+2018-05,G2,West Busway,saturday,1132.5,4
+2018-06,G2,West Busway,saturday,1171.8,5
+2018-07,G2,West Busway,saturday,1092.8,4
+2018-08,G2,West Busway,saturday,1371.2,4
+2018-09,G2,West Busway,saturday,1179.0,5
+2018-10,G2,West Busway,saturday,1090.8,4
+2018-11,G2,West Busway,saturday,859.8,4
+2018-12,G2,West Busway,saturday,1060.2,5
+2019-01,G2,West Busway,saturday,884.2,4
+2019-02,G2,West Busway,saturday,991.5,4
+2019-03,G2,West Busway,saturday,862.4,5
+2019-04,G2,West Busway,saturday,1129.0,4
+2019-05,G2,West Busway,saturday,1164.5,4
+2019-06,G2,West Busway,saturday,1086.2,5
+2019-07,G2,West Busway,saturday,943.2,4
+2019-08,G2,West Busway,saturday,1170.0,5
+2019-09,G2,West Busway,saturday,1142.8,4
+2019-10,G2,West Busway,saturday,1053.5,4
+2019-11,G2,West Busway,saturday,940.6,5
+2019-12,G2,West Busway,saturday,934.0,4
+2020-01,G2,West Busway,saturday,951.0,4
+2020-02,G2,West Busway,saturday,831.2,5
+2020-03,G2,West Busway,saturday,635.2,4
+2020-04,G2,West Busway,saturday,458.5,4
+2020-05,G2,West Busway,saturday,607.4,5
+2020-06,G2,West Busway,saturday,724.5,4
+2020-07,G2,West Busway,saturday,544.0,3
+2020-08,G2,West Busway,saturday,537.2,5
+2020-09,G2,West Busway,saturday,563.8,4
+2020-10,G2,West Busway,saturday,551.2,5
+2020-11,G2,West Busway,saturday,510.5,4
+2020-12,G2,West Busway,saturday,421.8,4
+2021-01,G2,West Busway,saturday,448.2,5
+2021-02,G2,West Busway,saturday,402.0,4
+2021-03,G2,West Busway,saturday,482.8,4
+2021-04,G2,West Busway,saturday,536.5,4
+2021-05,G2,West Busway,saturday,570.4,5
+2021-06,G2,West Busway,saturday,699.8,4
+2021-07,G2,West Busway,saturday,541.4,5
+2021-08,G2,West Busway,saturday,682.2,4
+2021-09,G2,West Busway,saturday,716.8,4
+2021-10,G2,West Busway,saturday,654.2,5
+2021-11,G2,West Busway,saturday,611.0,4
+2021-12,G2,West Busway,saturday,564.3,3
+2022-01,G2,West Busway,saturday,435.2,4
+2022-02,G2,West Busway,saturday,536.5,4
+2022-03,G2,West Busway,saturday,635.8,4
+2022-04,G2,West Busway,saturday,652.0,5
+2022-05,G2,West Busway,saturday,702.8,4
+2022-06,G2,West Busway,saturday,746.5,4
+2022-07,G2,West Busway,saturday,688.0,5
+2022-08,G2,West Busway,saturday,738.2,4
+2022-09,G2,West Busway,saturday,754.8,4
+2022-10,G2,West Busway,saturday,674.2,5
+2022-11,G2,West Busway,saturday,630.0,4
+2022-12,G2,West Busway,saturday,510.8,5
+2023-01,G2,West Busway,saturday,503.5,4
+2023-02,G2,West Busway,saturday,530.8,4
+2023-03,G2,West Busway,saturday,582.2,4
+2023-04,G2,West Busway,saturday,598.6,5
+2023-05,G2,West Busway,saturday,664.5,4
+2023-06,G2,West Busway,saturday,796.0,4
+2023-07,G2,West Busway,saturday,751.8,5
+2023-08,G2,West Busway,saturday,746.2,4
+2023-09,G2,West Busway,saturday,744.2,5
+2023-10,G2,West Busway,saturday,665.5,4
+2023-11,G2,West Busway,saturday,605.5,4
+2023-12,G2,West Busway,saturday,643.0,5
+2024-01,G2,West Busway,saturday,511.5,4
+2024-02,G2,West Busway,saturday,553.2,4
+2024-03,G2,West Busway,saturday,546.4,5
+2024-04,G2,West Busway,saturday,689.8,4
+2024-05,G2,West Busway,saturday,676.2,4
+2024-06,G2,West Busway,saturday,763.2,5
+2024-07,G2,West Busway,saturday,666.2,4
+2024-08,G2,West Busway,saturday,682.8,5
+2024-09,G2,West Busway,saturday,730.0,4
+2024-10,G2,West Busway,saturday,658.2,4
+2024-11,G2,West Busway,saturday,644.2,5
+2024-12,G2,West Busway,saturday,567.0,4
+2025-01,G2,West Busway,saturday,455.2,4
+2025-02,G2,West Busway,saturday,464.8,4
+2025-03,G2,West Busway,saturday,609.6,5
+2025-04,G2,West Busway,saturday,608.8,4
+2025-05,G2,West Busway,saturday,697.6,5
+2025-06,G2,West Busway,saturday,721.0,4
+2025-07,G2,West Busway,saturday,605.8,4
+2025-08,G2,West Busway,saturday,697.2,5
+2025-09,G2,West Busway,saturday,673.5,4
+2025-10,G2,West Busway,saturday,736.2,4
+2025-11,G2,West Busway,saturday,646.4,5
+2025-12,G2,West Busway,saturday,542.8,4
+2026-01,G2,West Busway,saturday,451.6,5
+2026-02,G2,West Busway,saturday,593.8,4
+2026-03,G2,West Busway,saturday,640.0,4
+2026-04,G2,West Busway,saturday,760.8,4
+2017-01,G2,West Busway,sunday,561.4,5
+2017-02,G2,West Busway,sunday,588.5,4
+2017-03,G2,West Busway,sunday,693.8,4
+2017-04,G2,West Busway,sunday,815.4,5
+2017-05,G2,West Busway,sunday,834.0,5
+2017-06,G2,West Busway,sunday,784.5,4
+2017-07,G2,West Busway,sunday,892.7,6
+2017-08,G2,West Busway,sunday,798.5,4
+2017-09,G2,West Busway,sunday,849.4,5
+2017-10,G2,West Busway,sunday,733.8,5
+2017-11,G2,West Busway,sunday,616.4,5
+2017-12,G2,West Busway,sunday,627.2,6
+2018-01,G2,West Busway,sunday,539.4,5
+2018-02,G2,West Busway,sunday,726.0,4
+2018-03,G2,West Busway,sunday,677.8,4
+2018-04,G2,West Busway,sunday,746.4,5
+2018-05,G2,West Busway,sunday,687.0,5
+2018-06,G2,West Busway,sunday,867.0,4
+2018-07,G2,West Busway,sunday,775.2,6
+2018-08,G2,West Busway,sunday,965.2,4
+2018-09,G2,West Busway,sunday,808.3,6
+2018-10,G2,West Busway,sunday,834.2,4
+2018-11,G2,West Busway,sunday,645.6,5
+2018-12,G2,West Busway,sunday,800.8,6
+2019-01,G2,West Busway,sunday,630.0,5
+2019-02,G2,West Busway,sunday,721.2,4
+2019-03,G2,West Busway,sunday,559.6,5
+2019-04,G2,West Busway,sunday,742.2,4
+2019-05,G2,West Busway,sunday,804.0,5
+2019-06,G2,West Busway,sunday,872.8,5
+2019-07,G2,West Busway,sunday,748.6,5
+2019-08,G2,West Busway,sunday,877.5,4
+2019-09,G2,West Busway,sunday,873.7,6
+2019-10,G2,West Busway,sunday,794.5,4
+2019-11,G2,West Busway,sunday,675.0,5
+2019-12,G2,West Busway,sunday,574.3,6
+2020-01,G2,West Busway,sunday,675.6,5
+2020-02,G2,West Busway,sunday,570.8,4
+2020-03,G2,West Busway,sunday,536.8,5
+2020-04,G2,West Busway,sunday,388.5,4
+2020-05,G2,West Busway,sunday,523.3,6
+2020-06,G2,West Busway,sunday,542.5,4
+2020-07,G2,West Busway,sunday,386.4,5
+2020-08,G2,West Busway,sunday,429.0,5
+2020-09,G2,West Busway,sunday,404.6,5
+2020-10,G2,West Busway,sunday,387.0,4
+2020-11,G2,West Busway,sunday,347.3,6
+2020-12,G2,West Busway,sunday,278.2,5
+2021-01,G2,West Busway,sunday,280.8,6
+2021-02,G2,West Busway,sunday,296.5,4
+2021-03,G2,West Busway,sunday,353.0,4
+2021-04,G2,West Busway,sunday,414.0,4
+2021-05,G2,West Busway,sunday,405.7,6
+2021-06,G2,West Busway,sunday,466.2,4
+2021-07,G2,West Busway,sunday,451.2,5
+2021-08,G2,West Busway,sunday,488.8,5
+2021-09,G2,West Busway,sunday,554.2,5
+2021-10,G2,West Busway,sunday,470.6,5
+2021-11,G2,West Busway,sunday,410.0,5
+2021-12,G2,West Busway,sunday,381.2,5
+2022-01,G2,West Busway,sunday,323.3,6
+2022-02,G2,West Busway,sunday,442.5,4
+2022-03,G2,West Busway,sunday,440.5,4
+2022-04,G2,West Busway,sunday,428.0,4
+2022-05,G2,West Busway,sunday,510.2,6
+2022-06,G2,West Busway,sunday,596.5,4
+2022-07,G2,West Busway,sunday,552.0,6
+2022-08,G2,West Busway,sunday,593.0,4
+2022-09,G2,West Busway,sunday,600.6,5
+2022-10,G2,West Busway,sunday,576.4,5
+2022-11,G2,West Busway,sunday,478.0,5
+2022-12,G2,West Busway,sunday,427.0,4
+2023-01,G2,West Busway,sunday,445.4,5
+2023-02,G2,West Busway,sunday,500.8,4
+2023-03,G2,West Busway,sunday,477.2,4
+2023-04,G2,West Busway,sunday,489.4,5
+2023-05,G2,West Busway,sunday,606.4,5
+2023-06,G2,West Busway,sunday,652.8,4
+2023-07,G2,West Busway,sunday,590.2,6
+2023-08,G2,West Busway,sunday,592.5,4
+2023-09,G2,West Busway,sunday,604.4,5
+2023-10,G2,West Busway,sunday,630.6,5
+2023-11,G2,West Busway,sunday,445.6,5
+2023-12,G2,West Busway,sunday,405.2,6
+2024-01,G2,West Busway,sunday,328.0,5
+2024-02,G2,West Busway,sunday,415.8,4
+2024-03,G2,West Busway,sunday,455.2,5
+2024-04,G2,West Busway,sunday,526.2,4
+2024-05,G2,West Busway,sunday,514.0,5
+2024-06,G2,West Busway,sunday,538.0,5
+2024-07,G2,West Busway,sunday,542.2,5
+2024-08,G2,West Busway,sunday,526.2,4
+2024-09,G2,West Busway,sunday,547.8,6
+2024-10,G2,West Busway,sunday,555.5,4
+2024-11,G2,West Busway,sunday,467.2,5
+2024-12,G2,West Busway,sunday,375.0,6
+2025-01,G2,West Busway,sunday,379.8,5
+2025-02,G2,West Busway,sunday,388.8,4
+2025-03,G2,West Busway,sunday,451.0,5
+2025-04,G2,West Busway,sunday,536.8,4
+2025-05,G2,West Busway,sunday,525.0,5
+2025-06,G2,West Busway,sunday,546.4,5
+2025-07,G2,West Busway,sunday,537.2,5
+2025-08,G2,West Busway,sunday,589.0,5
+2025-09,G2,West Busway,sunday,600.0,5
+2025-10,G2,West Busway,sunday,519.5,4
+2025-11,G2,West Busway,sunday,472.0,6
+2025-12,G2,West Busway,sunday,397.6,5
+2026-01,G2,West Busway,sunday,371.0,5
+2026-02,G2,West Busway,sunday,360.0,4
+2026-03,G2,West Busway,sunday,495.6,5
+2026-04,G2,West Busway,sunday,479.5,4
+2017-01,G2,West Busway,weekday,3628.1,22
+2017-02,G2,West Busway,weekday,3854.6,20
+2017-03,G2,West Busway,weekday,3859.7,23
+2017-04,G2,West Busway,weekday,3870.0,20
+2017-05,G2,West Busway,weekday,4000.9,22
+2017-06,G2,West Busway,weekday,3972.5,22
+2017-07,G2,West Busway,weekday,3736.8,20
+2017-08,G2,West Busway,weekday,3795.0,23
+2017-09,G2,West Busway,weekday,4083.8,20
+2017-10,G2,West Busway,weekday,3938.1,22
+2017-11,G2,West Busway,weekday,3782.3,21
+2017-12,G2,West Busway,weekday,3403.0,20
+2018-01,G2,West Busway,weekday,3495.7,22
+2018-02,G2,West Busway,weekday,3779.8,20
+2018-03,G2,West Busway,weekday,3697.0,22
+2018-04,G2,West Busway,weekday,3911.6,21
+2018-05,G2,West Busway,weekday,4064.6,22
+2018-06,G2,West Busway,weekday,3967.7,21
+2018-07,G2,West Busway,weekday,3871.8,21
+2018-08,G2,West Busway,weekday,4124.0,23
+2018-09,G2,West Busway,weekday,4290.5,19
+2018-10,G2,West Busway,weekday,4258.4,23
+2018-11,G2,West Busway,weekday,3858.0,21
+2018-12,G2,West Busway,weekday,3526.8,20
+2019-01,G2,West Busway,weekday,3728.7,22
+2019-02,G2,West Busway,weekday,3819.7,20
+2019-03,G2,West Busway,weekday,3893.7,21
+2019-04,G2,West Busway,weekday,3943.6,22
+2019-05,G2,West Busway,weekday,3974.9,22
+2019-06,G2,West Busway,weekday,4041.0,20
+2019-07,G2,West Busway,weekday,3884.4,22
+2019-08,G2,West Busway,weekday,3913.2,22
+2019-09,G2,West Busway,weekday,4176.6,20
+2019-10,G2,West Busway,weekday,4027.5,23
+2019-11,G2,West Busway,weekday,3736.0,20
+2019-12,G2,West Busway,weekday,3453.5,21
+2020-01,G2,West Busway,weekday,3746.9,22
+2020-02,G2,West Busway,weekday,3819.2,20
+2020-03,G2,West Busway,weekday,2277.4,22
+2020-04,G2,West Busway,weekday,638.1,22
+2020-05,G2,West Busway,weekday,809.2,20
+2020-06,G2,West Busway,weekday,860.9,22
+2020-07,G2,West Busway,weekday,946.7,23
+2020-08,G2,West Busway,weekday,898.3,21
+2020-09,G2,West Busway,weekday,1093.3,21
+2020-10,G2,West Busway,weekday,1082.5,22
+2020-11,G2,West Busway,weekday,1018.2,20
+2020-12,G2,West Busway,weekday,779.2,22
+2021-01,G2,West Busway,weekday,817.7,20
+2021-02,G2,West Busway,weekday,809.0,20
+2021-03,G2,West Busway,weekday,888.3,23
+2021-04,G2,West Busway,weekday,934.3,22
+2021-05,G2,West Busway,weekday,989.0,20
+2021-06,G2,West Busway,weekday,1061.0,22
+2021-07,G2,West Busway,weekday,1103.3,21
+2021-08,G2,West Busway,weekday,1132.4,22
+2021-09,G2,West Busway,weekday,1302.4,21
+2021-10,G2,West Busway,weekday,1312.2,21
+2021-11,G2,West Busway,weekday,1210.8,21
+2021-12,G2,West Busway,weekday,1127.3,23
+2022-01,G2,West Busway,weekday,1000.0,21
+2022-02,G2,West Busway,weekday,1176.8,20
+2022-03,G2,West Busway,weekday,1466.9,23
+2022-04,G2,West Busway,weekday,1429.5,21
+2022-05,G2,West Busway,weekday,1440.3,21
+2022-06,G2,West Busway,weekday,1370.0,22
+2022-07,G2,West Busway,weekday,1414.9,20
+2022-08,G2,West Busway,weekday,1439.9,23
+2022-09,G2,West Busway,weekday,1576.9,21
+2022-10,G2,West Busway,weekday,1547.4,21
+2022-11,G2,West Busway,weekday,1452.8,21
+2022-12,G2,West Busway,weekday,1176.0,22
+2023-01,G2,West Busway,weekday,1295.6,22
+2023-02,G2,West Busway,weekday,1444.6,20
+2023-03,G2,West Busway,weekday,1483.4,23
+2023-04,G2,West Busway,weekday,1535.6,20
+2023-05,G2,West Busway,weekday,1593.4,22
+2023-06,G2,West Busway,weekday,1585.8,22
+2023-07,G2,West Busway,weekday,1450.1,20
+2023-08,G2,West Busway,weekday,1527.0,23
+2023-09,G2,West Busway,weekday,1634.9,20
+2023-10,G2,West Busway,weekday,1637.8,22
+2023-11,G2,West Busway,weekday,1325.8,21
+2023-12,G2,West Busway,weekday,1204.8,20
+2024-01,G2,West Busway,weekday,1198.2,22
+2024-02,G2,West Busway,weekday,1176.0,21
+2024-03,G2,West Busway,weekday,1224.4,21
+2024-04,G2,West Busway,weekday,1315.0,22
+2024-05,G2,West Busway,weekday,1378.5,22
+2024-06,G2,West Busway,weekday,1320.8,20
+2024-07,G2,West Busway,weekday,1309.2,22
+2024-08,G2,West Busway,weekday,1344.5,22
+2024-09,G2,West Busway,weekday,1422.0,20
+2024-10,G2,West Busway,weekday,1394.3,23
+2024-11,G2,West Busway,weekday,1231.8,20
+2024-12,G2,West Busway,weekday,1061.3,21
+2025-01,G2,West Busway,weekday,1028.5,22
+2025-02,G2,West Busway,weekday,1187.1,20
+2025-03,G2,West Busway,weekday,1331.8,21
+2025-04,G2,West Busway,weekday,1353.5,22
+2025-05,G2,West Busway,weekday,1374.8,21
+2025-06,G2,West Busway,weekday,1327.1,21
+2025-07,G2,West Busway,weekday,1307.1,22
+2025-08,G2,West Busway,weekday,1401.6,21
+2025-09,G2,West Busway,weekday,1564.3,21
+2025-10,G2,West Busway,weekday,1437.9,23
+2025-11,G2,West Busway,weekday,1293.1,19
+2025-12,G2,West Busway,weekday,1061.2,22
+2026-01,G2,West Busway,weekday,1070.9,21
+2026-02,G2,West Busway,weekday,1285.7,20
+2026-03,G2,West Busway,weekday,1323.9,22
+2026-04,G2,West Busway,weekday,1387.1,22
+2017-01,P1,East Busway-All Stops,saturday,4407.0,4
+2017-02,P1,East Busway-All Stops,saturday,4455.5,4
+2017-03,P1,East Busway-All Stops,saturday,3965.0,4
+2017-04,P1,East Busway-All Stops,saturday,5167.2,5
+2017-05,P1,East Busway-All Stops,saturday,5438.5,4
+2017-06,P1,East Busway-All Stops,saturday,4743.5,4
+2017-07,P1,East Busway-All Stops,saturday,5282.8,5
+2017-08,P1,East Busway-All Stops,saturday,5518.0,4
+2017-09,P1,East Busway-All Stops,saturday,5830.0,5
+2017-10,P1,East Busway-All Stops,saturday,5693.5,4
+2017-11,P1,East Busway-All Stops,saturday,4428.2,4
+2017-12,P1,East Busway-All Stops,saturday,5025.2,5
+2018-01,P1,East Busway-All Stops,saturday,3815.0,4
+2018-02,P1,East Busway-All Stops,saturday,4872.8,4
+2018-03,P1,East Busway-All Stops,saturday,4837.8,5
+2018-04,P1,East Busway-All Stops,saturday,5269.8,4
+2018-05,P1,East Busway-All Stops,saturday,5615.5,4
+2018-06,P1,East Busway-All Stops,saturday,4877.4,5
+2018-07,P1,East Busway-All Stops,saturday,4234.2,4
+2018-08,P1,East Busway-All Stops,saturday,5847.5,4
+2018-09,P1,East Busway-All Stops,saturday,4559.4,5
+2018-10,P1,East Busway-All Stops,saturday,5588.2,4
+2018-11,P1,East Busway-All Stops,saturday,4064.0,4
+2018-12,P1,East Busway-All Stops,saturday,5080.6,5
+2019-01,P1,East Busway-All Stops,saturday,4653.5,4
+2019-02,P1,East Busway-All Stops,saturday,4840.2,4
+2019-03,P1,East Busway-All Stops,saturday,4485.8,5
+2019-04,P1,East Busway-All Stops,saturday,5398.0,4
+2019-05,P1,East Busway-All Stops,saturday,5529.8,4
+2019-06,P1,East Busway-All Stops,saturday,5061.6,5
+2019-07,P1,East Busway-All Stops,saturday,5278.8,4
+2019-08,P1,East Busway-All Stops,saturday,5596.8,5
+2019-09,P1,East Busway-All Stops,saturday,5867.0,4
+2019-10,P1,East Busway-All Stops,saturday,5661.5,4
+2019-11,P1,East Busway-All Stops,saturday,5311.6,5
+2019-12,P1,East Busway-All Stops,saturday,5302.8,4
+2020-01,P1,East Busway-All Stops,saturday,4911.2,4
+2020-02,P1,East Busway-All Stops,saturday,4671.8,5
+2020-03,P1,East Busway-All Stops,saturday,2784.2,4
+2020-04,P1,East Busway-All Stops,saturday,1874.0,4
+2020-05,P1,East Busway-All Stops,saturday,2161.8,5
+2020-06,P1,East Busway-All Stops,saturday,3009.2,4
+2020-07,P1,East Busway-All Stops,saturday,2049.3,3
+2020-08,P1,East Busway-All Stops,saturday,2018.6,5
+2020-09,P1,East Busway-All Stops,saturday,2301.2,4
+2020-10,P1,East Busway-All Stops,saturday,2167.4,5
+2020-11,P1,East Busway-All Stops,saturday,2101.2,4
+2020-12,P1,East Busway-All Stops,saturday,1774.2,4
+2021-01,P1,East Busway-All Stops,saturday,1770.6,5
+2021-02,P1,East Busway-All Stops,saturday,1751.2,4
+2021-03,P1,East Busway-All Stops,saturday,2486.0,4
+2021-04,P1,East Busway-All Stops,saturday,2155.0,4
+2021-05,P1,East Busway-All Stops,saturday,2134.0,5
+2021-06,P1,East Busway-All Stops,saturday,2446.2,4
+2021-07,P1,East Busway-All Stops,saturday,2247.0,5
+2021-08,P1,East Busway-All Stops,saturday,2437.5,4
+2021-09,P1,East Busway-All Stops,saturday,2506.0,4
+2021-10,P1,East Busway-All Stops,saturday,2390.8,5
+2021-11,P1,East Busway-All Stops,saturday,2241.5,4
+2021-12,P1,East Busway-All Stops,saturday,2271.0,3
+2022-01,P1,East Busway-All Stops,saturday,1854.2,4
+2022-02,P1,East Busway-All Stops,saturday,2062.0,4
+2022-03,P1,East Busway-All Stops,saturday,2433.8,4
+2022-04,P1,East Busway-All Stops,saturday,2630.4,5
+2022-05,P1,East Busway-All Stops,saturday,2891.8,4
+2022-06,P1,East Busway-All Stops,saturday,3742.8,4
+2022-07,P1,East Busway-All Stops,saturday,3164.4,5
+2022-08,P1,East Busway-All Stops,saturday,2969.5,4
+2022-09,P1,East Busway-All Stops,saturday,3760.5,4
+2022-10,P1,East Busway-All Stops,saturday,3358.6,5
+2022-11,P1,East Busway-All Stops,saturday,3521.2,4
+2022-12,P1,East Busway-All Stops,saturday,2772.6,5
+2023-01,P1,East Busway-All Stops,saturday,2863.2,4
+2023-02,P1,East Busway-All Stops,saturday,3145.5,4
+2023-03,P1,East Busway-All Stops,saturday,3058.5,4
+2023-04,P1,East Busway-All Stops,saturday,3149.0,5
+2023-05,P1,East Busway-All Stops,saturday,3482.8,4
+2023-06,P1,East Busway-All Stops,saturday,3935.0,4
+2023-07,P1,East Busway-All Stops,saturday,3598.8,5
+2023-08,P1,East Busway-All Stops,saturday,3564.0,4
+2023-09,P1,East Busway-All Stops,saturday,3744.8,5
+2023-10,P1,East Busway-All Stops,saturday,3203.2,4
+2023-11,P1,East Busway-All Stops,saturday,3371.8,4
+2023-12,P1,East Busway-All Stops,saturday,3916.0,5
+2024-01,P1,East Busway-All Stops,saturday,1939.0,4
+2024-02,P1,East Busway-All Stops,saturday,2502.8,4
+2024-03,P1,East Busway-All Stops,saturday,2396.8,5
+2024-04,P1,East Busway-All Stops,saturday,2956.2,4
+2024-05,P1,East Busway-All Stops,saturday,3012.2,4
+2024-06,P1,East Busway-All Stops,saturday,3507.0,5
+2024-07,P1,East Busway-All Stops,saturday,3183.8,4
+2024-08,P1,East Busway-All Stops,saturday,2904.2,5
+2024-09,P1,East Busway-All Stops,saturday,3473.5,4
+2024-10,P1,East Busway-All Stops,saturday,3244.5,4
+2024-11,P1,East Busway-All Stops,saturday,3012.8,5
+2024-12,P1,East Busway-All Stops,saturday,2664.0,4
+2025-01,P1,East Busway-All Stops,saturday,2349.8,4
+2025-02,P1,East Busway-All Stops,saturday,2552.8,4
+2025-03,P1,East Busway-All Stops,saturday,2816.6,5
+2025-04,P1,East Busway-All Stops,saturday,3030.5,4
+2025-05,P1,East Busway-All Stops,saturday,3198.2,5
+2025-06,P1,East Busway-All Stops,saturday,3525.2,4
+2025-07,P1,East Busway-All Stops,saturday,3334.0,4
+2025-08,P1,East Busway-All Stops,saturday,3575.8,5
+2025-09,P1,East Busway-All Stops,saturday,3575.8,4
+2025-10,P1,East Busway-All Stops,saturday,3981.5,4
+2025-11,P1,East Busway-All Stops,saturday,3425.8,5
+2025-12,P1,East Busway-All Stops,saturday,2460.0,4
+2026-01,P1,East Busway-All Stops,saturday,2279.6,5
+2026-02,P1,East Busway-All Stops,saturday,2775.0,4
+2026-03,P1,East Busway-All Stops,saturday,3866.8,4
+2026-04,P1,East Busway-All Stops,saturday,4111.8,4
+2017-01,P1,East Busway-All Stops,sunday,2826.2,5
+2017-02,P1,East Busway-All Stops,sunday,3180.5,4
+2017-03,P1,East Busway-All Stops,sunday,2577.0,4
+2017-04,P1,East Busway-All Stops,sunday,3501.2,5
+2017-05,P1,East Busway-All Stops,sunday,3756.4,5
+2017-06,P1,East Busway-All Stops,sunday,3586.2,4
+2017-07,P1,East Busway-All Stops,sunday,3736.8,6
+2017-08,P1,East Busway-All Stops,sunday,3732.5,4
+2017-09,P1,East Busway-All Stops,sunday,3994.0,5
+2017-10,P1,East Busway-All Stops,sunday,3905.8,5
+2017-11,P1,East Busway-All Stops,sunday,3174.4,5
+2017-12,P1,East Busway-All Stops,sunday,3017.3,6
+2018-01,P1,East Busway-All Stops,sunday,2225.0,5
+2018-02,P1,East Busway-All Stops,sunday,3138.0,4
+2018-03,P1,East Busway-All Stops,sunday,3008.5,4
+2018-04,P1,East Busway-All Stops,sunday,3232.8,5
+2018-05,P1,East Busway-All Stops,sunday,3899.4,5
+2018-06,P1,East Busway-All Stops,sunday,3316.0,4
+2018-07,P1,East Busway-All Stops,sunday,3649.2,6
+2018-08,P1,East Busway-All Stops,sunday,3767.0,4
+2018-09,P1,East Busway-All Stops,sunday,3772.0,6
+2018-10,P1,East Busway-All Stops,sunday,3772.0,4
+2018-11,P1,East Busway-All Stops,sunday,3177.4,5
+2018-12,P1,East Busway-All Stops,sunday,3531.7,6
+2019-01,P1,East Busway-All Stops,sunday,3026.6,5
+2019-02,P1,East Busway-All Stops,sunday,3219.8,4
+2019-03,P1,East Busway-All Stops,sunday,2598.6,5
+2019-04,P1,East Busway-All Stops,sunday,3174.8,4
+2019-05,P1,East Busway-All Stops,sunday,3797.2,5
+2019-06,P1,East Busway-All Stops,sunday,3439.0,5
+2019-07,P1,East Busway-All Stops,sunday,3618.8,5
+2019-08,P1,East Busway-All Stops,sunday,3530.2,4
+2019-09,P1,East Busway-All Stops,sunday,3917.5,6
+2019-10,P1,East Busway-All Stops,sunday,3690.8,4
+2019-11,P1,East Busway-All Stops,sunday,3227.6,5
+2019-12,P1,East Busway-All Stops,sunday,3211.5,6
+2020-01,P1,East Busway-All Stops,sunday,2948.4,5
+2020-02,P1,East Busway-All Stops,sunday,3252.0,4
+2020-03,P1,East Busway-All Stops,sunday,1934.0,5
+2020-04,P1,East Busway-All Stops,sunday,845.8,4
+2020-05,P1,East Busway-All Stops,sunday,2067.7,6
+2020-06,P1,East Busway-All Stops,sunday,1954.2,4
+2020-07,P1,East Busway-All Stops,sunday,1412.8,5
+2020-08,P1,East Busway-All Stops,sunday,1472.6,5
+2020-09,P1,East Busway-All Stops,sunday,1430.6,5
+2020-10,P1,East Busway-All Stops,sunday,1444.5,4
+2020-11,P1,East Busway-All Stops,sunday,1236.8,6
+2020-12,P1,East Busway-All Stops,sunday,1048.2,5
+2021-01,P1,East Busway-All Stops,sunday,1090.8,6
+2021-02,P1,East Busway-All Stops,sunday,1158.8,4
+2021-03,P1,East Busway-All Stops,sunday,1590.0,4
+2021-04,P1,East Busway-All Stops,sunday,1342.8,4
+2021-05,P1,East Busway-All Stops,sunday,1405.8,6
+2021-06,P1,East Busway-All Stops,sunday,1546.8,4
+2021-07,P1,East Busway-All Stops,sunday,1534.0,5
+2021-08,P1,East Busway-All Stops,sunday,1525.8,5
+2021-09,P1,East Busway-All Stops,sunday,1752.4,5
+2021-10,P1,East Busway-All Stops,sunday,1673.0,5
+2021-11,P1,East Busway-All Stops,sunday,1450.0,5
+2021-12,P1,East Busway-All Stops,sunday,1239.4,5
+2022-01,P1,East Busway-All Stops,sunday,1211.0,6
+2022-02,P1,East Busway-All Stops,sunday,1335.5,4
+2022-03,P1,East Busway-All Stops,sunday,1570.5,4
+2022-04,P1,East Busway-All Stops,sunday,1658.8,4
+2022-05,P1,East Busway-All Stops,sunday,2237.0,6
+2022-06,P1,East Busway-All Stops,sunday,2381.5,4
+2022-07,P1,East Busway-All Stops,sunday,2996.2,6
+2022-08,P1,East Busway-All Stops,sunday,3001.5,4
+2022-09,P1,East Busway-All Stops,sunday,2385.2,5
+2022-10,P1,East Busway-All Stops,sunday,2702.6,5
+2022-11,P1,East Busway-All Stops,sunday,2500.2,5
+2022-12,P1,East Busway-All Stops,sunday,1859.5,4
+2023-01,P1,East Busway-All Stops,sunday,2034.8,5
+2023-02,P1,East Busway-All Stops,sunday,2309.8,4
+2023-03,P1,East Busway-All Stops,sunday,2242.5,4
+2023-04,P1,East Busway-All Stops,sunday,2189.2,5
+2023-05,P1,East Busway-All Stops,sunday,2373.2,5
+2023-06,P1,East Busway-All Stops,sunday,2402.5,4
+2023-07,P1,East Busway-All Stops,sunday,2527.0,6
+2023-08,P1,East Busway-All Stops,sunday,2253.8,4
+2023-09,P1,East Busway-All Stops,sunday,2978.6,5
+2023-10,P1,East Busway-All Stops,sunday,2298.8,5
+2023-11,P1,East Busway-All Stops,sunday,2154.8,5
+2023-12,P1,East Busway-All Stops,sunday,1765.5,6
+2024-01,P1,East Busway-All Stops,sunday,1592.4,5
+2024-02,P1,East Busway-All Stops,sunday,1617.8,4
+2024-03,P1,East Busway-All Stops,sunday,1606.2,5
+2024-04,P1,East Busway-All Stops,sunday,2168.5,4
+2024-05,P1,East Busway-All Stops,sunday,2407.0,5
+2024-06,P1,East Busway-All Stops,sunday,2344.2,5
+2024-07,P1,East Busway-All Stops,sunday,2232.2,5
+2024-08,P1,East Busway-All Stops,sunday,2250.2,4
+2024-09,P1,East Busway-All Stops,sunday,2464.3,6
+2024-10,P1,East Busway-All Stops,sunday,2340.5,4
+2024-11,P1,East Busway-All Stops,sunday,2027.0,5
+2024-12,P1,East Busway-All Stops,sunday,1788.5,6
+2025-01,P1,East Busway-All Stops,sunday,1629.4,5
+2025-02,P1,East Busway-All Stops,sunday,1731.5,4
+2025-03,P1,East Busway-All Stops,sunday,1904.2,5
+2025-04,P1,East Busway-All Stops,sunday,2165.8,4
+2025-05,P1,East Busway-All Stops,sunday,2564.6,5
+2025-06,P1,East Busway-All Stops,sunday,2350.8,5
+2025-07,P1,East Busway-All Stops,sunday,2399.4,5
+2025-08,P1,East Busway-All Stops,sunday,2467.0,5
+2025-09,P1,East Busway-All Stops,sunday,2645.8,5
+2025-10,P1,East Busway-All Stops,sunday,2772.5,4
+2025-11,P1,East Busway-All Stops,sunday,1975.7,6
+2025-12,P1,East Busway-All Stops,sunday,1634.2,5
+2026-01,P1,East Busway-All Stops,sunday,1354.2,5
+2026-02,P1,East Busway-All Stops,sunday,1779.8,4
+2026-03,P1,East Busway-All Stops,sunday,2507.2,5
+2026-04,P1,East Busway-All Stops,sunday,2412.5,4
+2017-01,P1,East Busway-All Stops,weekday,9750.0,22
+2017-02,P1,East Busway-All Stops,weekday,10030.1,20
+2017-03,P1,East Busway-All Stops,weekday,9987.0,23
+2017-04,P1,East Busway-All Stops,weekday,10656.0,20
+2017-05,P1,East Busway-All Stops,weekday,11277.5,22
+2017-06,P1,East Busway-All Stops,weekday,10763.2,22
+2017-07,P1,East Busway-All Stops,weekday,10690.8,20
+2017-08,P1,East Busway-All Stops,weekday,10886.2,23
+2017-09,P1,East Busway-All Stops,weekday,11510.2,20
+2017-10,P1,East Busway-All Stops,weekday,11040.2,22
+2017-11,P1,East Busway-All Stops,weekday,10484.9,21
+2017-12,P1,East Busway-All Stops,weekday,9335.0,20
+2018-01,P1,East Busway-All Stops,weekday,9327.5,22
+2018-02,P1,East Busway-All Stops,weekday,9996.2,20
+2018-03,P1,East Busway-All Stops,weekday,9986.9,22
+2018-04,P1,East Busway-All Stops,weekday,10584.7,21
+2018-05,P1,East Busway-All Stops,weekday,10866.5,22
+2018-06,P1,East Busway-All Stops,weekday,10939.5,21
+2018-07,P1,East Busway-All Stops,weekday,10419.3,21
+2018-08,P1,East Busway-All Stops,weekday,10719.0,23
+2018-09,P1,East Busway-All Stops,weekday,11380.6,19
+2018-10,P1,East Busway-All Stops,weekday,11265.9,23
+2018-11,P1,East Busway-All Stops,weekday,10180.8,21
+2018-12,P1,East Busway-All Stops,weekday,9701.2,20
+2019-01,P1,East Busway-All Stops,weekday,9703.6,22
+2019-02,P1,East Busway-All Stops,weekday,10070.4,20
+2019-03,P1,East Busway-All Stops,weekday,10420.0,21
+2019-04,P1,East Busway-All Stops,weekday,10421.6,22
+2019-05,P1,East Busway-All Stops,weekday,10742.1,22
+2019-06,P1,East Busway-All Stops,weekday,10433.6,20
+2019-07,P1,East Busway-All Stops,weekday,10219.4,22
+2019-08,P1,East Busway-All Stops,weekday,10419.0,22
+2019-09,P1,East Busway-All Stops,weekday,11157.7,20
+2019-10,P1,East Busway-All Stops,weekday,10985.3,23
+2019-11,P1,East Busway-All Stops,weekday,9935.6,20
+2019-12,P1,East Busway-All Stops,weekday,9651.8,21
+2020-01,P1,East Busway-All Stops,weekday,9826.0,22
+2020-02,P1,East Busway-All Stops,weekday,9794.0,20
+2020-03,P1,East Busway-All Stops,weekday,6026.5,22
+2020-04,P1,East Busway-All Stops,weekday,1710.0,22
+2020-05,P1,East Busway-All Stops,weekday,3594.6,20
+2020-06,P1,East Busway-All Stops,weekday,4202.6,22
+2020-07,P1,East Busway-All Stops,weekday,3285.3,23
+2020-08,P1,East Busway-All Stops,weekday,3210.9,21
+2020-09,P1,East Busway-All Stops,weekday,3197.0,21
+2020-10,P1,East Busway-All Stops,weekday,3163.2,22
+2020-11,P1,East Busway-All Stops,weekday,2970.6,20
+2020-12,P1,East Busway-All Stops,weekday,2538.9,22
+2021-01,P1,East Busway-All Stops,weekday,2420.3,20
+2021-02,P1,East Busway-All Stops,weekday,2452.2,20
+2021-03,P1,East Busway-All Stops,weekday,2838.6,23
+2021-04,P1,East Busway-All Stops,weekday,2897.1,22
+2021-05,P1,East Busway-All Stops,weekday,2974.6,20
+2021-06,P1,East Busway-All Stops,weekday,3148.6,22
+2021-07,P1,East Busway-All Stops,weekday,3351.0,21
+2021-08,P1,East Busway-All Stops,weekday,3464.2,22
+2021-09,P1,East Busway-All Stops,weekday,3947.4,21
+2021-10,P1,East Busway-All Stops,weekday,4161.0,21
+2021-11,P1,East Busway-All Stops,weekday,3797.1,21
+2021-12,P1,East Busway-All Stops,weekday,3592.5,23
+2022-01,P1,East Busway-All Stops,weekday,3132.4,21
+2022-02,P1,East Busway-All Stops,weekday,3642.8,20
+2022-03,P1,East Busway-All Stops,weekday,4467.3,23
+2022-04,P1,East Busway-All Stops,weekday,4392.8,21
+2022-05,P1,East Busway-All Stops,weekday,4798.3,21
+2022-06,P1,East Busway-All Stops,weekday,4869.7,22
+2022-07,P1,East Busway-All Stops,weekday,4165.9,20
+2022-08,P1,East Busway-All Stops,weekday,4141.3,23
+2022-09,P1,East Busway-All Stops,weekday,5175.3,21
+2022-10,P1,East Busway-All Stops,weekday,4958.2,21
+2022-11,P1,East Busway-All Stops,weekday,4531.7,21
+2022-12,P1,East Busway-All Stops,weekday,3632.5,22
+2023-01,P1,East Busway-All Stops,weekday,3798.2,22
+2023-02,P1,East Busway-All Stops,weekday,4479.6,20
+2023-03,P1,East Busway-All Stops,weekday,4559.4,23
+2023-04,P1,East Busway-All Stops,weekday,4569.2,20
+2023-05,P1,East Busway-All Stops,weekday,4635.2,22
+2023-06,P1,East Busway-All Stops,weekday,4634.8,22
+2023-07,P1,East Busway-All Stops,weekday,4425.8,20
+2023-08,P1,East Busway-All Stops,weekday,4400.5,23
+2023-09,P1,East Busway-All Stops,weekday,4728.2,20
+2023-10,P1,East Busway-All Stops,weekday,5390.9,22
+2023-11,P1,East Busway-All Stops,weekday,4978.3,21
+2023-12,P1,East Busway-All Stops,weekday,4781.9,20
+2024-01,P1,East Busway-All Stops,weekday,4035.7,22
+2024-02,P1,East Busway-All Stops,weekday,3993.3,21
+2024-03,P1,East Busway-All Stops,weekday,4317.0,21
+2024-04,P1,East Busway-All Stops,weekday,4931.3,22
+2024-05,P1,East Busway-All Stops,weekday,5262.1,22
+2024-06,P1,East Busway-All Stops,weekday,4925.0,20
+2024-07,P1,East Busway-All Stops,weekday,4678.5,22
+2024-08,P1,East Busway-All Stops,weekday,4875.6,22
+2024-09,P1,East Busway-All Stops,weekday,5494.5,20
+2024-10,P1,East Busway-All Stops,weekday,5386.4,23
+2024-11,P1,East Busway-All Stops,weekday,5048.1,20
+2024-12,P1,East Busway-All Stops,weekday,4339.9,21
+2025-01,P1,East Busway-All Stops,weekday,4069.0,22
+2025-02,P1,East Busway-All Stops,weekday,4647.6,20
+2025-03,P1,East Busway-All Stops,weekday,5181.7,21
+2025-04,P1,East Busway-All Stops,weekday,5101.4,22
+2025-05,P1,East Busway-All Stops,weekday,5437.7,21
+2025-06,P1,East Busway-All Stops,weekday,5058.9,21
+2025-07,P1,East Busway-All Stops,weekday,5124.9,22
+2025-08,P1,East Busway-All Stops,weekday,5412.2,21
+2025-09,P1,East Busway-All Stops,weekday,6054.7,21
+2025-10,P1,East Busway-All Stops,weekday,5945.2,23
+2025-11,P1,East Busway-All Stops,weekday,4770.2,19
+2025-12,P1,East Busway-All Stops,weekday,3919.0,22
+2026-01,P1,East Busway-All Stops,weekday,3991.2,21
+2026-02,P1,East Busway-All Stops,weekday,4555.8,20
+2026-03,P1,East Busway-All Stops,weekday,5347.0,22
+2026-04,P1,East Busway-All Stops,weekday,5985.9,22
+2017-01,P2,East Busway Short,weekday,1401.5,22
+2017-02,P2,East Busway Short,weekday,1538.2,20
+2017-03,P2,East Busway Short,weekday,1612.8,23
+2017-04,P2,East Busway Short,weekday,1527.6,20
+2017-05,P2,East Busway Short,weekday,1590.7,22
+2017-06,P2,East Busway Short,weekday,1603.8,22
+2017-07,P2,East Busway Short,weekday,1492.2,20
+2017-08,P2,East Busway Short,weekday,1478.3,23
+2017-09,P2,East Busway Short,weekday,1733.8,20
+2017-10,P2,East Busway Short,weekday,1672.6,22
+2017-11,P2,East Busway Short,weekday,1577.3,21
+2017-12,P2,East Busway Short,weekday,1332.2,20
+2018-01,P2,East Busway Short,weekday,1333.3,22
+2018-02,P2,East Busway Short,weekday,1532.6,20
+2018-03,P2,East Busway Short,weekday,1502.9,22
+2018-04,P2,East Busway Short,weekday,1571.2,21
+2018-05,P2,East Busway Short,weekday,1585.1,22
+2018-06,P2,East Busway Short,weekday,1540.6,21
+2018-07,P2,East Busway Short,weekday,1546.7,21
+2018-08,P2,East Busway Short,weekday,1545.5,23
+2018-09,P2,East Busway Short,weekday,1658.0,19
+2018-10,P2,East Busway Short,weekday,1691.0,23
+2018-11,P2,East Busway Short,weekday,1583.0,21
+2018-12,P2,East Busway Short,weekday,1484.4,20
+2019-01,P2,East Busway Short,weekday,1530.0,22
+2019-02,P2,East Busway Short,weekday,1641.6,20
+2019-03,P2,East Busway Short,weekday,1660.3,21
+2019-04,P2,East Busway Short,weekday,1612.0,22
+2019-05,P2,East Busway Short,weekday,1691.0,22
+2019-06,P2,East Busway Short,weekday,1661.2,20
+2019-07,P2,East Busway Short,weekday,1519.1,22
+2019-08,P2,East Busway Short,weekday,1519.7,22
+2019-09,P2,East Busway Short,weekday,1651.2,20
+2019-10,P2,East Busway Short,weekday,1596.9,23
+2019-11,P2,East Busway Short,weekday,1534.3,20
+2019-12,P2,East Busway Short,weekday,1470.6,21
+2020-01,P2,East Busway Short,weekday,1520.0,22
+2020-02,P2,East Busway Short,weekday,1669.8,20
+2020-03,P2,East Busway Short,weekday,676.0,22
+2020-04,P2,East Busway Short,weekday,0.2,22
+2020-05,P2,East Busway Short,weekday,0.0,20
+2020-06,P2,East Busway Short,weekday,0.0,22
+2020-07,P2,East Busway Short,weekday,0.0,23
+2020-08,P2,East Busway Short,weekday,18.0,21
+2020-09,P2,East Busway Short,weekday,202.9,21
+2020-10,P2,East Busway Short,weekday,197.3,22
+2020-11,P2,East Busway Short,weekday,194.6,20
+2020-12,P2,East Busway Short,weekday,164.2,22
+2021-01,P2,East Busway Short,weekday,150.8,20
+2021-02,P2,East Busway Short,weekday,164.8,20
+2021-03,P2,East Busway Short,weekday,184.2,23
+2021-04,P2,East Busway Short,weekday,198.8,22
+2021-05,P2,East Busway Short,weekday,204.9,20
+2021-06,P2,East Busway Short,weekday,195.8,22
+2021-07,P2,East Busway Short,weekday,131.3,21
+2021-08,P2,East Busway Short,weekday,130.1,22
+2021-09,P2,East Busway Short,weekday,172.1,21
+2021-10,P2,East Busway Short,weekday,166.6,21
+2021-11,P2,East Busway Short,weekday,161.8,21
+2021-12,P2,East Busway Short,weekday,135.3,23
+2022-01,P2,East Busway Short,weekday,138.9,21
+2022-02,P2,East Busway Short,weekday,225.6,20
+2022-03,P2,East Busway Short,weekday,159.0,23
+2022-04,P2,East Busway Short,weekday,173.6,21
+2022-05,P2,East Busway Short,weekday,168.1,21
+2022-06,P2,East Busway Short,weekday,185.5,22
+2022-07,P2,East Busway Short,weekday,199.4,20
+2022-08,P2,East Busway Short,weekday,214.5,23
+2022-09,P2,East Busway Short,weekday,235.0,21
+2022-10,P2,East Busway Short,weekday,247.7,21
+2022-11,P2,East Busway Short,weekday,227.6,21
+2022-12,P2,East Busway Short,weekday,210.0,22
+2023-01,P2,East Busway Short,weekday,217.0,22
+2023-02,P2,East Busway Short,weekday,223.2,20
+2023-03,P2,East Busway Short,weekday,229.0,23
+2023-04,P2,East Busway Short,weekday,248.3,20
+2023-05,P2,East Busway Short,weekday,270.8,22
+2023-06,P2,East Busway Short,weekday,241.5,22
+2023-07,P2,East Busway Short,weekday,237.6,20
+2023-08,P2,East Busway Short,weekday,246.4,23
+2023-09,P2,East Busway Short,weekday,303.0,20
+2017-01,P3,East Busway-Oakland,weekday,2745.7,22
+2017-02,P3,East Busway-Oakland,weekday,2992.6,20
+2017-03,P3,East Busway-Oakland,weekday,2504.3,23
+2017-04,P3,East Busway-Oakland,weekday,2369.2,20
+2017-05,P3,East Busway-Oakland,weekday,2100.2,22
+2017-06,P3,East Busway-Oakland,weekday,2035.8,22
+2017-07,P3,East Busway-Oakland,weekday,2027.3,20
+2017-08,P3,East Busway-Oakland,weekday,2128.9,23
+2017-09,P3,East Busway-Oakland,weekday,2644.4,20
+2017-10,P3,East Busway-Oakland,weekday,2637.0,22
+2017-11,P3,East Busway-Oakland,weekday,2523.3,21
+2017-12,P3,East Busway-Oakland,weekday,2130.4,20
+2018-01,P3,East Busway-Oakland,weekday,2558.9,22
+2018-02,P3,East Busway-Oakland,weekday,2951.6,20
+2018-03,P3,East Busway-Oakland,weekday,2706.4,22
+2018-04,P3,East Busway-Oakland,weekday,2929.4,21
+2018-05,P3,East Busway-Oakland,weekday,2628.5,22
+2018-06,P3,East Busway-Oakland,weekday,2589.4,21
+2018-07,P3,East Busway-Oakland,weekday,2537.4,21
+2018-08,P3,East Busway-Oakland,weekday,2693.7,23
+2018-09,P3,East Busway-Oakland,weekday,3342.5,19
+2018-10,P3,East Busway-Oakland,weekday,3361.5,23
+2018-11,P3,East Busway-Oakland,weekday,3048.2,21
+2018-12,P3,East Busway-Oakland,weekday,2513.8,20
+2019-01,P3,East Busway-Oakland,weekday,2949.0,22
+2019-02,P3,East Busway-Oakland,weekday,3247.4,20
+2019-03,P3,East Busway-Oakland,weekday,2997.8,21
+2019-04,P3,East Busway-Oakland,weekday,3052.0,22
+2019-05,P3,East Busway-Oakland,weekday,2769.0,22
+2019-06,P3,East Busway-Oakland,weekday,2726.2,20
+2019-07,P3,East Busway-Oakland,weekday,2686.1,22
+2019-08,P3,East Busway-Oakland,weekday,2816.0,22
+2019-09,P3,East Busway-Oakland,weekday,3554.4,20
+2019-10,P3,East Busway-Oakland,weekday,3589.0,23
+2019-11,P3,East Busway-Oakland,weekday,3249.0,20
+2019-12,P3,East Busway-Oakland,weekday,2729.2,21
+2020-01,P3,East Busway-Oakland,weekday,3133.0,22
+2020-02,P3,East Busway-Oakland,weekday,3357.0,20
+2020-03,P3,East Busway-Oakland,weekday,1774.8,22
+2020-04,P3,East Busway-Oakland,weekday,521.1,22
+2020-05,P3,East Busway-Oakland,weekday,501.4,20
+2020-06,P3,East Busway-Oakland,weekday,601.9,22
+2020-07,P3,East Busway-Oakland,weekday,651.7,23
+2020-08,P3,East Busway-Oakland,weekday,751.5,21
+2020-09,P3,East Busway-Oakland,weekday,919.6,21
+2020-10,P3,East Busway-Oakland,weekday,988.5,22
+2020-11,P3,East Busway-Oakland,weekday,885.9,20
+2020-12,P3,East Busway-Oakland,weekday,634.3,22
+2021-01,P3,East Busway-Oakland,weekday,629.0,20
+2021-02,P3,East Busway-Oakland,weekday,727.0,20
+2021-03,P3,East Busway-Oakland,weekday,793.3,23
+2021-04,P3,East Busway-Oakland,weekday,857.7,22
+2021-05,P3,East Busway-Oakland,weekday,818.5,20
+2021-06,P3,East Busway-Oakland,weekday,870.7,22
+2021-07,P3,East Busway-Oakland,weekday,901.9,21
+2021-08,P3,East Busway-Oakland,weekday,1237.1,22
+2021-09,P3,East Busway-Oakland,weekday,1685.7,21
+2021-10,P3,East Busway-Oakland,weekday,1668.0,21
+2021-11,P3,East Busway-Oakland,weekday,1513.6,21
+2021-12,P3,East Busway-Oakland,weekday,1143.0,23
+2022-01,P3,East Busway-Oakland,weekday,1088.5,21
+2022-02,P3,East Busway-Oakland,weekday,1557.4,20
+2022-03,P3,East Busway-Oakland,weekday,1588.4,23
+2022-04,P3,East Busway-Oakland,weekday,1601.3,21
+2022-05,P3,East Busway-Oakland,weekday,1400.9,21
+2022-06,P3,East Busway-Oakland,weekday,1344.3,22
+2022-07,P3,East Busway-Oakland,weekday,1356.4,20
+2022-08,P3,East Busway-Oakland,weekday,1561.9,23
+2022-09,P3,East Busway-Oakland,weekday,2076.2,21
+2022-10,P3,East Busway-Oakland,weekday,2085.4,21
+2022-11,P3,East Busway-Oakland,weekday,1843.0,21
+2022-12,P3,East Busway-Oakland,weekday,1402.6,22
+2023-01,P3,East Busway-Oakland,weekday,1632.5,22
+2023-02,P3,East Busway-Oakland,weekday,1921.4,20
+2023-03,P3,East Busway-Oakland,weekday,1737.4,23
+2023-04,P3,East Busway-Oakland,weekday,1781.0,20
+2023-05,P3,East Busway-Oakland,weekday,1526.0,22
+2023-06,P3,East Busway-Oakland,weekday,1490.1,22
+2023-07,P3,East Busway-Oakland,weekday,1514.8,20
+2023-08,P3,East Busway-Oakland,weekday,1673.2,23
+2023-09,P3,East Busway-Oakland,weekday,2213.2,20
+2023-10,P3,East Busway-Oakland,weekday,2236.5,22
+2023-11,P3,East Busway-Oakland,weekday,2020.0,21
+2023-12,P3,East Busway-Oakland,weekday,1644.4,20
+2024-01,P3,East Busway-Oakland,weekday,1562.6,22
+2024-02,P3,East Busway-Oakland,weekday,1743.8,21
+2024-03,P3,East Busway-Oakland,weekday,1659.7,21
+2024-04,P3,East Busway-Oakland,weekday,1873.7,22
+2024-05,P3,East Busway-Oakland,weekday,1581.7,22
+2024-06,P3,East Busway-Oakland,weekday,1462.8,20
+2024-07,P3,East Busway-Oakland,weekday,1402.5,22
+2024-08,P3,East Busway-Oakland,weekday,1705.0,22
+2024-09,P3,East Busway-Oakland,weekday,2224.0,20
+2024-10,P3,East Busway-Oakland,weekday,2285.2,23
+2024-11,P3,East Busway-Oakland,weekday,2024.6,20
+2024-12,P3,East Busway-Oakland,weekday,1571.2,21
+2025-01,P3,East Busway-Oakland,weekday,1821.1,22
+2025-02,P3,East Busway-Oakland,weekday,2135.8,20
+2025-03,P3,East Busway-Oakland,weekday,2014.1,21
+2025-04,P3,East Busway-Oakland,weekday,2035.0,22
+2025-05,P3,East Busway-Oakland,weekday,1652.0,21
+2025-06,P3,East Busway-Oakland,weekday,1488.6,21
+2025-07,P3,East Busway-Oakland,weekday,1558.9,22
+2025-08,P3,East Busway-Oakland,weekday,1997.6,21
+2025-09,P3,East Busway-Oakland,weekday,2460.0,21
+2025-10,P3,East Busway-Oakland,weekday,2294.6,23
+2025-11,P3,East Busway-Oakland,weekday,1973.6,19
+2025-12,P3,East Busway-Oakland,weekday,1340.5,22
+2026-01,P3,East Busway-Oakland,weekday,1488.5,21
+2026-02,P3,East Busway-Oakland,weekday,2084.6,20
+2026-03,P3,East Busway-Oakland,weekday,1935.4,22
+2026-04,P3,East Busway-Oakland,weekday,1907.8,22

@@ -25,6 +25,7 @@
 - [Can an electric bus cover a full day of service?](https://datawithowais.github.io/articles/electric-bus-range/): Tested on 2,306 daily bus duties in Bogotá. With 250 km of usable range, 94% work on overnight charging alone. At 200 km it falls to 53%.
 
 ## Data
+- [Bus rapid transit ridership and route data](https://datawithowais.github.io/brt-ridership-data/): Sunway BRT, New York Select Bus and Pittsburgh busway riders; Bogotá, Rio and Brisbane routes; CSV
 - [Where to download bus ridership by route](https://datawithowais.github.io/bus-ridership-by-route/): checked guide to 11 open sources
 - [All datasets](https://datawithowais.github.io/#datasets)
 - [New York route performance CSV](https://datawithowais.github.io/new-york-bus-performance/data/route_performance.csv)

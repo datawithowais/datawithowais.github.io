@@ -1,0 +1,2317 @@
+month,origin,destination,riders,days
+2023-01,Sunway-Setia Jaya,Sunway-Setia Jaya,233,31
+2023-01,Sunway-Setia Jaya,Mentari,1993,31
+2023-01,Sunway-Setia Jaya,Sunway Lagoon,9982,31
+2023-01,Sunway-Setia Jaya,SunMed,4066,31
+2023-01,Sunway-Setia Jaya,SunU-Monash,2278,31
+2023-01,Sunway-Setia Jaya,South Quay-USJ 1,1736,31
+2023-01,Sunway-Setia Jaya,USJ 7,6104,31
+2023-01,Mentari,Sunway-Setia Jaya,1571,31
+2023-01,Mentari,Mentari,572,31
+2023-01,Mentari,Sunway Lagoon,4213,31
+2023-01,Mentari,SunMed,4497,31
+2023-01,Mentari,SunU-Monash,1372,31
+2023-01,Mentari,South Quay-USJ 1,1671,31
+2023-01,Mentari,USJ 7,5847,31
+2023-01,Sunway Lagoon,Sunway-Setia Jaya,9013,31
+2023-01,Sunway Lagoon,Mentari,4670,31
+2023-01,Sunway Lagoon,Sunway Lagoon,1314,31
+2023-01,Sunway Lagoon,SunMed,10968,31
+2023-01,Sunway Lagoon,SunU-Monash,3142,31
+2023-01,Sunway Lagoon,South Quay-USJ 1,5797,31
+2023-01,Sunway Lagoon,USJ 7,27176,31
+2023-01,SunMed,Sunway-Setia Jaya,3891,31
+2023-01,SunMed,Mentari,4825,31
+2023-01,SunMed,Sunway Lagoon,12543,31
+2023-01,SunMed,SunMed,1342,31
+2023-01,SunMed,SunU-Monash,5984,31
+2023-01,SunMed,South Quay-USJ 1,5990,31
+2023-01,SunMed,USJ 7,20669,31
+2023-01,SunU-Monash,Sunway-Setia Jaya,1960,31
+2023-01,SunU-Monash,Mentari,1118,31
+2023-01,SunU-Monash,Sunway Lagoon,3840,31
+2023-01,SunU-Monash,SunMed,5967,31
+2023-01,SunU-Monash,SunU-Monash,2522,31
+2023-01,SunU-Monash,South Quay-USJ 1,3605,31
+2023-01,SunU-Monash,USJ 7,21814,31
+2023-01,South Quay-USJ 1,Sunway-Setia Jaya,1645,31
+2023-01,South Quay-USJ 1,Mentari,1673,31
+2023-01,South Quay-USJ 1,Sunway Lagoon,6468,31
+2023-01,South Quay-USJ 1,SunMed,6004,31
+2023-01,South Quay-USJ 1,SunU-Monash,4038,31
+2023-01,South Quay-USJ 1,South Quay-USJ 1,916,31
+2023-01,South Quay-USJ 1,USJ 7,16869,31
+2023-01,USJ 7,Sunway-Setia Jaya,5948,31
+2023-01,USJ 7,Mentari,6379,31
+2023-01,USJ 7,Sunway Lagoon,30748,31
+2023-01,USJ 7,SunMed,19889,31
+2023-01,USJ 7,SunU-Monash,19533,31
+2023-01,USJ 7,South Quay-USJ 1,16861,31
+2023-02,Sunway-Setia Jaya,Sunway-Setia Jaya,267,28
+2023-02,Sunway-Setia Jaya,Mentari,1905,28
+2023-02,Sunway-Setia Jaya,Sunway Lagoon,11616,28
+2023-02,Sunway-Setia Jaya,SunMed,5445,28
+2023-02,Sunway-Setia Jaya,SunU-Monash,3514,28
+2023-02,Sunway-Setia Jaya,South Quay-USJ 1,1931,28
+2023-02,Sunway-Setia Jaya,USJ 7,8511,28
+2023-02,Mentari,Sunway-Setia Jaya,1582,28
+2023-02,Mentari,Mentari,387,28
+2023-02,Mentari,Sunway Lagoon,4394,28
+2023-02,Mentari,SunMed,4636,28
+2023-02,Mentari,SunU-Monash,1539,28
+2023-02,Mentari,South Quay-USJ 1,1535,28
+2023-02,Mentari,USJ 7,5904,28
+2023-02,Sunway Lagoon,Sunway-Setia Jaya,10623,28
+2023-02,Sunway Lagoon,Mentari,4469,28
+2023-02,Sunway Lagoon,Sunway Lagoon,1297,28
+2023-02,Sunway Lagoon,SunMed,12520,28
+2023-02,Sunway Lagoon,SunU-Monash,3904,28
+2023-02,Sunway Lagoon,South Quay-USJ 1,6275,28
+2023-02,Sunway Lagoon,USJ 7,28562,28
+2023-02,SunMed,Sunway-Setia Jaya,5332,28
+2023-02,SunMed,Mentari,4883,28
+2023-02,SunMed,Sunway Lagoon,13873,28
+2023-02,SunMed,SunMed,1338,28
+2023-02,SunMed,SunU-Monash,9056,28
+2023-02,SunMed,South Quay-USJ 1,7071,28
+2023-02,SunMed,USJ 7,23120,28
+2023-02,SunU-Monash,Sunway-Setia Jaya,3238,28
+2023-02,SunU-Monash,Mentari,1432,28
+2023-02,SunU-Monash,Sunway Lagoon,4924,28
+2023-02,SunU-Monash,SunMed,9291,28
+2023-02,SunU-Monash,SunU-Monash,2646,28
+2023-02,SunU-Monash,South Quay-USJ 1,5916,28
+2023-02,SunU-Monash,USJ 7,34893,28
+2023-02,South Quay-USJ 1,Sunway-Setia Jaya,1851,28
+2023-02,South Quay-USJ 1,Mentari,1578,28
+2023-02,South Quay-USJ 1,Sunway Lagoon,7171,28
+2023-02,South Quay-USJ 1,SunMed,7150,28
+2023-02,South Quay-USJ 1,SunU-Monash,6579,28
+2023-02,South Quay-USJ 1,South Quay-USJ 1,881,28
+2023-02,South Quay-USJ 1,USJ 7,18669,28
+2023-02,USJ 7,Sunway-Setia Jaya,7936,28
+2023-02,USJ 7,Mentari,6669,28
+2023-02,USJ 7,Sunway Lagoon,30589,28
+2023-02,USJ 7,SunMed,21587,28
+2023-02,USJ 7,SunU-Monash,29725,28
+2023-02,USJ 7,South Quay-USJ 1,18259,28
+2023-03,Sunway-Setia Jaya,Sunway-Setia Jaya,261,31
+2023-03,Sunway-Setia Jaya,Mentari,2265,31
+2023-03,Sunway-Setia Jaya,Sunway Lagoon,12684,31
+2023-03,Sunway-Setia Jaya,SunMed,5773,31
+2023-03,Sunway-Setia Jaya,SunU-Monash,3881,31
+2023-03,Sunway-Setia Jaya,South Quay-USJ 1,2368,31
+2023-03,Sunway-Setia Jaya,USJ 7,9542,31
+2023-03,Mentari,Sunway-Setia Jaya,1852,31
+2023-03,Mentari,Mentari,576,31
+2023-03,Mentari,Sunway Lagoon,4505,31
+2023-03,Mentari,SunMed,5204,31
+2023-03,Mentari,SunU-Monash,2017,31
+2023-03,Mentari,South Quay-USJ 1,1909,31
+2023-03,Mentari,USJ 7,7422,31
+2023-03,Sunway Lagoon,Sunway-Setia Jaya,11817,31
+2023-03,Sunway Lagoon,Mentari,5045,31
+2023-03,Sunway Lagoon,Sunway Lagoon,1222,31
+2023-03,Sunway Lagoon,SunMed,13260,31
+2023-03,Sunway Lagoon,SunU-Monash,6454,31
+2023-03,Sunway Lagoon,South Quay-USJ 1,7145,31
+2023-03,Sunway Lagoon,USJ 7,33388,31
+2023-03,SunMed,Sunway-Setia Jaya,5501,31
+2023-03,SunMed,Mentari,5609,31
+2023-03,SunMed,Sunway Lagoon,14612,31
+2023-03,SunMed,SunMed,1324,31
+2023-03,SunMed,SunU-Monash,19183,31
+2023-03,SunMed,South Quay-USJ 1,7861,31
+2023-03,SunMed,USJ 7,24188,31
+2023-03,SunU-Monash,Sunway-Setia Jaya,3637,31
+2023-03,SunU-Monash,Mentari,1973,31
+2023-03,SunU-Monash,Sunway Lagoon,8549,31
+2023-03,SunU-Monash,SunMed,19335,31
+2023-03,SunU-Monash,SunU-Monash,2995,31
+2023-03,SunU-Monash,South Quay-USJ 1,8466,31
+2023-03,SunU-Monash,USJ 7,41915,31
+2023-03,South Quay-USJ 1,Sunway-Setia Jaya,2202,31
+2023-03,South Quay-USJ 1,Mentari,1979,31
+2023-03,South Quay-USJ 1,Sunway Lagoon,7901,31
+2023-03,South Quay-USJ 1,SunMed,8124,31
+2023-03,South Quay-USJ 1,SunU-Monash,9627,31
+2023-03,South Quay-USJ 1,South Quay-USJ 1,978,31
+2023-03,South Quay-USJ 1,USJ 7,21571,31
+2023-03,USJ 7,Sunway-Setia Jaya,9241,31
+2023-03,USJ 7,Mentari,7985,31
+2023-03,USJ 7,Sunway Lagoon,35873,31
+2023-03,USJ 7,SunMed,22989,31
+2023-03,USJ 7,SunU-Monash,36178,31
+2023-03,USJ 7,South Quay-USJ 1,20963,31
+2023-04,Sunway-Setia Jaya,Sunway-Setia Jaya,243,30
+2023-04,Sunway-Setia Jaya,Mentari,1842,30
+2023-04,Sunway-Setia Jaya,Sunway Lagoon,10551,30
+2023-04,Sunway-Setia Jaya,SunMed,4871,30
+2023-04,Sunway-Setia Jaya,SunU-Monash,2816,30
+2023-04,Sunway-Setia Jaya,South Quay-USJ 1,2084,30
+2023-04,Sunway-Setia Jaya,USJ 7,7227,30
+2023-04,Mentari,Sunway-Setia Jaya,1559,30
+2023-04,Mentari,Mentari,585,30
+2023-04,Mentari,Sunway Lagoon,4113,30
+2023-04,Mentari,SunMed,4667,30
+2023-04,Mentari,SunU-Monash,1574,30
+2023-04,Mentari,South Quay-USJ 1,2006,30
+2023-04,Mentari,USJ 7,6081,30
+2023-04,Sunway Lagoon,Sunway-Setia Jaya,9648,30
+2023-04,Sunway Lagoon,Mentari,4264,30
+2023-04,Sunway Lagoon,Sunway Lagoon,1190,30
+2023-04,Sunway Lagoon,SunMed,12249,30
+2023-04,Sunway Lagoon,SunU-Monash,4900,30
+2023-04,Sunway Lagoon,South Quay-USJ 1,6828,30
+2023-04,Sunway Lagoon,USJ 7,29139,30
+2023-04,SunMed,Sunway-Setia Jaya,4581,30
+2023-04,SunMed,Mentari,5125,30
+2023-04,SunMed,Sunway Lagoon,13393,30
+2023-04,SunMed,SunMed,1176,30
+2023-04,SunMed,SunU-Monash,12456,30
+2023-04,SunMed,South Quay-USJ 1,7759,30
+2023-04,SunMed,USJ 7,21928,30
+2023-04,SunU-Monash,Sunway-Setia Jaya,2586,30
+2023-04,SunU-Monash,Mentari,1585,30
+2023-04,SunU-Monash,Sunway Lagoon,6228,30
+2023-04,SunU-Monash,SunMed,12376,30
+2023-04,SunU-Monash,SunU-Monash,2903,30
+2023-04,SunU-Monash,South Quay-USJ 1,6278,30
+2023-04,SunU-Monash,USJ 7,28103,30
+2023-04,South Quay-USJ 1,Sunway-Setia Jaya,1966,30
+2023-04,South Quay-USJ 1,Mentari,2009,30
+2023-04,South Quay-USJ 1,Sunway Lagoon,7666,30
+2023-04,South Quay-USJ 1,SunMed,8000,30
+2023-04,South Quay-USJ 1,SunU-Monash,6887,30
+2023-04,South Quay-USJ 1,South Quay-USJ 1,1057,30
+2023-04,South Quay-USJ 1,USJ 7,19237,30
+2023-04,USJ 7,Sunway-Setia Jaya,6757,30
+2023-04,USJ 7,Mentari,6618,30
+2023-04,USJ 7,Sunway Lagoon,31802,30
+2023-04,USJ 7,SunMed,21112,30
+2023-04,USJ 7,SunU-Monash,24792,30
+2023-04,USJ 7,South Quay-USJ 1,18937,30
+2023-05,Sunway-Setia Jaya,Sunway-Setia Jaya,399,31
+2023-05,Sunway-Setia Jaya,Mentari,2157,31
+2023-05,Sunway-Setia Jaya,Sunway Lagoon,11473,31
+2023-05,Sunway-Setia Jaya,SunMed,5150,31
+2023-05,Sunway-Setia Jaya,SunU-Monash,4224,31
+2023-05,Sunway-Setia Jaya,South Quay-USJ 1,2014,31
+2023-05,Sunway-Setia Jaya,USJ 7,8381,31
+2023-05,Mentari,Sunway-Setia Jaya,1871,31
+2023-05,Mentari,Mentari,714,31
+2023-05,Mentari,Sunway Lagoon,4309,31
+2023-05,Mentari,SunMed,5214,31
+2023-05,Mentari,SunU-Monash,1861,31
+2023-05,Mentari,South Quay-USJ 1,1645,31
+2023-05,Mentari,USJ 7,7036,31
+2023-05,Sunway Lagoon,Sunway-Setia Jaya,10462,31
+2023-05,Sunway Lagoon,Mentari,4657,31
+2023-05,Sunway Lagoon,Sunway Lagoon,1368,31
+2023-05,Sunway Lagoon,SunMed,12493,31
+2023-05,Sunway Lagoon,SunU-Monash,5465,31
+2023-05,Sunway Lagoon,South Quay-USJ 1,6647,31
+2023-05,Sunway Lagoon,USJ 7,31598,31
+2023-05,SunMed,Sunway-Setia Jaya,4971,31
+2023-05,SunMed,Mentari,5546,31
+2023-05,SunMed,Sunway Lagoon,14213,31
+2023-05,SunMed,SunMed,1387,31
+2023-05,SunMed,SunU-Monash,15420,31
+2023-05,SunMed,South Quay-USJ 1,8497,31
+2023-05,SunMed,USJ 7,25195,31
+2023-05,SunU-Monash,Sunway-Setia Jaya,3957,31
+2023-05,SunU-Monash,Mentari,1801,31
+2023-05,SunU-Monash,Sunway Lagoon,6993,31
+2023-05,SunU-Monash,SunMed,15382,31
+2023-05,SunU-Monash,SunU-Monash,3137,31
+2023-05,SunU-Monash,South Quay-USJ 1,8674,31
+2023-05,SunU-Monash,USJ 7,37937,31
+2023-05,South Quay-USJ 1,Sunway-Setia Jaya,1927,31
+2023-05,South Quay-USJ 1,Mentari,1692,31
+2023-05,South Quay-USJ 1,Sunway Lagoon,7726,31
+2023-05,South Quay-USJ 1,SunMed,8584,31
+2023-05,South Quay-USJ 1,SunU-Monash,9812,31
+2023-05,South Quay-USJ 1,South Quay-USJ 1,962,31
+2023-05,South Quay-USJ 1,USJ 7,19662,31
+2023-05,USJ 7,Sunway-Setia Jaya,8390,31
+2023-05,USJ 7,Mentari,7740,31
+2023-05,USJ 7,Sunway Lagoon,33491,31
+2023-05,USJ 7,SunMed,23573,31
+2023-05,USJ 7,SunU-Monash,34326,31
+2023-05,USJ 7,South Quay-USJ 1,19561,31
+2023-06,Sunway-Setia Jaya,Sunway-Setia Jaya,400,30
+2023-06,Sunway-Setia Jaya,Mentari,2186,30
+2023-06,Sunway-Setia Jaya,Sunway Lagoon,12955,30
+2023-06,Sunway-Setia Jaya,SunMed,5706,30
+2023-06,Sunway-Setia Jaya,SunU-Monash,3378,30
+2023-06,Sunway-Setia Jaya,South Quay-USJ 1,2064,30
+2023-06,Sunway-Setia Jaya,USJ 7,9665,30
+2023-06,Mentari,Sunway-Setia Jaya,1876,30
+2023-06,Mentari,Mentari,682,30
+2023-06,Mentari,Sunway Lagoon,4243,30
+2023-06,Mentari,SunMed,5065,30
+2023-06,Mentari,SunU-Monash,1506,30
+2023-06,Mentari,South Quay-USJ 1,1641,30
+2023-06,Mentari,USJ 7,6734,30
+2023-06,Sunway Lagoon,Sunway-Setia Jaya,11853,30
+2023-06,Sunway Lagoon,Mentari,4628,30
+2023-06,Sunway Lagoon,Sunway Lagoon,1376,30
+2023-06,Sunway Lagoon,SunMed,11822,30
+2023-06,Sunway Lagoon,SunU-Monash,3776,30
+2023-06,Sunway Lagoon,South Quay-USJ 1,6239,30
+2023-06,Sunway Lagoon,USJ 7,32286,30
+2023-06,SunMed,Sunway-Setia Jaya,5719,30
+2023-06,SunMed,Mentari,5246,30
+2023-06,SunMed,Sunway Lagoon,13624,30
+2023-06,SunMed,SunMed,1297,30
+2023-06,SunMed,SunU-Monash,7908,30
+2023-06,SunMed,South Quay-USJ 1,6118,30
+2023-06,SunMed,USJ 7,24044,30
+2023-06,SunU-Monash,Sunway-Setia Jaya,2933,30
+2023-06,SunU-Monash,Mentari,1489,30
+2023-06,SunU-Monash,Sunway Lagoon,4866,30
+2023-06,SunU-Monash,SunMed,7631,30
+2023-06,SunU-Monash,SunU-Monash,2733,30
+2023-06,SunU-Monash,South Quay-USJ 1,5345,30
+2023-06,SunU-Monash,USJ 7,25998,30
+2023-06,South Quay-USJ 1,Sunway-Setia Jaya,1992,30
+2023-06,South Quay-USJ 1,Mentari,1653,30
+2023-06,South Quay-USJ 1,Sunway Lagoon,6928,30
+2023-06,South Quay-USJ 1,SunMed,6093,30
+2023-06,South Quay-USJ 1,SunU-Monash,6315,30
+2023-06,South Quay-USJ 1,South Quay-USJ 1,989,30
+2023-06,South Quay-USJ 1,USJ 7,19352,30
+2023-06,USJ 7,Sunway-Setia Jaya,9139,30
+2023-06,USJ 7,Mentari,7276,30
+2023-06,USJ 7,Sunway Lagoon,35193,30
+2023-06,USJ 7,SunMed,23053,30
+2023-06,USJ 7,SunU-Monash,24696,30
+2023-06,USJ 7,South Quay-USJ 1,19178,30
+2023-07,Sunway-Setia Jaya,Sunway-Setia Jaya,381,31
+2023-07,Sunway-Setia Jaya,Mentari,2405,31
+2023-07,Sunway-Setia Jaya,Sunway Lagoon,11844,31
+2023-07,Sunway-Setia Jaya,SunMed,5676,31
+2023-07,Sunway-Setia Jaya,SunU-Monash,3356,31
+2023-07,Sunway-Setia Jaya,South Quay-USJ 1,2082,31
+2023-07,Sunway-Setia Jaya,USJ 7,9741,31
+2023-07,Mentari,Sunway-Setia Jaya,2029,31
+2023-07,Mentari,Mentari,624,31
+2023-07,Mentari,Sunway Lagoon,4552,31
+2023-07,Mentari,SunMed,5355,31
+2023-07,Mentari,SunU-Monash,1847,31
+2023-07,Mentari,South Quay-USJ 1,1780,31
+2023-07,Mentari,USJ 7,7183,31
+2023-07,Sunway Lagoon,Sunway-Setia Jaya,11068,31
+2023-07,Sunway Lagoon,Mentari,4908,31
+2023-07,Sunway Lagoon,Sunway Lagoon,1255,31
+2023-07,Sunway Lagoon,SunMed,12157,31
+2023-07,Sunway Lagoon,SunU-Monash,4224,31
+2023-07,Sunway Lagoon,South Quay-USJ 1,6556,31
+2023-07,Sunway Lagoon,USJ 7,32401,31
+2023-07,SunMed,Sunway-Setia Jaya,5578,31
+2023-07,SunMed,Mentari,5664,31
+2023-07,SunMed,Sunway Lagoon,13822,31
+2023-07,SunMed,SunMed,1263,31
+2023-07,SunMed,SunU-Monash,9544,31
+2023-07,SunMed,South Quay-USJ 1,6289,31
+2023-07,SunMed,USJ 7,24237,31
+2023-07,SunU-Monash,Sunway-Setia Jaya,3285,31
+2023-07,SunU-Monash,Mentari,1862,31
+2023-07,SunU-Monash,Sunway Lagoon,5625,31
+2023-07,SunU-Monash,SunMed,9883,31
+2023-07,SunU-Monash,SunU-Monash,2918,31
+2023-07,SunU-Monash,South Quay-USJ 1,6921,31
+2023-07,SunU-Monash,USJ 7,32331,31
+2023-07,South Quay-USJ 1,Sunway-Setia Jaya,2050,31
+2023-07,South Quay-USJ 1,Mentari,1757,31
+2023-07,South Quay-USJ 1,Sunway Lagoon,7115,31
+2023-07,South Quay-USJ 1,SunMed,6166,31
+2023-07,South Quay-USJ 1,SunU-Monash,7754,31
+2023-07,South Quay-USJ 1,South Quay-USJ 1,947,31
+2023-07,South Quay-USJ 1,USJ 7,20408,31
+2023-07,USJ 7,Sunway-Setia Jaya,9532,31
+2023-07,USJ 7,Mentari,7699,31
+2023-07,USJ 7,Sunway Lagoon,35544,31
+2023-07,USJ 7,SunMed,22948,31
+2023-07,USJ 7,SunU-Monash,30935,31
+2023-07,USJ 7,South Quay-USJ 1,20378,31
+2023-08,Sunway-Setia Jaya,Sunway-Setia Jaya,338,31
+2023-08,Sunway-Setia Jaya,Mentari,2323,31
+2023-08,Sunway-Setia Jaya,Sunway Lagoon,11073,31
+2023-08,Sunway-Setia Jaya,SunMed,5528,31
+2023-08,Sunway-Setia Jaya,SunU-Monash,2795,31
+2023-08,Sunway-Setia Jaya,South Quay-USJ 1,2045,31
+2023-08,Sunway-Setia Jaya,USJ 7,9126,31
+2023-08,Mentari,Sunway-Setia Jaya,1893,31
+2023-08,Mentari,Mentari,548,31
+2023-08,Mentari,Sunway Lagoon,4571,31
+2023-08,Mentari,SunMed,5292,31
+2023-08,Mentari,SunU-Monash,2080,31
+2023-08,Mentari,South Quay-USJ 1,1764,31
+2023-08,Mentari,USJ 7,7303,31
+2023-08,Sunway Lagoon,Sunway-Setia Jaya,10293,31
+2023-08,Sunway Lagoon,Mentari,4790,31
+2023-08,Sunway Lagoon,Sunway Lagoon,1228,31
+2023-08,Sunway Lagoon,SunMed,11880,31
+2023-08,Sunway Lagoon,SunU-Monash,5401,31
+2023-08,Sunway Lagoon,South Quay-USJ 1,6598,31
+2023-08,Sunway Lagoon,USJ 7,30999,31
+2023-08,SunMed,Sunway-Setia Jaya,5370,31
+2023-08,SunMed,Mentari,5649,31
+2023-08,SunMed,Sunway Lagoon,13281,31
+2023-08,SunMed,SunMed,1384,31
+2023-08,SunMed,SunU-Monash,16927,31
+2023-08,SunMed,South Quay-USJ 1,8838,31
+2023-08,SunMed,USJ 7,23988,31
+2023-08,SunU-Monash,Sunway-Setia Jaya,2669,31
+2023-08,SunU-Monash,Mentari,2250,31
+2023-08,SunU-Monash,Sunway Lagoon,7286,31
+2023-08,SunU-Monash,SunMed,17438,31
+2023-08,SunU-Monash,SunU-Monash,3120,31
+2023-08,SunU-Monash,South Quay-USJ 1,8569,31
+2023-08,SunU-Monash,USJ 7,33547,31
+2023-08,South Quay-USJ 1,Sunway-Setia Jaya,2021,31
+2023-08,South Quay-USJ 1,Mentari,1706,31
+2023-08,South Quay-USJ 1,Sunway Lagoon,7323,31
+2023-08,South Quay-USJ 1,SunMed,8938,31
+2023-08,South Quay-USJ 1,SunU-Monash,9633,31
+2023-08,South Quay-USJ 1,South Quay-USJ 1,984,31
+2023-08,South Quay-USJ 1,USJ 7,20300,31
+2023-08,USJ 7,Sunway-Setia Jaya,9010,31
+2023-08,USJ 7,Mentari,8048,31
+2023-08,USJ 7,Sunway Lagoon,33644,31
+2023-08,USJ 7,SunMed,23563,31
+2023-08,USJ 7,SunU-Monash,31610,31
+2023-08,USJ 7,South Quay-USJ 1,20199,31
+2023-09,Sunway-Setia Jaya,Sunway-Setia Jaya,339,30
+2023-09,Sunway-Setia Jaya,Mentari,2178,30
+2023-09,Sunway-Setia Jaya,Sunway Lagoon,11132,30
+2023-09,Sunway-Setia Jaya,SunMed,5521,30
+2023-09,Sunway-Setia Jaya,SunU-Monash,3297,30
+2023-09,Sunway-Setia Jaya,South Quay-USJ 1,1954,30
+2023-09,Sunway-Setia Jaya,USJ 7,8851,30
+2023-09,Mentari,Sunway-Setia Jaya,1788,30
+2023-09,Mentari,Mentari,607,30
+2023-09,Mentari,Sunway Lagoon,4561,30
+2023-09,Mentari,SunMed,5309,30
+2023-09,Mentari,SunU-Monash,2307,30
+2023-09,Mentari,South Quay-USJ 1,1900,30
+2023-09,Mentari,USJ 7,6971,30
+2023-09,Sunway Lagoon,Sunway-Setia Jaya,10130,30
+2023-09,Sunway Lagoon,Mentari,5021,30
+2023-09,Sunway Lagoon,Sunway Lagoon,1392,30
+2023-09,Sunway Lagoon,SunMed,13049,30
+2023-09,Sunway Lagoon,SunU-Monash,5375,30
+2023-09,Sunway Lagoon,South Quay-USJ 1,6743,30
+2023-09,Sunway Lagoon,USJ 7,31083,30
+2023-09,SunMed,Sunway-Setia Jaya,5630,30
+2023-09,SunMed,Mentari,5732,30
+2023-09,SunMed,Sunway Lagoon,15020,30
+2023-09,SunMed,SunMed,1790,30
+2023-09,SunMed,SunU-Monash,15477,30
+2023-09,SunMed,South Quay-USJ 1,8450,30
+2023-09,SunMed,USJ 7,27243,30
+2023-09,SunU-Monash,Sunway-Setia Jaya,3194,30
+2023-09,SunU-Monash,Mentari,2215,30
+2023-09,SunU-Monash,Sunway Lagoon,6931,30
+2023-09,SunU-Monash,SunMed,15702,30
+2023-09,SunU-Monash,SunU-Monash,3251,30
+2023-09,SunU-Monash,South Quay-USJ 1,8719,30
+2023-09,SunU-Monash,USJ 7,39409,30
+2023-09,South Quay-USJ 1,Sunway-Setia Jaya,1946,30
+2023-09,South Quay-USJ 1,Mentari,1698,30
+2023-09,South Quay-USJ 1,Sunway Lagoon,7459,30
+2023-09,South Quay-USJ 1,SunMed,8615,30
+2023-09,South Quay-USJ 1,SunU-Monash,9997,30
+2023-09,South Quay-USJ 1,South Quay-USJ 1,1005,30
+2023-09,South Quay-USJ 1,USJ 7,20087,30
+2023-09,USJ 7,Sunway-Setia Jaya,8709,30
+2023-09,USJ 7,Mentari,7876,30
+2023-09,USJ 7,Sunway Lagoon,34154,30
+2023-09,USJ 7,SunMed,25739,30
+2023-09,USJ 7,SunU-Monash,36631,30
+2023-09,USJ 7,South Quay-USJ 1,20029,30
+2023-10,Sunway-Setia Jaya,Sunway-Setia Jaya,326,31
+2023-10,Sunway-Setia Jaya,Mentari,2416,31
+2023-10,Sunway-Setia Jaya,Sunway Lagoon,12995,31
+2023-10,Sunway-Setia Jaya,SunMed,6863,31
+2023-10,Sunway-Setia Jaya,SunU-Monash,3911,31
+2023-10,Sunway-Setia Jaya,South Quay-USJ 1,2131,31
+2023-10,Sunway-Setia Jaya,USJ 7,11662,31
+2023-10,Mentari,Sunway-Setia Jaya,1978,31
+2023-10,Mentari,Mentari,823,31
+2023-10,Mentari,Sunway Lagoon,4870,31
+2023-10,Mentari,SunMed,5985,31
+2023-10,Mentari,SunU-Monash,2724,31
+2023-10,Mentari,South Quay-USJ 1,2019,31
+2023-10,Mentari,USJ 7,7740,31
+2023-10,Sunway Lagoon,Sunway-Setia Jaya,11762,31
+2023-10,Sunway Lagoon,Mentari,5347,31
+2023-10,Sunway Lagoon,Sunway Lagoon,1458,31
+2023-10,Sunway Lagoon,SunMed,13895,31
+2023-10,Sunway Lagoon,SunU-Monash,6503,31
+2023-10,Sunway Lagoon,South Quay-USJ 1,7395,31
+2023-10,Sunway Lagoon,USJ 7,33121,31
+2023-10,SunMed,Sunway-Setia Jaya,6983,31
+2023-10,SunMed,Mentari,6450,31
+2023-10,SunMed,Sunway Lagoon,16272,31
+2023-10,SunMed,SunMed,1707,31
+2023-10,SunMed,SunU-Monash,16662,31
+2023-10,SunMed,South Quay-USJ 1,9631,31
+2023-10,SunMed,USJ 7,30315,31
+2023-10,SunU-Monash,Sunway-Setia Jaya,3788,31
+2023-10,SunU-Monash,Mentari,2621,31
+2023-10,SunU-Monash,Sunway Lagoon,7867,31
+2023-10,SunU-Monash,SunMed,16904,31
+2023-10,SunU-Monash,SunU-Monash,3352,31
+2023-10,SunU-Monash,South Quay-USJ 1,10027,31
+2023-10,SunU-Monash,USJ 7,44827,31
+2023-10,South Quay-USJ 1,Sunway-Setia Jaya,2056,31
+2023-10,South Quay-USJ 1,Mentari,1787,31
+2023-10,South Quay-USJ 1,Sunway Lagoon,8039,31
+2023-10,South Quay-USJ 1,SunMed,9724,31
+2023-10,South Quay-USJ 1,SunU-Monash,11444,31
+2023-10,South Quay-USJ 1,South Quay-USJ 1,1111,31
+2023-10,South Quay-USJ 1,USJ 7,21878,31
+2023-10,USJ 7,Sunway-Setia Jaya,11320,31
+2023-10,USJ 7,Mentari,8529,31
+2023-10,USJ 7,Sunway Lagoon,36339,31
+2023-10,USJ 7,SunMed,28747,31
+2023-10,USJ 7,SunU-Monash,43018,31
+2023-10,USJ 7,South Quay-USJ 1,21955,31
+2023-11,Sunway-Setia Jaya,Sunway-Setia Jaya,398,30
+2023-11,Sunway-Setia Jaya,Mentari,2229,30
+2023-11,Sunway-Setia Jaya,Sunway Lagoon,12230,30
+2023-11,Sunway-Setia Jaya,SunMed,6205,30
+2023-11,Sunway-Setia Jaya,SunU-Monash,3113,30
+2023-11,Sunway-Setia Jaya,South Quay-USJ 1,1958,30
+2023-11,Sunway-Setia Jaya,USJ 7,10690,30
+2023-11,Mentari,Sunway-Setia Jaya,1862,30
+2023-11,Mentari,Mentari,676,30
+2023-11,Mentari,Sunway Lagoon,4979,30
+2023-11,Mentari,SunMed,5689,30
+2023-11,Mentari,SunU-Monash,1968,30
+2023-11,Mentari,South Quay-USJ 1,1795,30
+2023-11,Mentari,USJ 7,7277,30
+2023-11,Sunway Lagoon,Sunway-Setia Jaya,11140,30
+2023-11,Sunway Lagoon,Mentari,5421,30
+2023-11,Sunway Lagoon,Sunway Lagoon,1575,30
+2023-11,Sunway Lagoon,SunMed,14251,30
+2023-11,Sunway Lagoon,SunU-Monash,5422,30
+2023-11,Sunway Lagoon,South Quay-USJ 1,7161,30
+2023-11,Sunway Lagoon,USJ 7,34467,30
+2023-11,SunMed,Sunway-Setia Jaya,6242,30
+2023-11,SunMed,Mentari,5909,30
+2023-11,SunMed,Sunway Lagoon,16732,30
+2023-11,SunMed,SunMed,1444,30
+2023-11,SunMed,SunU-Monash,9308,30
+2023-11,SunMed,South Quay-USJ 1,8586,30
+2023-11,SunMed,USJ 7,28393,30
+2023-11,SunU-Monash,Sunway-Setia Jaya,2813,30
+2023-11,SunU-Monash,Mentari,1896,30
+2023-11,SunU-Monash,Sunway Lagoon,6460,30
+2023-11,SunU-Monash,SunMed,9580,30
+2023-11,SunU-Monash,SunU-Monash,3039,30
+2023-11,SunU-Monash,South Quay-USJ 1,7433,30
+2023-11,SunU-Monash,USJ 7,35884,30
+2023-11,South Quay-USJ 1,Sunway-Setia Jaya,1905,30
+2023-11,South Quay-USJ 1,Mentari,1636,30
+2023-11,South Quay-USJ 1,Sunway Lagoon,8026,30
+2023-11,South Quay-USJ 1,SunMed,8809,30
+2023-11,South Quay-USJ 1,SunU-Monash,8522,30
+2023-11,South Quay-USJ 1,South Quay-USJ 1,1129,30
+2023-11,South Quay-USJ 1,USJ 7,20580,30
+2023-11,USJ 7,Sunway-Setia Jaya,10348,30
+2023-11,USJ 7,Mentari,8217,30
+2023-11,USJ 7,Sunway Lagoon,38010,30
+2023-11,USJ 7,SunMed,27084,30
+2023-11,USJ 7,SunU-Monash,33757,30
+2023-11,USJ 7,South Quay-USJ 1,20209,30
+2023-12,Sunway-Setia Jaya,Sunway-Setia Jaya,389,31
+2023-12,Sunway-Setia Jaya,Mentari,2096,31
+2023-12,Sunway-Setia Jaya,Sunway Lagoon,11111,31
+2023-12,Sunway-Setia Jaya,SunMed,4986,31
+2023-12,Sunway-Setia Jaya,SunU-Monash,2014,31
+2023-12,Sunway-Setia Jaya,South Quay-USJ 1,1922,31
+2023-12,Sunway-Setia Jaya,USJ 7,8797,31
+2023-12,Mentari,Sunway-Setia Jaya,1728,31
+2023-12,Mentari,Mentari,737,31
+2023-12,Mentari,Sunway Lagoon,4980,31
+2023-12,Mentari,SunMed,5583,31
+2023-12,Mentari,SunU-Monash,1538,31
+2023-12,Mentari,South Quay-USJ 1,1782,31
+2023-12,Mentari,USJ 7,6938,31
+2023-12,Sunway Lagoon,Sunway-Setia Jaya,9925,31
+2023-12,Sunway Lagoon,Mentari,5454,31
+2023-12,Sunway Lagoon,Sunway Lagoon,1426,31
+2023-12,Sunway Lagoon,SunMed,12760,31
+2023-12,Sunway Lagoon,SunU-Monash,3590,31
+2023-12,Sunway Lagoon,South Quay-USJ 1,7094,31
+2023-12,Sunway Lagoon,USJ 7,33964,31
+2023-12,SunMed,Sunway-Setia Jaya,4923,31
+2023-12,SunMed,Mentari,5999,31
+2023-12,SunMed,Sunway Lagoon,14714,31
+2023-12,SunMed,SunMed,1374,31
+2023-12,SunMed,SunU-Monash,5525,31
+2023-12,SunMed,South Quay-USJ 1,6003,31
+2023-12,SunMed,USJ 7,23855,31
+2023-12,SunU-Monash,Sunway-Setia Jaya,1599,31
+2023-12,SunU-Monash,Mentari,1514,31
+2023-12,SunU-Monash,Sunway Lagoon,4651,31
+2023-12,SunU-Monash,SunMed,5470,31
+2023-12,SunU-Monash,SunU-Monash,2803,31
+2023-12,SunU-Monash,South Quay-USJ 1,4850,31
+2023-12,SunU-Monash,USJ 7,19868,31
+2023-12,South Quay-USJ 1,Sunway-Setia Jaya,1713,31
+2023-12,South Quay-USJ 1,Mentari,1696,31
+2023-12,South Quay-USJ 1,Sunway Lagoon,7763,31
+2023-12,South Quay-USJ 1,SunMed,6004,31
+2023-12,South Quay-USJ 1,SunU-Monash,5446,31
+2023-12,South Quay-USJ 1,South Quay-USJ 1,890,31
+2023-12,South Quay-USJ 1,USJ 7,19297,31
+2023-12,USJ 7,Sunway-Setia Jaya,8234,31
+2023-12,USJ 7,Mentari,8035,31
+2023-12,USJ 7,Sunway Lagoon,37858,31
+2023-12,USJ 7,SunMed,23279,31
+2023-12,USJ 7,SunU-Monash,19628,31
+2023-12,USJ 7,South Quay-USJ 1,19246,31
+2024-01,Sunway-Setia Jaya,Sunway-Setia Jaya,301,31
+2024-01,Sunway-Setia Jaya,Mentari,2299,31
+2024-01,Sunway-Setia Jaya,Sunway Lagoon,10909,31
+2024-01,Sunway-Setia Jaya,SunMed,6033,31
+2024-01,Sunway-Setia Jaya,SunU-Monash,2155,31
+2024-01,Sunway-Setia Jaya,South Quay-USJ 1,2031,31
+2024-01,Sunway-Setia Jaya,USJ 7,9530,31
+2024-01,Mentari,Sunway-Setia Jaya,1894,31
+2024-01,Mentari,Mentari,598,31
+2024-01,Mentari,Sunway Lagoon,4795,31
+2024-01,Mentari,SunMed,5521,31
+2024-01,Mentari,SunU-Monash,1724,31
+2024-01,Mentari,South Quay-USJ 1,1902,31
+2024-01,Mentari,USJ 7,7592,31
+2024-01,Sunway Lagoon,Sunway-Setia Jaya,10183,31
+2024-01,Sunway Lagoon,Mentari,5345,31
+2024-01,Sunway Lagoon,Sunway Lagoon,1277,31
+2024-01,Sunway Lagoon,SunMed,11086,31
+2024-01,Sunway Lagoon,SunU-Monash,4097,31
+2024-01,Sunway Lagoon,South Quay-USJ 1,6796,31
+2024-01,Sunway Lagoon,USJ 7,32996,31
+2024-01,SunMed,Sunway-Setia Jaya,5781,31
+2024-01,SunMed,Mentari,6026,31
+2024-01,SunMed,Sunway Lagoon,12927,31
+2024-01,SunMed,SunMed,1301,31
+2024-01,SunMed,SunU-Monash,6676,31
+2024-01,SunMed,South Quay-USJ 1,7501,31
+2024-01,SunMed,USJ 7,28542,31
+2024-01,SunU-Monash,Sunway-Setia Jaya,1830,31
+2024-01,SunU-Monash,Mentari,1780,31
+2024-01,SunU-Monash,Sunway Lagoon,5037,31
+2024-01,SunU-Monash,SunMed,6883,31
+2024-01,SunU-Monash,SunU-Monash,3066,31
+2024-01,SunU-Monash,South Quay-USJ 1,5176,31
+2024-01,SunU-Monash,USJ 7,27084,31
+2024-01,South Quay-USJ 1,Sunway-Setia Jaya,1801,31
+2024-01,South Quay-USJ 1,Mentari,1916,31
+2024-01,South Quay-USJ 1,Sunway Lagoon,7471,31
+2024-01,South Quay-USJ 1,SunMed,7314,31
+2024-01,South Quay-USJ 1,SunU-Monash,5742,31
+2024-01,South Quay-USJ 1,South Quay-USJ 1,986,31
+2024-01,South Quay-USJ 1,USJ 7,21045,31
+2024-01,USJ 7,Sunway-Setia Jaya,9379,31
+2024-01,USJ 7,Mentari,8648,31
+2024-01,USJ 7,Sunway Lagoon,35929,31
+2024-01,USJ 7,SunMed,27720,31
+2024-01,USJ 7,SunU-Monash,26844,31
+2024-01,USJ 7,South Quay-USJ 1,21353,31
+2024-02,Sunway-Setia Jaya,Sunway-Setia Jaya,371,29
+2024-02,Sunway-Setia Jaya,Mentari,2229,29
+2024-02,Sunway-Setia Jaya,Sunway Lagoon,10697,29
+2024-02,Sunway-Setia Jaya,SunMed,5578,29
+2024-02,Sunway-Setia Jaya,SunU-Monash,2425,29
+2024-02,Sunway-Setia Jaya,South Quay-USJ 1,1822,29
+2024-02,Sunway-Setia Jaya,USJ 7,9368,29
+2024-02,Mentari,Sunway-Setia Jaya,1865,29
+2024-02,Mentari,Mentari,727,29
+2024-02,Mentari,Sunway Lagoon,4919,29
+2024-02,Mentari,SunMed,5580,29
+2024-02,Mentari,SunU-Monash,1972,29
+2024-02,Mentari,South Quay-USJ 1,1763,29
+2024-02,Mentari,USJ 7,7166,29
+2024-02,Sunway Lagoon,Sunway-Setia Jaya,9883,29
+2024-02,Sunway Lagoon,Mentari,5284,29
+2024-02,Sunway Lagoon,Sunway Lagoon,1174,29
+2024-02,Sunway Lagoon,SunMed,12466,29
+2024-02,Sunway Lagoon,SunU-Monash,4971,29
+2024-02,Sunway Lagoon,South Quay-USJ 1,6679,29
+2024-02,Sunway Lagoon,USJ 7,31429,29
+2024-02,SunMed,Sunway-Setia Jaya,5446,29
+2024-02,SunMed,Mentari,6075,29
+2024-02,SunMed,Sunway Lagoon,14417,29
+2024-02,SunMed,SunMed,1236,29
+2024-02,SunMed,SunU-Monash,8685,29
+2024-02,SunMed,South Quay-USJ 1,8521,29
+2024-02,SunMed,USJ 7,28429,29
+2024-02,SunU-Monash,Sunway-Setia Jaya,2225,29
+2024-02,SunU-Monash,Mentari,1928,29
+2024-02,SunU-Monash,Sunway Lagoon,6470,29
+2024-02,SunU-Monash,SunMed,9296,29
+2024-02,SunU-Monash,SunU-Monash,3176,29
+2024-02,SunU-Monash,South Quay-USJ 1,6219,29
+2024-02,SunU-Monash,USJ 7,29704,29
+2024-02,South Quay-USJ 1,Sunway-Setia Jaya,1792,29
+2024-02,South Quay-USJ 1,Mentari,1748,29
+2024-02,South Quay-USJ 1,Sunway Lagoon,7187,29
+2024-02,South Quay-USJ 1,SunMed,8518,29
+2024-02,South Quay-USJ 1,SunU-Monash,6849,29
+2024-02,South Quay-USJ 1,South Quay-USJ 1,1050,29
+2024-02,South Quay-USJ 1,USJ 7,19657,29
+2024-02,USJ 7,Sunway-Setia Jaya,8685,29
+2024-02,USJ 7,Mentari,7982,29
+2024-02,USJ 7,Sunway Lagoon,32566,29
+2024-02,USJ 7,SunMed,26005,29
+2024-02,USJ 7,SunU-Monash,28564,29
+2024-02,USJ 7,South Quay-USJ 1,19356,29
+2024-03,Sunway-Setia Jaya,Sunway-Setia Jaya,323,31
+2024-03,Sunway-Setia Jaya,Mentari,2447,31
+2024-03,Sunway-Setia Jaya,Sunway Lagoon,11927,31
+2024-03,Sunway-Setia Jaya,SunMed,6269,31
+2024-03,Sunway-Setia Jaya,SunU-Monash,2726,31
+2024-03,Sunway-Setia Jaya,South Quay-USJ 1,2131,31
+2024-03,Sunway-Setia Jaya,USJ 7,9969,31
+2024-03,Mentari,Sunway-Setia Jaya,2104,31
+2024-03,Mentari,Mentari,737,31
+2024-03,Mentari,Sunway Lagoon,5259,31
+2024-03,Mentari,SunMed,6316,31
+2024-03,Mentari,SunU-Monash,2804,31
+2024-03,Mentari,South Quay-USJ 1,2270,31
+2024-03,Mentari,USJ 7,8079,31
+2024-03,Sunway Lagoon,Sunway-Setia Jaya,11087,31
+2024-03,Sunway Lagoon,Mentari,5629,31
+2024-03,Sunway Lagoon,Sunway Lagoon,1526,31
+2024-03,Sunway Lagoon,SunMed,14093,31
+2024-03,Sunway Lagoon,SunU-Monash,7905,31
+2024-03,Sunway Lagoon,South Quay-USJ 1,7806,31
+2024-03,Sunway Lagoon,USJ 7,36740,31
+2024-03,SunMed,Sunway-Setia Jaya,5857,31
+2024-03,SunMed,Mentari,6959,31
+2024-03,SunMed,Sunway Lagoon,16066,31
+2024-03,SunMed,SunMed,1377,31
+2024-03,SunMed,SunU-Monash,16912,31
+2024-03,SunMed,South Quay-USJ 1,10062,31
+2024-03,SunMed,USJ 7,32390,31
+2024-03,SunU-Monash,Sunway-Setia Jaya,2506,31
+2024-03,SunU-Monash,Mentari,2819,31
+2024-03,SunU-Monash,Sunway Lagoon,10418,31
+2024-03,SunU-Monash,SunMed,17565,31
+2024-03,SunU-Monash,SunU-Monash,3401,31
+2024-03,SunU-Monash,South Quay-USJ 1,9569,31
+2024-03,SunU-Monash,USJ 7,36188,31
+2024-03,South Quay-USJ 1,Sunway-Setia Jaya,2052,31
+2024-03,South Quay-USJ 1,Mentari,2237,31
+2024-03,South Quay-USJ 1,Sunway Lagoon,8367,31
+2024-03,South Quay-USJ 1,SunMed,10064,31
+2024-03,South Quay-USJ 1,SunU-Monash,11132,31
+2024-03,South Quay-USJ 1,South Quay-USJ 1,1296,31
+2024-03,South Quay-USJ 1,USJ 7,23422,31
+2024-03,USJ 7,Sunway-Setia Jaya,9288,31
+2024-03,USJ 7,Mentari,8812,31
+2024-03,USJ 7,Sunway Lagoon,37777,31
+2024-03,USJ 7,SunMed,29084,31
+2024-03,USJ 7,SunU-Monash,34776,31
+2024-03,USJ 7,South Quay-USJ 1,23246,31
+2024-04,Sunway-Setia Jaya,Sunway-Setia Jaya,335,30
+2024-04,Sunway-Setia Jaya,Mentari,2177,30
+2024-04,Sunway-Setia Jaya,Sunway Lagoon,10165,30
+2024-04,Sunway-Setia Jaya,SunMed,5657,30
+2024-04,Sunway-Setia Jaya,SunU-Monash,2364,30
+2024-04,Sunway-Setia Jaya,South Quay-USJ 1,1902,30
+2024-04,Sunway-Setia Jaya,USJ 7,8939,30
+2024-04,Mentari,Sunway-Setia Jaya,1787,30
+2024-04,Mentari,Mentari,813,30
+2024-04,Mentari,Sunway Lagoon,4562,30
+2024-04,Mentari,SunMed,5346,30
+2024-04,Mentari,SunU-Monash,2544,30
+2024-04,Mentari,South Quay-USJ 1,2025,30
+2024-04,Mentari,USJ 7,7390,30
+2024-04,Sunway Lagoon,Sunway-Setia Jaya,9185,30
+2024-04,Sunway Lagoon,Mentari,4829,30
+2024-04,Sunway Lagoon,Sunway Lagoon,1205,30
+2024-04,Sunway Lagoon,SunMed,12173,30
+2024-04,Sunway Lagoon,SunU-Monash,6507,30
+2024-04,Sunway Lagoon,South Quay-USJ 1,6842,30
+2024-04,Sunway Lagoon,USJ 7,30713,30
+2024-04,SunMed,Sunway-Setia Jaya,5299,30
+2024-04,SunMed,Mentari,6028,30
+2024-04,SunMed,Sunway Lagoon,14168,30
+2024-04,SunMed,SunMed,1213,30
+2024-04,SunMed,SunU-Monash,13993,30
+2024-04,SunMed,South Quay-USJ 1,8638,30
+2024-04,SunMed,USJ 7,29073,30
+2024-04,SunU-Monash,Sunway-Setia Jaya,2121,30
+2024-04,SunU-Monash,Mentari,2363,30
+2024-04,SunU-Monash,Sunway Lagoon,8313,30
+2024-04,SunU-Monash,SunMed,14244,30
+2024-04,SunU-Monash,SunU-Monash,3024,30
+2024-04,SunU-Monash,South Quay-USJ 1,8030,30
+2024-04,SunU-Monash,USJ 7,30276,30
+2024-04,South Quay-USJ 1,Sunway-Setia Jaya,1760,30
+2024-04,South Quay-USJ 1,Mentari,2058,30
+2024-04,South Quay-USJ 1,Sunway Lagoon,7467,30
+2024-04,South Quay-USJ 1,SunMed,8643,30
+2024-04,South Quay-USJ 1,SunU-Monash,9325,30
+2024-04,South Quay-USJ 1,South Quay-USJ 1,1172,30
+2024-04,South Quay-USJ 1,USJ 7,21092,30
+2024-04,USJ 7,Sunway-Setia Jaya,8131,30
+2024-04,USJ 7,Mentari,8295,30
+2024-04,USJ 7,Sunway Lagoon,32193,30
+2024-04,USJ 7,SunMed,26411,30
+2024-04,USJ 7,SunU-Monash,29371,30
+2024-04,USJ 7,South Quay-USJ 1,20961,30
+2024-05,Sunway-Setia Jaya,Sunway-Setia Jaya,300,31
+2024-05,Sunway-Setia Jaya,Mentari,2375,31
+2024-05,Sunway-Setia Jaya,Sunway Lagoon,10237,31
+2024-05,Sunway-Setia Jaya,SunMed,6560,31
+2024-05,Sunway-Setia Jaya,SunU-Monash,2970,31
+2024-05,Sunway-Setia Jaya,South Quay-USJ 1,1935,31
+2024-05,Sunway-Setia Jaya,USJ 7,10993,31
+2024-05,Mentari,Sunway-Setia Jaya,1860,31
+2024-05,Mentari,Mentari,815,31
+2024-05,Mentari,Sunway Lagoon,5139,31
+2024-05,Mentari,SunMed,6359,31
+2024-05,Mentari,SunU-Monash,2933,31
+2024-05,Mentari,South Quay-USJ 1,2025,31
+2024-05,Mentari,USJ 7,8560,31
+2024-05,Sunway Lagoon,Sunway-Setia Jaya,9520,31
+2024-05,Sunway Lagoon,Mentari,5767,31
+2024-05,Sunway Lagoon,Sunway Lagoon,1297,31
+2024-05,Sunway Lagoon,SunMed,14720,31
+2024-05,Sunway Lagoon,SunU-Monash,7593,31
+2024-05,Sunway Lagoon,South Quay-USJ 1,7221,31
+2024-05,Sunway Lagoon,USJ 7,34817,31
+2024-05,SunMed,Sunway-Setia Jaya,6168,31
+2024-05,SunMed,Mentari,7042,31
+2024-05,SunMed,Sunway Lagoon,16387,31
+2024-05,SunMed,SunMed,1236,31
+2024-05,SunMed,SunU-Monash,16206,31
+2024-05,SunMed,South Quay-USJ 1,10715,31
+2024-05,SunMed,USJ 7,35260,31
+2024-05,SunU-Monash,Sunway-Setia Jaya,2515,31
+2024-05,SunU-Monash,Mentari,2789,31
+2024-05,SunU-Monash,Sunway Lagoon,9532,31
+2024-05,SunU-Monash,SunMed,16094,31
+2024-05,SunU-Monash,SunU-Monash,3265,31
+2024-05,SunU-Monash,South Quay-USJ 1,9792,31
+2024-05,SunU-Monash,USJ 7,38689,31
+2024-05,South Quay-USJ 1,Sunway-Setia Jaya,1820,31
+2024-05,South Quay-USJ 1,Mentari,2100,31
+2024-05,South Quay-USJ 1,Sunway Lagoon,7874,31
+2024-05,South Quay-USJ 1,SunMed,11170,31
+2024-05,South Quay-USJ 1,SunU-Monash,11624,31
+2024-05,South Quay-USJ 1,South Quay-USJ 1,1214,31
+2024-05,South Quay-USJ 1,USJ 7,22844,31
+2024-05,USJ 7,Sunway-Setia Jaya,10465,31
+2024-05,USJ 7,Mentari,9688,31
+2024-05,USJ 7,Sunway Lagoon,36183,31
+2024-05,USJ 7,SunMed,31131,31
+2024-05,USJ 7,SunU-Monash,37437,31
+2024-05,USJ 7,South Quay-USJ 1,22500,31
+2024-06,Sunway-Setia Jaya,Sunway-Setia Jaya,361,30
+2024-06,Sunway-Setia Jaya,Mentari,2314,30
+2024-06,Sunway-Setia Jaya,Sunway Lagoon,10489,30
+2024-06,Sunway-Setia Jaya,SunMed,6373,30
+2024-06,Sunway-Setia Jaya,SunU-Monash,2233,30
+2024-06,Sunway-Setia Jaya,South Quay-USJ 1,2018,30
+2024-06,Sunway-Setia Jaya,USJ 7,11063,30
+2024-06,Mentari,Sunway-Setia Jaya,1658,30
+2024-06,Mentari,Mentari,723,30
+2024-06,Mentari,Sunway Lagoon,5182,30
+2024-06,Mentari,SunMed,6230,30
+2024-06,Mentari,SunU-Monash,2058,30
+2024-06,Mentari,South Quay-USJ 1,1897,30
+2024-06,Mentari,USJ 7,8202,30
+2024-06,Sunway Lagoon,Sunway-Setia Jaya,9565,30
+2024-06,Sunway Lagoon,Mentari,5649,30
+2024-06,Sunway Lagoon,Sunway Lagoon,1184,30
+2024-06,Sunway Lagoon,SunMed,12340,30
+2024-06,Sunway Lagoon,SunU-Monash,4712,30
+2024-06,Sunway Lagoon,South Quay-USJ 1,6666,30
+2024-06,Sunway Lagoon,USJ 7,32196,30
+2024-06,SunMed,Sunway-Setia Jaya,5991,30
+2024-06,SunMed,Mentari,6714,30
+2024-06,SunMed,Sunway Lagoon,14580,30
+2024-06,SunMed,SunMed,1166,30
+2024-06,SunMed,SunU-Monash,7823,30
+2024-06,SunMed,South Quay-USJ 1,7484,30
+2024-06,SunMed,USJ 7,29208,30
+2024-06,SunU-Monash,Sunway-Setia Jaya,1956,30
+2024-06,SunU-Monash,Mentari,2144,30
+2024-06,SunU-Monash,Sunway Lagoon,6034,30
+2024-06,SunU-Monash,SunMed,7558,30
+2024-06,SunU-Monash,SunU-Monash,2912,30
+2024-06,SunU-Monash,South Quay-USJ 1,6081,30
+2024-06,SunU-Monash,USJ 7,25055,30
+2024-06,South Quay-USJ 1,Sunway-Setia Jaya,2041,30
+2024-06,South Quay-USJ 1,Mentari,2016,30
+2024-06,South Quay-USJ 1,Sunway Lagoon,7005,30
+2024-06,South Quay-USJ 1,SunMed,7442,30
+2024-06,South Quay-USJ 1,SunU-Monash,7055,30
+2024-06,South Quay-USJ 1,South Quay-USJ 1,1064,30
+2024-06,South Quay-USJ 1,USJ 7,21067,30
+2024-06,USJ 7,Sunway-Setia Jaya,10582,30
+2024-06,USJ 7,Mentari,9130,30
+2024-06,USJ 7,Sunway Lagoon,34216,30
+2024-06,USJ 7,SunMed,27079,30
+2024-06,USJ 7,SunU-Monash,24684,30
+2024-06,USJ 7,South Quay-USJ 1,21137,30
+2024-07,Sunway-Setia Jaya,Sunway-Setia Jaya,360,31
+2024-07,Sunway-Setia Jaya,Mentari,2661,31
+2024-07,Sunway-Setia Jaya,Sunway Lagoon,10509,31
+2024-07,Sunway-Setia Jaya,SunMed,7029,31
+2024-07,Sunway-Setia Jaya,SunU-Monash,2783,31
+2024-07,Sunway-Setia Jaya,South Quay-USJ 1,2169,31
+2024-07,Sunway-Setia Jaya,USJ 7,13053,31
+2024-07,Mentari,Sunway-Setia Jaya,2065,31
+2024-07,Mentari,Mentari,950,31
+2024-07,Mentari,Sunway Lagoon,5477,31
+2024-07,Mentari,SunMed,6530,31
+2024-07,Mentari,SunU-Monash,2768,31
+2024-07,Mentari,South Quay-USJ 1,2226,31
+2024-07,Mentari,USJ 7,9104,31
+2024-07,Sunway Lagoon,Sunway-Setia Jaya,9781,31
+2024-07,Sunway Lagoon,Mentari,6125,31
+2024-07,Sunway Lagoon,Sunway Lagoon,1473,31
+2024-07,Sunway Lagoon,SunMed,12634,31
+2024-07,Sunway Lagoon,SunU-Monash,6041,31
+2024-07,Sunway Lagoon,South Quay-USJ 1,7065,31
+2024-07,Sunway Lagoon,USJ 7,34127,31
+2024-07,SunMed,Sunway-Setia Jaya,6467,31
+2024-07,SunMed,Mentari,7153,31
+2024-07,SunMed,Sunway Lagoon,14861,31
+2024-07,SunMed,SunMed,1552,31
+2024-07,SunMed,SunU-Monash,11231,31
+2024-07,SunMed,South Quay-USJ 1,9213,31
+2024-07,SunMed,USJ 7,33120,31
+2024-07,SunU-Monash,Sunway-Setia Jaya,2591,31
+2024-07,SunU-Monash,Mentari,2838,31
+2024-07,SunU-Monash,Sunway Lagoon,7861,31
+2024-07,SunU-Monash,SunMed,11598,31
+2024-07,SunU-Monash,SunU-Monash,3660,31
+2024-07,SunU-Monash,South Quay-USJ 1,9049,31
+2024-07,SunU-Monash,USJ 7,37213,31
+2024-07,South Quay-USJ 1,Sunway-Setia Jaya,2163,31
+2024-07,South Quay-USJ 1,Mentari,2277,31
+2024-07,South Quay-USJ 1,Sunway Lagoon,7449,31
+2024-07,South Quay-USJ 1,SunMed,9506,31
+2024-07,South Quay-USJ 1,SunU-Monash,10336,31
+2024-07,South Quay-USJ 1,South Quay-USJ 1,1194,31
+2024-07,South Quay-USJ 1,USJ 7,23258,31
+2024-07,USJ 7,Sunway-Setia Jaya,12437,31
+2024-07,USJ 7,Mentari,10284,31
+2024-07,USJ 7,Sunway Lagoon,35656,31
+2024-07,USJ 7,SunMed,30928,31
+2024-07,USJ 7,SunU-Monash,35305,31
+2024-07,USJ 7,South Quay-USJ 1,23208,31
+2024-08,Sunway-Setia Jaya,Sunway-Setia Jaya,378,31
+2024-08,Sunway-Setia Jaya,Mentari,2352,31
+2024-08,Sunway-Setia Jaya,Sunway Lagoon,9869,31
+2024-08,Sunway-Setia Jaya,SunMed,6140,31
+2024-08,Sunway-Setia Jaya,SunU-Monash,2606,31
+2024-08,Sunway-Setia Jaya,South Quay-USJ 1,2202,31
+2024-08,Sunway-Setia Jaya,USJ 7,12633,31
+2024-08,Mentari,Sunway-Setia Jaya,1978,31
+2024-08,Mentari,Mentari,928,31
+2024-08,Mentari,Sunway Lagoon,5508,31
+2024-08,Mentari,SunMed,6303,31
+2024-08,Mentari,SunU-Monash,3202,31
+2024-08,Mentari,South Quay-USJ 1,2276,31
+2024-08,Mentari,USJ 7,9145,31
+2024-08,Sunway Lagoon,Sunway-Setia Jaya,9177,31
+2024-08,Sunway Lagoon,Mentari,6135,31
+2024-08,Sunway Lagoon,Sunway Lagoon,1304,31
+2024-08,Sunway Lagoon,SunMed,12287,31
+2024-08,Sunway Lagoon,SunU-Monash,7406,31
+2024-08,Sunway Lagoon,South Quay-USJ 1,7260,31
+2024-08,Sunway Lagoon,USJ 7,32952,31
+2024-08,SunMed,Sunway-Setia Jaya,5791,31
+2024-08,SunMed,Mentari,6989,31
+2024-08,SunMed,Sunway Lagoon,14036,31
+2024-08,SunMed,SunMed,1374,31
+2024-08,SunMed,SunU-Monash,16722,31
+2024-08,SunMed,South Quay-USJ 1,10175,31
+2024-08,SunMed,USJ 7,29736,31
+2024-08,SunU-Monash,Sunway-Setia Jaya,2553,31
+2024-08,SunU-Monash,Mentari,3209,31
+2024-08,SunU-Monash,Sunway Lagoon,9921,31
+2024-08,SunU-Monash,SunMed,17314,31
+2024-08,SunU-Monash,SunU-Monash,3384,31
+2024-08,SunU-Monash,South Quay-USJ 1,10992,31
+2024-08,SunU-Monash,USJ 7,36529,31
+2024-08,South Quay-USJ 1,Sunway-Setia Jaya,2258,31
+2024-08,South Quay-USJ 1,Mentari,2323,31
+2024-08,South Quay-USJ 1,Sunway Lagoon,7777,31
+2024-08,South Quay-USJ 1,SunMed,10423,31
+2024-08,South Quay-USJ 1,SunU-Monash,12717,31
+2024-08,South Quay-USJ 1,South Quay-USJ 1,1167,31
+2024-08,South Quay-USJ 1,USJ 7,24273,31
+2024-08,USJ 7,Sunway-Setia Jaya,11847,31
+2024-08,USJ 7,Mentari,10032,31
+2024-08,USJ 7,Sunway Lagoon,35230,31
+2024-08,USJ 7,SunMed,28808,31
+2024-08,USJ 7,SunU-Monash,33548,31
+2024-08,USJ 7,South Quay-USJ 1,23960,31
+2024-09,Sunway-Setia Jaya,Sunway-Setia Jaya,323,30
+2024-09,Sunway-Setia Jaya,Mentari,2207,30
+2024-09,Sunway-Setia Jaya,Sunway Lagoon,10041,30
+2024-09,Sunway-Setia Jaya,SunMed,6271,30
+2024-09,Sunway-Setia Jaya,SunU-Monash,3259,30
+2024-09,Sunway-Setia Jaya,South Quay-USJ 1,2187,30
+2024-09,Sunway-Setia Jaya,USJ 7,11401,30
+2024-09,Mentari,Sunway-Setia Jaya,1811,30
+2024-09,Mentari,Mentari,744,30
+2024-09,Mentari,Sunway Lagoon,5247,30
+2024-09,Mentari,SunMed,6425,30
+2024-09,Mentari,SunU-Monash,2888,30
+2024-09,Mentari,South Quay-USJ 1,2124,30
+2024-09,Mentari,USJ 7,8289,30
+2024-09,Sunway Lagoon,Sunway-Setia Jaya,9604,30
+2024-09,Sunway Lagoon,Mentari,5933,30
+2024-09,Sunway Lagoon,Sunway Lagoon,1324,30
+2024-09,Sunway Lagoon,SunMed,13048,30
+2024-09,Sunway Lagoon,SunU-Monash,6844,30
+2024-09,Sunway Lagoon,South Quay-USJ 1,7052,30
+2024-09,Sunway Lagoon,USJ 7,34210,30
+2024-09,SunMed,Sunway-Setia Jaya,5840,30
+2024-09,SunMed,Mentari,6936,30
+2024-09,SunMed,Sunway Lagoon,14797,30
+2024-09,SunMed,SunMed,1365,30
+2024-09,SunMed,SunU-Monash,13776,30
+2024-09,SunMed,South Quay-USJ 1,9132,30
+2024-09,SunMed,USJ 7,30630,30
+2024-09,SunU-Monash,Sunway-Setia Jaya,2833,30
+2024-09,SunU-Monash,Mentari,2925,30
+2024-09,SunU-Monash,Sunway Lagoon,8508,30
+2024-09,SunU-Monash,SunMed,14152,30
+2024-09,SunU-Monash,SunU-Monash,3087,30
+2024-09,SunU-Monash,South Quay-USJ 1,9705,30
+2024-09,SunU-Monash,USJ 7,38594,30
+2024-09,South Quay-USJ 1,Sunway-Setia Jaya,2136,30
+2024-09,South Quay-USJ 1,Mentari,2199,30
+2024-09,South Quay-USJ 1,Sunway Lagoon,7241,30
+2024-09,South Quay-USJ 1,SunMed,9243,30
+2024-09,South Quay-USJ 1,SunU-Monash,11552,30
+2024-09,South Quay-USJ 1,South Quay-USJ 1,947,30
+2024-09,South Quay-USJ 1,USJ 7,22081,30
+2024-09,USJ 7,Sunway-Setia Jaya,10450,30
+2024-09,USJ 7,Mentari,9099,30
+2024-09,USJ 7,Sunway Lagoon,35646,30
+2024-09,USJ 7,SunMed,28740,30
+2024-09,USJ 7,SunU-Monash,36098,30
+2024-09,USJ 7,South Quay-USJ 1,20525,30
+2024-10,Sunway-Setia Jaya,Sunway-Setia Jaya,350,31
+2024-10,Sunway-Setia Jaya,Mentari,2812,31
+2024-10,Sunway-Setia Jaya,Sunway Lagoon,11933,31
+2024-10,Sunway-Setia Jaya,SunMed,7935,31
+2024-10,Sunway-Setia Jaya,SunU-Monash,4155,31
+2024-10,Sunway-Setia Jaya,South Quay-USJ 1,2427,31
+2024-10,Sunway-Setia Jaya,USJ 7,13963,31
+2024-10,Mentari,Sunway-Setia Jaya,2129,31
+2024-10,Mentari,Mentari,917,31
+2024-10,Mentari,Sunway Lagoon,5449,31
+2024-10,Mentari,SunMed,7721,31
+2024-10,Mentari,SunU-Monash,3369,31
+2024-10,Mentari,South Quay-USJ 1,2469,31
+2024-10,Mentari,USJ 7,9553,31
+2024-10,Sunway Lagoon,Sunway-Setia Jaya,11261,31
+2024-10,Sunway Lagoon,Mentari,6607,31
+2024-10,Sunway Lagoon,Sunway Lagoon,1480,31
+2024-10,Sunway Lagoon,SunMed,15623,31
+2024-10,Sunway Lagoon,SunU-Monash,8218,31
+2024-10,Sunway Lagoon,South Quay-USJ 1,7874,31
+2024-10,Sunway Lagoon,USJ 7,34626,31
+2024-10,SunMed,Sunway-Setia Jaya,7919,31
+2024-10,SunMed,Mentari,8238,31
+2024-10,SunMed,Sunway Lagoon,18243,31
+2024-10,SunMed,SunMed,1673,31
+2024-10,SunMed,SunU-Monash,17568,31
+2024-10,SunMed,South Quay-USJ 1,12180,31
+2024-10,SunMed,USJ 7,40451,31
+2024-10,SunU-Monash,Sunway-Setia Jaya,3764,31
+2024-10,SunU-Monash,Mentari,3294,31
+2024-10,SunU-Monash,Sunway Lagoon,10092,31
+2024-10,SunU-Monash,SunMed,18456,31
+2024-10,SunU-Monash,SunU-Monash,3421,31
+2024-10,SunU-Monash,South Quay-USJ 1,12470,31
+2024-10,SunU-Monash,USJ 7,46498,31
+2024-10,South Quay-USJ 1,Sunway-Setia Jaya,2469,31
+2024-10,South Quay-USJ 1,Mentari,2360,31
+2024-10,South Quay-USJ 1,Sunway Lagoon,7958,31
+2024-10,South Quay-USJ 1,SunMed,12416,31
+2024-10,South Quay-USJ 1,SunU-Monash,14688,31
+2024-10,South Quay-USJ 1,South Quay-USJ 1,1178,31
+2024-10,South Quay-USJ 1,USJ 7,25682,31
+2024-10,USJ 7,Sunway-Setia Jaya,12871,31
+2024-10,USJ 7,Mentari,10433,31
+2024-10,USJ 7,Sunway Lagoon,36312,31
+2024-10,USJ 7,SunMed,36086,31
+2024-10,USJ 7,SunU-Monash,43662,31
+2024-10,USJ 7,South Quay-USJ 1,25042,31
+2024-11,Sunway-Setia Jaya,Sunway-Setia Jaya,329,30
+2024-11,Sunway-Setia Jaya,Mentari,2526,30
+2024-11,Sunway-Setia Jaya,Sunway Lagoon,11510,30
+2024-11,Sunway-Setia Jaya,SunMed,7181,30
+2024-11,Sunway-Setia Jaya,SunU-Monash,3618,30
+2024-11,Sunway-Setia Jaya,South Quay-USJ 1,2359,30
+2024-11,Sunway-Setia Jaya,USJ 7,13149,30
+2024-11,Mentari,Sunway-Setia Jaya,1951,30
+2024-11,Mentari,Mentari,636,30
+2024-11,Mentari,Sunway Lagoon,5824,30
+2024-11,Mentari,SunMed,7039,30
+2024-11,Mentari,SunU-Monash,3043,30
+2024-11,Mentari,South Quay-USJ 1,2370,30
+2024-11,Mentari,USJ 7,9177,30
+2024-11,Sunway Lagoon,Sunway-Setia Jaya,10779,30
+2024-11,Sunway Lagoon,Mentari,6701,30
+2024-11,Sunway Lagoon,Sunway Lagoon,1342,30
+2024-11,Sunway Lagoon,SunMed,15727,30
+2024-11,Sunway Lagoon,SunU-Monash,7588,30
+2024-11,Sunway Lagoon,South Quay-USJ 1,8158,30
+2024-11,Sunway Lagoon,USJ 7,36185,30
+2024-11,SunMed,Sunway-Setia Jaya,6985,30
+2024-11,SunMed,Mentari,7619,30
+2024-11,SunMed,Sunway Lagoon,17918,30
+2024-11,SunMed,SunMed,1639,30
+2024-11,SunMed,SunU-Monash,12033,30
+2024-11,SunMed,South Quay-USJ 1,10813,30
+2024-11,SunMed,USJ 7,36945,30
+2024-11,SunU-Monash,Sunway-Setia Jaya,3232,30
+2024-11,SunU-Monash,Mentari,2918,30
+2024-11,SunU-Monash,Sunway Lagoon,8952,30
+2024-11,SunU-Monash,SunMed,12043,30
+2024-11,SunU-Monash,SunU-Monash,2987,30
+2024-11,SunU-Monash,South Quay-USJ 1,9283,30
+2024-11,SunU-Monash,USJ 7,38324,30
+2024-11,South Quay-USJ 1,Sunway-Setia Jaya,2481,30
+2024-11,South Quay-USJ 1,Mentari,2298,30
+2024-11,South Quay-USJ 1,Sunway Lagoon,8448,30
+2024-11,South Quay-USJ 1,SunMed,11126,30
+2024-11,South Quay-USJ 1,SunU-Monash,10880,30
+2024-11,South Quay-USJ 1,South Quay-USJ 1,941,30
+2024-11,South Quay-USJ 1,USJ 7,24283,30
+2024-11,USJ 7,Sunway-Setia Jaya,12126,30
+2024-11,USJ 7,Mentari,10071,30
+2024-11,USJ 7,Sunway Lagoon,37318,30
+2024-11,USJ 7,SunMed,33859,30
+2024-11,USJ 7,SunU-Monash,36551,30
+2024-11,USJ 7,South Quay-USJ 1,24124,30
+2024-12,Sunway-Setia Jaya,Sunway-Setia Jaya,354,31
+2024-12,Sunway-Setia Jaya,Mentari,2323,31
+2024-12,Sunway-Setia Jaya,Sunway Lagoon,10723,31
+2024-12,Sunway-Setia Jaya,SunMed,6195,31
+2024-12,Sunway-Setia Jaya,SunU-Monash,2536,31
+2024-12,Sunway-Setia Jaya,South Quay-USJ 1,2254,31
+2024-12,Sunway-Setia Jaya,USJ 7,11118,31
+2024-12,Mentari,Sunway-Setia Jaya,1867,31
+2024-12,Mentari,Mentari,654,31
+2024-12,Mentari,Sunway Lagoon,6413,31
+2024-12,Mentari,SunMed,6812,31
+2024-12,Mentari,SunU-Monash,2364,31
+2024-12,Mentari,South Quay-USJ 1,2239,31
+2024-12,Mentari,USJ 7,8828,31
+2024-12,Sunway Lagoon,Sunway-Setia Jaya,10014,31
+2024-12,Sunway Lagoon,Mentari,7045,31
+2024-12,Sunway Lagoon,Sunway Lagoon,1443,31
+2024-12,Sunway Lagoon,SunMed,14744,31
+2024-12,Sunway Lagoon,SunU-Monash,5160,31
+2024-12,Sunway Lagoon,South Quay-USJ 1,8137,31
+2024-12,Sunway Lagoon,USJ 7,38442,31
+2024-12,SunMed,Sunway-Setia Jaya,5768,31
+2024-12,SunMed,Mentari,7342,31
+2024-12,SunMed,Sunway Lagoon,17835,31
+2024-12,SunMed,SunMed,1682,31
+2024-12,SunMed,SunU-Monash,7911,31
+2024-12,SunMed,South Quay-USJ 1,7869,31
+2024-12,SunMed,USJ 7,30818,31
+2024-12,SunU-Monash,Sunway-Setia Jaya,2204,31
+2024-12,SunU-Monash,Mentari,2449,31
+2024-12,SunU-Monash,Sunway Lagoon,6402,31
+2024-12,SunU-Monash,SunMed,7679,31
+2024-12,SunU-Monash,SunU-Monash,2844,31
+2024-12,SunU-Monash,South Quay-USJ 1,6322,31
+2024-12,SunU-Monash,USJ 7,23159,31
+2024-12,South Quay-USJ 1,Sunway-Setia Jaya,2132,31
+2024-12,South Quay-USJ 1,Mentari,2232,31
+2024-12,South Quay-USJ 1,Sunway Lagoon,8391,31
+2024-12,South Quay-USJ 1,SunMed,7869,31
+2024-12,South Quay-USJ 1,SunU-Monash,7141,31
+2024-12,South Quay-USJ 1,South Quay-USJ 1,1085,31
+2024-12,South Quay-USJ 1,USJ 7,22998,31
+2024-12,USJ 7,Sunway-Setia Jaya,10347,31
+2024-12,USJ 7,Mentari,9790,31
+2024-12,USJ 7,Sunway Lagoon,40505,31
+2024-12,USJ 7,SunMed,28986,31
+2024-12,USJ 7,SunU-Monash,22774,31
+2024-12,USJ 7,South Quay-USJ 1,22644,31
+2025-01,Sunway-Setia Jaya,Sunway-Setia Jaya,531,31
+2025-01,Sunway-Setia Jaya,Mentari,2216,31
+2025-01,Sunway-Setia Jaya,Sunway Lagoon,9732,31
+2025-01,Sunway-Setia Jaya,SunMed,5313,31
+2025-01,Sunway-Setia Jaya,SunU-Monash,2481,31
+2025-01,Sunway-Setia Jaya,South Quay-USJ 1,2240,31
+2025-01,Sunway-Setia Jaya,USJ 7,12204,31
+2025-01,Mentari,Sunway-Setia Jaya,1766,31
+2025-01,Mentari,Mentari,756,31
+2025-01,Mentari,Sunway Lagoon,5497,31
+2025-01,Mentari,SunMed,6207,31
+2025-01,Mentari,SunU-Monash,2138,31
+2025-01,Mentari,South Quay-USJ 1,2245,31
+2025-01,Mentari,USJ 7,8667,31
+2025-01,Sunway Lagoon,Sunway-Setia Jaya,9007,31
+2025-01,Sunway Lagoon,Mentari,6234,31
+2025-01,Sunway Lagoon,Sunway Lagoon,1323,31
+2025-01,Sunway Lagoon,SunMed,12190,31
+2025-01,Sunway Lagoon,SunU-Monash,4298,31
+2025-01,Sunway Lagoon,South Quay-USJ 1,7307,31
+2025-01,Sunway Lagoon,USJ 7,35157,31
+2025-01,SunMed,Sunway-Setia Jaya,5065,31
+2025-01,SunMed,Mentari,6734,31
+2025-01,SunMed,Sunway Lagoon,14622,31
+2025-01,SunMed,SunMed,1668,31
+2025-01,SunMed,SunU-Monash,7600,31
+2025-01,SunMed,South Quay-USJ 1,7873,31
+2025-01,SunMed,USJ 7,29518,31
+2025-01,SunU-Monash,Sunway-Setia Jaya,2145,31
+2025-01,SunU-Monash,Mentari,2307,31
+2025-01,SunU-Monash,Sunway Lagoon,4977,31
+2025-01,SunU-Monash,SunMed,7572,31
+2025-01,SunU-Monash,SunU-Monash,2825,31
+2025-01,SunU-Monash,South Quay-USJ 1,5945,31
+2025-01,SunU-Monash,USJ 7,25975,31
+2025-01,South Quay-USJ 1,Sunway-Setia Jaya,2108,31
+2025-01,South Quay-USJ 1,Mentari,2221,31
+2025-01,South Quay-USJ 1,Sunway Lagoon,7800,31
+2025-01,South Quay-USJ 1,SunMed,8266,31
+2025-01,South Quay-USJ 1,SunU-Monash,6775,31
+2025-01,South Quay-USJ 1,South Quay-USJ 1,1050,31
+2025-01,South Quay-USJ 1,USJ 7,22188,31
+2025-01,USJ 7,Sunway-Setia Jaya,11121,31
+2025-01,USJ 7,Mentari,9629,31
+2025-01,USJ 7,Sunway Lagoon,37408,31
+2025-01,USJ 7,SunMed,27983,31
+2025-01,USJ 7,SunU-Monash,24383,31
+2025-01,USJ 7,South Quay-USJ 1,21758,31
+2025-02,Sunway-Setia Jaya,Sunway-Setia Jaya,389,28
+2025-02,Sunway-Setia Jaya,Mentari,2178,28
+2025-02,Sunway-Setia Jaya,Sunway Lagoon,10018,28
+2025-02,Sunway-Setia Jaya,SunMed,6235,28
+2025-02,Sunway-Setia Jaya,SunU-Monash,3349,28
+2025-02,Sunway-Setia Jaya,South Quay-USJ 1,2013,28
+2025-02,Sunway-Setia Jaya,USJ 7,13662,28
+2025-02,Mentari,Sunway-Setia Jaya,1828,28
+2025-02,Mentari,Mentari,665,28
+2025-02,Mentari,Sunway Lagoon,5206,28
+2025-02,Mentari,SunMed,6367,28
+2025-02,Mentari,SunU-Monash,2343,28
+2025-02,Mentari,South Quay-USJ 1,2404,28
+2025-02,Mentari,USJ 7,9089,28
+2025-02,Sunway Lagoon,Sunway-Setia Jaya,9729,28
+2025-02,Sunway Lagoon,Mentari,6161,28
+2025-02,Sunway Lagoon,Sunway Lagoon,1261,28
+2025-02,Sunway Lagoon,SunMed,13438,28
+2025-02,Sunway Lagoon,SunU-Monash,4974,28
+2025-02,Sunway Lagoon,South Quay-USJ 1,7439,28
+2025-02,Sunway Lagoon,USJ 7,36505,28
+2025-02,SunMed,Sunway-Setia Jaya,5693,28
+2025-02,SunMed,Mentari,7174,28
+2025-02,SunMed,Sunway Lagoon,15647,28
+2025-02,SunMed,SunMed,1504,28
+2025-02,SunMed,SunU-Monash,8773,28
+2025-02,SunMed,South Quay-USJ 1,10849,28
+2025-02,SunMed,USJ 7,34006,28
+2025-02,SunU-Monash,Sunway-Setia Jaya,2501,28
+2025-02,SunU-Monash,Mentari,2462,28
+2025-02,SunU-Monash,Sunway Lagoon,5784,28
+2025-02,SunU-Monash,SunMed,7675,28
+2025-02,SunU-Monash,SunU-Monash,2980,28
+2025-02,SunU-Monash,South Quay-USJ 1,8217,28
+2025-02,SunU-Monash,USJ 7,38316,28
+2025-02,South Quay-USJ 1,Sunway-Setia Jaya,1975,28
+2025-02,South Quay-USJ 1,Mentari,2330,28
+2025-02,South Quay-USJ 1,Sunway Lagoon,7724,28
+2025-02,South Quay-USJ 1,SunMed,9704,28
+2025-02,South Quay-USJ 1,SunU-Monash,9210,28
+2025-02,South Quay-USJ 1,South Quay-USJ 1,923,28
+2025-02,South Quay-USJ 1,USJ 7,23430,28
+2025-02,USJ 7,Sunway-Setia Jaya,12432,28
+2025-02,USJ 7,Mentari,9889,28
+2025-02,USJ 7,Sunway Lagoon,36681,28
+2025-02,USJ 7,SunMed,26190,28
+2025-02,USJ 7,SunU-Monash,35042,28
+2025-02,USJ 7,South Quay-USJ 1,22631,28
+2025-03,Sunway-Setia Jaya,Sunway-Setia Jaya,338,31
+2025-03,Sunway-Setia Jaya,Mentari,2139,31
+2025-03,Sunway-Setia Jaya,Sunway Lagoon,9689,31
+2025-03,Sunway-Setia Jaya,SunMed,6102,31
+2025-03,Sunway-Setia Jaya,SunU-Monash,4543,31
+2025-03,Sunway-Setia Jaya,South Quay-USJ 1,2382,31
+2025-03,Sunway-Setia Jaya,USJ 7,13622,31
+2025-03,Mentari,Sunway-Setia Jaya,1760,31
+2025-03,Mentari,Mentari,807,31
+2025-03,Mentari,Sunway Lagoon,5592,31
+2025-03,Mentari,SunMed,7164,31
+2025-03,Mentari,SunU-Monash,3694,31
+2025-03,Mentari,South Quay-USJ 1,2831,31
+2025-03,Mentari,USJ 7,9197,31
+2025-03,Sunway Lagoon,Sunway-Setia Jaya,8713,31
+2025-03,Sunway Lagoon,Mentari,6169,31
+2025-03,Sunway Lagoon,Sunway Lagoon,1180,31
+2025-03,Sunway Lagoon,SunMed,13757,31
+2025-03,Sunway Lagoon,SunU-Monash,8438,31
+2025-03,Sunway Lagoon,South Quay-USJ 1,8674,31
+2025-03,Sunway Lagoon,USJ 7,34736,31
+2025-03,SunMed,Sunway-Setia Jaya,5464,31
+2025-03,SunMed,Mentari,7830,31
+2025-03,SunMed,Sunway Lagoon,15506,31
+2025-03,SunMed,SunMed,1396,31
+2025-03,SunMed,SunU-Monash,19046,31
+2025-03,SunMed,South Quay-USJ 1,11540,31
+2025-03,SunMed,USJ 7,33392,31
+2025-03,SunU-Monash,Sunway-Setia Jaya,3411,31
+2025-03,SunU-Monash,Mentari,3756,31
+2025-03,SunU-Monash,Sunway Lagoon,10918,31
+2025-03,SunU-Monash,SunMed,14154,31
+2025-03,SunU-Monash,SunU-Monash,3488,31
+2025-03,SunU-Monash,South Quay-USJ 1,14854,31
+2025-03,SunU-Monash,USJ 7,44477,31
+2025-03,South Quay-USJ 1,Sunway-Setia Jaya,2102,31
+2025-03,South Quay-USJ 1,Mentari,2756,31
+2025-03,South Quay-USJ 1,Sunway Lagoon,8986,31
+2025-03,South Quay-USJ 1,SunMed,8656,31
+2025-03,South Quay-USJ 1,SunU-Monash,17283,31
+2025-03,South Quay-USJ 1,South Quay-USJ 1,1149,31
+2025-03,South Quay-USJ 1,USJ 7,26462,31
+2025-03,USJ 7,Sunway-Setia Jaya,12363,31
+2025-03,USJ 7,Mentari,10033,31
+2025-03,USJ 7,Sunway Lagoon,35580,31
+2025-03,USJ 7,SunMed,22331,31
+2025-03,USJ 7,SunU-Monash,40848,31
+2025-03,USJ 7,South Quay-USJ 1,25574,31
+2025-04,Sunway-Setia Jaya,Sunway-Setia Jaya,289,30
+2025-04,Sunway-Setia Jaya,Mentari,1995,30
+2025-04,Sunway-Setia Jaya,Sunway Lagoon,8868,30
+2025-04,Sunway-Setia Jaya,SunMed,5900,30
+2025-04,Sunway-Setia Jaya,SunU-Monash,4249,30
+2025-04,Sunway-Setia Jaya,South Quay-USJ 1,2018,30
+2025-04,Sunway-Setia Jaya,USJ 7,13101,30
+2025-04,Mentari,Sunway-Setia Jaya,1620,30
+2025-04,Mentari,Mentari,698,30
+2025-04,Mentari,Sunway Lagoon,5350,30
+2025-04,Mentari,SunMed,6609,30
+2025-04,Mentari,SunU-Monash,3331,30
+2025-04,Mentari,South Quay-USJ 1,2334,30
+2025-04,Mentari,USJ 7,9241,30
+2025-04,Sunway Lagoon,Sunway-Setia Jaya,8419,30
+2025-04,Sunway Lagoon,Mentari,5731,30
+2025-04,Sunway Lagoon,Sunway Lagoon,1218,30
+2025-04,Sunway Lagoon,SunMed,13004,30
+2025-04,Sunway Lagoon,SunU-Monash,7235,30
+2025-04,Sunway Lagoon,South Quay-USJ 1,8179,30
+2025-04,Sunway Lagoon,USJ 7,35700,30
+2025-04,SunMed,Sunway-Setia Jaya,5359,30
+2025-04,SunMed,Mentari,7296,30
+2025-04,SunMed,Sunway Lagoon,15192,30
+2025-04,SunMed,SunMed,1162,30
+2025-04,SunMed,SunU-Monash,17008,30
+2025-04,SunMed,South Quay-USJ 1,11215,30
+2025-04,SunMed,USJ 7,32946,30
+2025-04,SunU-Monash,Sunway-Setia Jaya,3169,30
+2025-04,SunU-Monash,Mentari,3544,30
+2025-04,SunU-Monash,Sunway Lagoon,9066,30
+2025-04,SunU-Monash,SunMed,12728,30
+2025-04,SunU-Monash,SunU-Monash,3187,30
+2025-04,SunU-Monash,South Quay-USJ 1,12633,30
+2025-04,SunU-Monash,USJ 7,37517,30
+2025-04,South Quay-USJ 1,Sunway-Setia Jaya,1955,30
+2025-04,South Quay-USJ 1,Mentari,2284,30
+2025-04,South Quay-USJ 1,Sunway Lagoon,8320,30
+2025-04,South Quay-USJ 1,SunMed,8286,30
+2025-04,South Quay-USJ 1,SunU-Monash,14492,30
+2025-04,South Quay-USJ 1,South Quay-USJ 1,1075,30
+2025-04,South Quay-USJ 1,USJ 7,24624,30
+2025-04,USJ 7,Sunway-Setia Jaya,12312,30
+2025-04,USJ 7,Mentari,10572,30
+2025-04,USJ 7,Sunway Lagoon,36914,30
+2025-04,USJ 7,SunMed,22786,30
+2025-04,USJ 7,SunU-Monash,34703,30
+2025-04,USJ 7,South Quay-USJ 1,24273,30
+2025-05,Sunway-Setia Jaya,Sunway-Setia Jaya,278,31
+2025-05,Sunway-Setia Jaya,Mentari,2162,31
+2025-05,Sunway-Setia Jaya,Sunway Lagoon,9301,31
+2025-05,Sunway-Setia Jaya,SunMed,6694,31
+2025-05,Sunway-Setia Jaya,SunU-Monash,5259,31
+2025-05,Sunway-Setia Jaya,South Quay-USJ 1,2126,31
+2025-05,Sunway-Setia Jaya,USJ 7,13563,31
+2025-05,Mentari,Sunway-Setia Jaya,1760,31
+2025-05,Mentari,Mentari,732,31
+2025-05,Mentari,Sunway Lagoon,5454,31
+2025-05,Mentari,SunMed,7216,31
+2025-05,Mentari,SunU-Monash,3662,31
+2025-05,Mentari,South Quay-USJ 1,2508,31
+2025-05,Mentari,USJ 7,9507,31
+2025-05,Sunway Lagoon,Sunway-Setia Jaya,8451,31
+2025-05,Sunway Lagoon,Mentari,5895,31
+2025-05,Sunway Lagoon,Sunway Lagoon,1139,31
+2025-05,Sunway Lagoon,SunMed,13281,31
+2025-05,Sunway Lagoon,SunU-Monash,7760,31
+2025-05,Sunway Lagoon,South Quay-USJ 1,8189,31
+2025-05,Sunway Lagoon,USJ 7,37629,31
+2025-05,SunMed,Sunway-Setia Jaya,6137,31
+2025-05,SunMed,Mentari,8011,31
+2025-05,SunMed,Sunway Lagoon,16176,31
+2025-05,SunMed,SunMed,1402,31
+2025-05,SunMed,SunU-Monash,19658,31
+2025-05,SunMed,South Quay-USJ 1,13296,31
+2025-05,SunMed,USJ 7,36798,31
+2025-05,SunU-Monash,Sunway-Setia Jaya,3812,31
+2025-05,SunU-Monash,Mentari,3915,31
+2025-05,SunU-Monash,Sunway Lagoon,9859,31
+2025-05,SunU-Monash,SunMed,14704,31
+2025-05,SunU-Monash,SunU-Monash,3297,31
+2025-05,SunU-Monash,South Quay-USJ 1,15150,31
+2025-05,SunU-Monash,USJ 7,46038,31
+2025-05,South Quay-USJ 1,Sunway-Setia Jaya,1939,31
+2025-05,South Quay-USJ 1,Mentari,2473,31
+2025-05,South Quay-USJ 1,Sunway Lagoon,8301,31
+2025-05,South Quay-USJ 1,SunMed,9946,31
+2025-05,South Quay-USJ 1,SunU-Monash,17905,31
+2025-05,South Quay-USJ 1,South Quay-USJ 1,1174,31
+2025-05,South Quay-USJ 1,USJ 7,25829,31
+2025-05,USJ 7,Sunway-Setia Jaya,12492,31
+2025-05,USJ 7,Mentari,10727,31
+2025-05,USJ 7,Sunway Lagoon,39553,31
+2025-05,USJ 7,SunMed,24943,31
+2025-05,USJ 7,SunU-Monash,42989,31
+2025-05,USJ 7,South Quay-USJ 1,25195,31
+2025-06,Sunway-Setia Jaya,Sunway-Setia Jaya,249,30
+2025-06,Sunway-Setia Jaya,Mentari,2208,30
+2025-06,Sunway-Setia Jaya,Sunway Lagoon,9990,30
+2025-06,Sunway-Setia Jaya,SunMed,6991,30
+2025-06,Sunway-Setia Jaya,SunU-Monash,3724,30
+2025-06,Sunway-Setia Jaya,South Quay-USJ 1,2178,30
+2025-06,Sunway-Setia Jaya,USJ 7,13774,30
+2025-06,Mentari,Sunway-Setia Jaya,1866,30
+2025-06,Mentari,Mentari,711,30
+2025-06,Mentari,Sunway Lagoon,5165,30
+2025-06,Mentari,SunMed,7456,30
+2025-06,Mentari,SunU-Monash,2501,30
+2025-06,Mentari,South Quay-USJ 1,2318,30
+2025-06,Mentari,USJ 7,9143,30
+2025-06,Sunway Lagoon,Sunway-Setia Jaya,9245,30
+2025-06,Sunway Lagoon,Mentari,5516,30
+2025-06,Sunway Lagoon,Sunway Lagoon,1225,30
+2025-06,Sunway Lagoon,SunMed,12708,30
+2025-06,Sunway Lagoon,SunU-Monash,5322,30
+2025-06,Sunway Lagoon,South Quay-USJ 1,7657,30
+2025-06,Sunway Lagoon,USJ 7,35868,30
+2025-06,SunMed,Sunway-Setia Jaya,6381,30
+2025-06,SunMed,Mentari,8044,30
+2025-06,SunMed,Sunway Lagoon,15360,30
+2025-06,SunMed,SunMed,1247,30
+2025-06,SunMed,SunU-Monash,10704,30
+2025-06,SunMed,South Quay-USJ 1,11087,30
+2025-06,SunMed,USJ 7,34379,30
+2025-06,SunU-Monash,Sunway-Setia Jaya,2833,30
+2025-06,SunU-Monash,Mentari,2773,30
+2025-06,SunU-Monash,Sunway Lagoon,6571,30
+2025-06,SunU-Monash,SunMed,7866,30
+2025-06,SunU-Monash,SunU-Monash,3166,30
+2025-06,SunU-Monash,South Quay-USJ 1,9237,30
+2025-06,SunU-Monash,USJ 7,31701,30
+2025-06,South Quay-USJ 1,Sunway-Setia Jaya,1973,30
+2025-06,South Quay-USJ 1,Mentari,2273,30
+2025-06,South Quay-USJ 1,Sunway Lagoon,7904,30
+2025-06,South Quay-USJ 1,SunMed,8198,30
+2025-06,South Quay-USJ 1,SunU-Monash,10769,30
+2025-06,South Quay-USJ 1,South Quay-USJ 1,936,30
+2025-06,South Quay-USJ 1,USJ 7,25346,30
+2025-06,USJ 7,Sunway-Setia Jaya,12656,30
+2025-06,USJ 7,Mentari,10362,30
+2025-06,USJ 7,Sunway Lagoon,38071,30
+2025-06,USJ 7,SunMed,24057,30
+2025-06,USJ 7,SunU-Monash,29881,30
+2025-06,USJ 7,South Quay-USJ 1,25800,30
+2025-07,Sunway-Setia Jaya,Sunway-Setia Jaya,321,31
+2025-07,Sunway-Setia Jaya,Mentari,2384,31
+2025-07,Sunway-Setia Jaya,Sunway Lagoon,10525,31
+2025-07,Sunway-Setia Jaya,SunMed,8535,31
+2025-07,Sunway-Setia Jaya,SunU-Monash,4806,31
+2025-07,Sunway-Setia Jaya,South Quay-USJ 1,2475,31
+2025-07,Sunway-Setia Jaya,USJ 7,15097,31
+2025-07,Mentari,Sunway-Setia Jaya,2109,31
+2025-07,Mentari,Mentari,860,31
+2025-07,Mentari,Sunway Lagoon,6279,31
+2025-07,Mentari,SunMed,8468,31
+2025-07,Mentari,SunU-Monash,3325,31
+2025-07,Mentari,South Quay-USJ 1,2604,31
+2025-07,Mentari,USJ 7,10321,31
+2025-07,Sunway Lagoon,Sunway-Setia Jaya,10250,31
+2025-07,Sunway Lagoon,Mentari,6788,31
+2025-07,Sunway Lagoon,Sunway Lagoon,1365,31
+2025-07,Sunway Lagoon,SunMed,14962,31
+2025-07,Sunway Lagoon,SunU-Monash,6366,31
+2025-07,Sunway Lagoon,South Quay-USJ 1,8692,31
+2025-07,Sunway Lagoon,USJ 7,44511,31
+2025-07,SunMed,Sunway-Setia Jaya,7843,31
+2025-07,SunMed,Mentari,9355,31
+2025-07,SunMed,Sunway Lagoon,17739,31
+2025-07,SunMed,SunMed,1746,31
+2025-07,SunMed,SunU-Monash,12631,31
+2025-07,SunMed,South Quay-USJ 1,12918,31
+2025-07,SunMed,USJ 7,39767,31
+2025-07,SunU-Monash,Sunway-Setia Jaya,3645,31
+2025-07,SunU-Monash,Mentari,3535,31
+2025-07,SunU-Monash,Sunway Lagoon,7867,31
+2025-07,SunU-Monash,SunMed,13018,31
+2025-07,SunU-Monash,SunU-Monash,3961,31
+2025-07,SunU-Monash,South Quay-USJ 1,12417,31
+2025-07,SunU-Monash,USJ 7,47624,31
+2025-07,South Quay-USJ 1,Sunway-Setia Jaya,2326,31
+2025-07,South Quay-USJ 1,Mentari,2520,31
+2025-07,South Quay-USJ 1,Sunway Lagoon,8728,31
+2025-07,South Quay-USJ 1,SunMed,12770,31
+2025-07,South Quay-USJ 1,SunU-Monash,14311,31
+2025-07,South Quay-USJ 1,South Quay-USJ 1,1141,31
+2025-07,South Quay-USJ 1,USJ 7,29469,31
+2025-07,USJ 7,Sunway-Setia Jaya,13713,31
+2025-07,USJ 7,Mentari,11962,31
+2025-07,USJ 7,Sunway Lagoon,45704,31
+2025-07,USJ 7,SunMed,36787,31
+2025-07,USJ 7,SunU-Monash,43823,31
+2025-07,USJ 7,South Quay-USJ 1,30031,31
+2025-08,Sunway-Setia Jaya,Sunway-Setia Jaya,294,31
+2025-08,Sunway-Setia Jaya,Mentari,2151,31
+2025-08,Sunway-Setia Jaya,Sunway Lagoon,9522,31
+2025-08,Sunway-Setia Jaya,SunMed,6921,31
+2025-08,Sunway-Setia Jaya,SunU-Monash,5087,31
+2025-08,Sunway-Setia Jaya,South Quay-USJ 1,2465,31
+2025-08,Sunway-Setia Jaya,USJ 7,13896,31
+2025-08,Mentari,Sunway-Setia Jaya,1895,31
+2025-08,Mentari,Mentari,757,31
+2025-08,Mentari,Sunway Lagoon,6248,31
+2025-08,Mentari,SunMed,7727,31
+2025-08,Mentari,SunU-Monash,4571,31
+2025-08,Mentari,South Quay-USJ 1,2666,31
+2025-08,Mentari,USJ 7,10140,31
+2025-08,Sunway Lagoon,Sunway-Setia Jaya,9019,31
+2025-08,Sunway Lagoon,Mentari,7091,31
+2025-08,Sunway Lagoon,Sunway Lagoon,1385,31
+2025-08,Sunway Lagoon,SunMed,16036,31
+2025-08,Sunway Lagoon,SunU-Monash,8670,31
+2025-08,Sunway Lagoon,South Quay-USJ 1,9294,31
+2025-08,Sunway Lagoon,USJ 7,41169,31
+2025-08,SunMed,Sunway-Setia Jaya,6317,31
+2025-08,SunMed,Mentari,8457,31
+2025-08,SunMed,Sunway Lagoon,18331,31
+2025-08,SunMed,SunMed,1533,31
+2025-08,SunMed,SunU-Monash,21538,31
+2025-08,SunMed,South Quay-USJ 1,12527,31
+2025-08,SunMed,USJ 7,34829,31
+2025-08,SunU-Monash,Sunway-Setia Jaya,3794,31
+2025-08,SunU-Monash,Mentari,4528,31
+2025-08,SunU-Monash,Sunway Lagoon,12079,31
+2025-08,SunU-Monash,SunMed,22426,31
+2025-08,SunU-Monash,SunU-Monash,3915,31
+2025-08,SunU-Monash,South Quay-USJ 1,16605,31
+2025-08,SunU-Monash,USJ 7,43639,31
+2025-08,South Quay-USJ 1,Sunway-Setia Jaya,2226,31
+2025-08,South Quay-USJ 1,Mentari,2721,31
+2025-08,South Quay-USJ 1,Sunway Lagoon,9298,31
+2025-08,South Quay-USJ 1,SunMed,12586,31
+2025-08,South Quay-USJ 1,SunU-Monash,19526,31
+2025-08,South Quay-USJ 1,South Quay-USJ 1,1150,31
+2025-08,South Quay-USJ 1,USJ 7,29415,31
+2025-08,USJ 7,Sunway-Setia Jaya,12620,31
+2025-08,USJ 7,Mentari,11968,31
+2025-08,USJ 7,Sunway Lagoon,42704,31
+2025-08,USJ 7,SunMed,33328,31
+2025-08,USJ 7,SunU-Monash,40666,31
+2025-08,USJ 7,South Quay-USJ 1,29664,31
+2025-09,Sunway-Setia Jaya,Sunway-Setia Jaya,252,30
+2025-09,Sunway-Setia Jaya,Mentari,1978,30
+2025-09,Sunway-Setia Jaya,Sunway Lagoon,9592,30
+2025-09,Sunway-Setia Jaya,SunMed,7278,30
+2025-09,Sunway-Setia Jaya,SunU-Monash,4605,30
+2025-09,Sunway-Setia Jaya,South Quay-USJ 1,2440,30
+2025-09,Sunway-Setia Jaya,USJ 7,12485,30
+2025-09,Mentari,Sunway-Setia Jaya,1673,30
+2025-09,Mentari,Mentari,684,30
+2025-09,Mentari,Sunway Lagoon,5570,30
+2025-09,Mentari,SunMed,7468,30
+2025-09,Mentari,SunU-Monash,3838,30
+2025-09,Mentari,South Quay-USJ 1,2501,30
+2025-09,Mentari,USJ 7,9165,30
+2025-09,Sunway Lagoon,Sunway-Setia Jaya,8772,30
+2025-09,Sunway Lagoon,Mentari,6354,30
+2025-09,Sunway Lagoon,Sunway Lagoon,1231,30
+2025-09,Sunway Lagoon,SunMed,15610,30
+2025-09,Sunway Lagoon,SunU-Monash,7312,30
+2025-09,Sunway Lagoon,South Quay-USJ 1,8499,30
+2025-09,Sunway Lagoon,USJ 7,37700,30
+2025-09,SunMed,Sunway-Setia Jaya,6622,30
+2025-09,SunMed,Mentari,8291,30
+2025-09,SunMed,Sunway Lagoon,19018,30
+2025-09,SunMed,SunMed,1508,30
+2025-09,SunMed,SunU-Monash,19260,30
+2025-09,SunMed,South Quay-USJ 1,12733,30
+2025-09,SunMed,USJ 7,35832,30
+2025-09,SunU-Monash,Sunway-Setia Jaya,3324,30
+2025-09,SunU-Monash,Mentari,3949,30
+2025-09,SunU-Monash,Sunway Lagoon,9580,30
+2025-09,SunU-Monash,SunMed,20122,30
+2025-09,SunU-Monash,SunU-Monash,3758,30
+2025-09,SunU-Monash,South Quay-USJ 1,16043,30
+2025-09,SunU-Monash,USJ 7,42047,30
+2025-09,South Quay-USJ 1,Sunway-Setia Jaya,2154,30
+2025-09,South Quay-USJ 1,Mentari,2631,30
+2025-09,South Quay-USJ 1,Sunway Lagoon,8531,30
+2025-09,South Quay-USJ 1,SunMed,12691,30
+2025-09,South Quay-USJ 1,SunU-Monash,18684,30
+2025-09,South Quay-USJ 1,South Quay-USJ 1,1047,30
+2025-09,South Quay-USJ 1,USJ 7,26933,30
+2025-09,USJ 7,Sunway-Setia Jaya,11167,30
+2025-09,USJ 7,Mentari,10661,30
+2025-09,USJ 7,Sunway Lagoon,39887,30
+2025-09,USJ 7,SunMed,32828,30
+2025-09,USJ 7,SunU-Monash,39083,30
+2025-09,USJ 7,South Quay-USJ 1,27015,30
+2025-10,Sunway-Setia Jaya,Sunway-Setia Jaya,285,31
+2025-10,Sunway-Setia Jaya,Mentari,2427,31
+2025-10,Sunway-Setia Jaya,Sunway Lagoon,11406,31
+2025-10,Sunway-Setia Jaya,SunMed,9652,31
+2025-10,Sunway-Setia Jaya,SunU-Monash,5915,31
+2025-10,Sunway-Setia Jaya,South Quay-USJ 1,2843,31
+2025-10,Sunway-Setia Jaya,USJ 7,14681,31
+2025-10,Mentari,Sunway-Setia Jaya,2147,31
+2025-10,Mentari,Mentari,653,31
+2025-10,Mentari,Sunway Lagoon,6209,31
+2025-10,Mentari,SunMed,8433,31
+2025-10,Mentari,SunU-Monash,4501,31
+2025-10,Mentari,South Quay-USJ 1,2853,31
+2025-10,Mentari,USJ 7,10494,31
+2025-10,Sunway Lagoon,Sunway-Setia Jaya,10718,31
+2025-10,Sunway Lagoon,Mentari,6788,31
+2025-10,Sunway Lagoon,Sunway Lagoon,1292,31
+2025-10,Sunway Lagoon,SunMed,17509,31
+2025-10,Sunway Lagoon,SunU-Monash,8731,31
+2025-10,Sunway Lagoon,South Quay-USJ 1,9696,31
+2025-10,Sunway Lagoon,USJ 7,39056,31
+2025-10,SunMed,Sunway-Setia Jaya,9197,31
+2025-10,SunMed,Mentari,9669,31
+2025-10,SunMed,Sunway Lagoon,20883,31
+2025-10,SunMed,SunMed,1631,31
+2025-10,SunMed,SunU-Monash,22048,31
+2025-10,SunMed,South Quay-USJ 1,16686,31
+2025-10,SunMed,USJ 7,44350,31
+2025-10,SunU-Monash,Sunway-Setia Jaya,4277,31
+2025-10,SunU-Monash,Mentari,4664,31
+2025-10,SunU-Monash,Sunway Lagoon,11286,31
+2025-10,SunU-Monash,SunMed,22671,31
+2025-10,SunU-Monash,SunU-Monash,4433,31
+2025-10,SunU-Monash,South Quay-USJ 1,19724,31
+2025-10,SunU-Monash,USJ 7,52269,31
+2025-10,South Quay-USJ 1,Sunway-Setia Jaya,2562,31
+2025-10,South Quay-USJ 1,Mentari,3136,31
+2025-10,South Quay-USJ 1,Sunway Lagoon,9594,31
+2025-10,South Quay-USJ 1,SunMed,16741,31
+2025-10,South Quay-USJ 1,SunU-Monash,23080,31
+2025-10,South Quay-USJ 1,South Quay-USJ 1,1249,31
+2025-10,South Quay-USJ 1,USJ 7,29876,31
+2025-10,USJ 7,Sunway-Setia Jaya,13105,31
+2025-10,USJ 7,Mentari,11648,31
+2025-10,USJ 7,Sunway Lagoon,40181,31
+2025-10,USJ 7,SunMed,38461,31
+2025-10,USJ 7,SunU-Monash,49316,31
+2025-10,USJ 7,South Quay-USJ 1,30059,31
+2025-11,Sunway-Setia Jaya,Sunway-Setia Jaya,230,30
+2025-11,Sunway-Setia Jaya,Mentari,2247,30
+2025-11,Sunway-Setia Jaya,Sunway Lagoon,10603,30
+2025-11,Sunway-Setia Jaya,SunMed,9001,30
+2025-11,Sunway-Setia Jaya,SunU-Monash,4395,30
+2025-11,Sunway-Setia Jaya,South Quay-USJ 1,2577,30
+2025-11,Sunway-Setia Jaya,USJ 7,13529,30
+2025-11,Mentari,Sunway-Setia Jaya,1975,30
+2025-11,Mentari,Mentari,588,30
+2025-11,Mentari,Sunway Lagoon,6017,30
+2025-11,Mentari,SunMed,7982,30
+2025-11,Mentari,SunU-Monash,3572,30
+2025-11,Mentari,South Quay-USJ 1,2688,30
+2025-11,Mentari,USJ 7,10065,30
+2025-11,Sunway Lagoon,Sunway-Setia Jaya,9684,30
+2025-11,Sunway Lagoon,Mentari,6585,30
+2025-11,Sunway Lagoon,Sunway Lagoon,1200,30
+2025-11,Sunway Lagoon,SunMed,16808,30
+2025-11,Sunway Lagoon,SunU-Monash,7549,30
+2025-11,Sunway Lagoon,South Quay-USJ 1,9491,30
+2025-11,Sunway Lagoon,USJ 7,37333,30
+2025-11,SunMed,Sunway-Setia Jaya,8902,30
+2025-11,SunMed,Mentari,8784,30
+2025-11,SunMed,Sunway Lagoon,19720,30
+2025-11,SunMed,SunMed,1359,30
+2025-11,SunMed,SunU-Monash,16760,30
+2025-11,SunMed,South Quay-USJ 1,15302,30
+2025-11,SunMed,USJ 7,39428,30
+2025-11,SunU-Monash,Sunway-Setia Jaya,3115,30
+2025-11,SunU-Monash,Mentari,3612,30
+2025-11,SunU-Monash,Sunway Lagoon,9270,30
+2025-11,SunU-Monash,SunMed,16522,30
+2025-11,SunU-Monash,SunU-Monash,3557,30
+2025-11,SunU-Monash,South Quay-USJ 1,14851,30
+2025-11,SunU-Monash,USJ 7,39906,30
+2025-11,South Quay-USJ 1,Sunway-Setia Jaya,2461,30
+2025-11,South Quay-USJ 1,Mentari,2956,30
+2025-11,South Quay-USJ 1,Sunway Lagoon,9628,30
+2025-11,South Quay-USJ 1,SunMed,15666,30
+2025-11,South Quay-USJ 1,SunU-Monash,17413,30
+2025-11,South Quay-USJ 1,South Quay-USJ 1,1076,30
+2025-11,South Quay-USJ 1,USJ 7,30034,30
+2025-11,USJ 7,Sunway-Setia Jaya,12336,30
+2025-11,USJ 7,Mentari,11046,30
+2025-11,USJ 7,Sunway Lagoon,38137,30
+2025-11,USJ 7,SunMed,35563,30
+2025-11,USJ 7,SunU-Monash,37564,30
+2025-11,USJ 7,South Quay-USJ 1,29981,30
+2025-12,Sunway-Setia Jaya,Sunway-Setia Jaya,269,31
+2025-12,Sunway-Setia Jaya,Mentari,2187,31
+2025-12,Sunway-Setia Jaya,Sunway Lagoon,10462,31
+2025-12,Sunway-Setia Jaya,SunMed,8907,31
+2025-12,Sunway-Setia Jaya,SunU-Monash,3258,31
+2025-12,Sunway-Setia Jaya,South Quay-USJ 1,2439,31
+2025-12,Sunway-Setia Jaya,USJ 7,12375,31
+2025-12,Mentari,Sunway-Setia Jaya,1914,31
+2025-12,Mentari,Mentari,635,31
+2025-12,Mentari,Sunway Lagoon,6708,31
+2025-12,Mentari,SunMed,9045,31
+2025-12,Mentari,SunU-Monash,3024,31
+2025-12,Mentari,South Quay-USJ 1,2684,31
+2025-12,Mentari,USJ 7,10211,31
+2025-12,Sunway Lagoon,Sunway-Setia Jaya,9364,31
+2025-12,Sunway Lagoon,Mentari,6911,31
+2025-12,Sunway Lagoon,Sunway Lagoon,1333,31
+2025-12,Sunway Lagoon,SunMed,20491,31
+2025-12,Sunway Lagoon,SunU-Monash,5185,31
+2025-12,Sunway Lagoon,South Quay-USJ 1,8738,31
+2025-12,Sunway Lagoon,USJ 7,41400,31
+2025-12,SunMed,Sunway-Setia Jaya,8785,31
+2025-12,SunMed,Mentari,9945,31
+2025-12,SunMed,Sunway Lagoon,23351,31
+2025-12,SunMed,SunMed,1655,31
+2025-12,SunMed,SunU-Monash,10835,31
+2025-12,SunMed,South Quay-USJ 1,11435,31
+2025-12,SunMed,USJ 7,40088,31
+2025-12,SunU-Monash,Sunway-Setia Jaya,2274,31
+2025-12,SunU-Monash,Mentari,2921,31
+2025-12,SunU-Monash,Sunway Lagoon,6470,31
+2025-12,SunU-Monash,SunMed,10595,31
+2025-12,SunU-Monash,SunU-Monash,3581,31
+2025-12,SunU-Monash,South Quay-USJ 1,11070,31
+2025-12,SunU-Monash,USJ 7,29451,31
+2025-12,South Quay-USJ 1,Sunway-Setia Jaya,2163,31
+2025-12,South Quay-USJ 1,Mentari,2951,31
+2025-12,South Quay-USJ 1,Sunway Lagoon,8847,31
+2025-12,South Quay-USJ 1,SunMed,11394,31
+2025-12,South Quay-USJ 1,SunU-Monash,12280,31
+2025-12,South Quay-USJ 1,South Quay-USJ 1,962,31
+2025-12,South Quay-USJ 1,USJ 7,27852,31
+2025-12,USJ 7,Sunway-Setia Jaya,11122,31
+2025-12,USJ 7,Mentari,10928,31
+2025-12,USJ 7,Sunway Lagoon,43605,31
+2025-12,USJ 7,SunMed,38665,31
+2025-12,USJ 7,SunU-Monash,29648,31
+2025-12,USJ 7,South Quay-USJ 1,28100,31
+2026-01,Sunway-Setia Jaya,Sunway-Setia Jaya,257,31
+2026-01,Sunway-Setia Jaya,Mentari,2427,31
+2026-01,Sunway-Setia Jaya,Sunway Lagoon,10020,31
+2026-01,Sunway-Setia Jaya,SunMed,8803,31
+2026-01,Sunway-Setia Jaya,SunU-Monash,3196,31
+2026-01,Sunway-Setia Jaya,South Quay-USJ 1,2706,31
+2026-01,Sunway-Setia Jaya,USJ 7,13166,31
+2026-01,Mentari,Sunway-Setia Jaya,2222,31
+2026-01,Mentari,Mentari,583,31
+2026-01,Mentari,Sunway Lagoon,6163,31
+2026-01,Mentari,SunMed,9021,31
+2026-01,Mentari,SunU-Monash,3163,31
+2026-01,Mentari,South Quay-USJ 1,2683,31
+2026-01,Mentari,USJ 7,10282,31
+2026-01,Sunway Lagoon,Sunway-Setia Jaya,9398,31
+2026-01,Sunway Lagoon,Mentari,6454,31
+2026-01,Sunway Lagoon,Sunway Lagoon,1255,31
+2026-01,Sunway Lagoon,SunMed,16580,31
+2026-01,Sunway Lagoon,SunU-Monash,4844,31
+2026-01,Sunway Lagoon,South Quay-USJ 1,8401,31
+2026-01,Sunway Lagoon,USJ 7,38787,31
+2026-01,SunMed,Sunway-Setia Jaya,8275,31
+2026-01,SunMed,Mentari,9936,31
+2026-01,SunMed,Sunway Lagoon,19095,31
+2026-01,SunMed,SunMed,1359,31
+2026-01,SunMed,SunU-Monash,9451,31
+2026-01,SunMed,South Quay-USJ 1,13325,31
+2026-01,SunMed,USJ 7,40576,31
+2026-01,SunU-Monash,Sunway-Setia Jaya,2556,31
+2026-01,SunU-Monash,Mentari,2922,31
+2026-01,SunU-Monash,Sunway Lagoon,5622,31
+2026-01,SunU-Monash,SunMed,8663,31
+2026-01,SunU-Monash,SunU-Monash,3947,31
+2026-01,SunU-Monash,South Quay-USJ 1,11009,31
+2026-01,SunU-Monash,USJ 7,37602,31
+2026-01,South Quay-USJ 1,Sunway-Setia Jaya,2468,31
+2026-01,South Quay-USJ 1,Mentari,2979,31
+2026-01,South Quay-USJ 1,Sunway Lagoon,8556,31
+2026-01,South Quay-USJ 1,SunMed,13389,31
+2026-01,South Quay-USJ 1,SunU-Monash,12534,31
+2026-01,South Quay-USJ 1,South Quay-USJ 1,1053,31
+2026-01,South Quay-USJ 1,USJ 7,29396,31
+2026-01,USJ 7,Sunway-Setia Jaya,12015,31
+2026-01,USJ 7,Mentari,11380,31
+2026-01,USJ 7,Sunway Lagoon,40740,31
+2026-01,USJ 7,SunMed,39490,31
+2026-01,USJ 7,SunU-Monash,35226,31
+2026-01,USJ 7,South Quay-USJ 1,29519,31
+2026-01,USJ 7,USJ 7,0,31
+2026-02,Sunway-Setia Jaya,Sunway-Setia Jaya,235,28
+2026-02,Sunway-Setia Jaya,Mentari,2181,28
+2026-02,Sunway-Setia Jaya,Sunway Lagoon,9533,28
+2026-02,Sunway-Setia Jaya,SunMed,8184,28
+2026-02,Sunway-Setia Jaya,SunU-Monash,3019,28
+2026-02,Sunway-Setia Jaya,South Quay-USJ 1,2470,28
+2026-02,Sunway-Setia Jaya,USJ 7,11685,28
+2026-02,Mentari,Sunway-Setia Jaya,1995,28
+2026-02,Mentari,Mentari,654,28
+2026-02,Mentari,Sunway Lagoon,6016,28
+2026-02,Mentari,SunMed,8719,28
+2026-02,Mentari,SunU-Monash,2770,28
+2026-02,Mentari,South Quay-USJ 1,2560,28
+2026-02,Mentari,USJ 7,9406,28
+2026-02,Sunway Lagoon,Sunway-Setia Jaya,9095,28
+2026-02,Sunway Lagoon,Mentari,6326,28
+2026-02,Sunway Lagoon,Sunway Lagoon,1198,28
+2026-02,Sunway Lagoon,SunMed,16350,28
+2026-02,Sunway Lagoon,SunU-Monash,4512,28
+2026-02,Sunway Lagoon,South Quay-USJ 1,7796,28
+2026-02,Sunway Lagoon,USJ 7,36174,28
+2026-02,SunMed,Sunway-Setia Jaya,7900,28
+2026-02,SunMed,Mentari,9771,28
+2026-02,SunMed,Sunway Lagoon,18091,28
+2026-02,SunMed,SunMed,1388,28
+2026-02,SunMed,SunU-Monash,6979,28
+2026-02,SunMed,South Quay-USJ 1,12818,28
+2026-02,SunMed,USJ 7,36938,28
+2026-02,SunU-Monash,Sunway-Setia Jaya,2499,28
+2026-02,SunU-Monash,Mentari,2539,28
+2026-02,SunU-Monash,Sunway Lagoon,5709,28
+2026-02,SunU-Monash,SunMed,6306,28
+2026-02,SunU-Monash,SunU-Monash,3835,28
+2026-02,SunU-Monash,South Quay-USJ 1,11558,28
+2026-02,SunU-Monash,USJ 7,38030,28
+2026-02,South Quay-USJ 1,Sunway-Setia Jaya,2281,28
+2026-02,South Quay-USJ 1,Mentari,2796,28
+2026-02,South Quay-USJ 1,Sunway Lagoon,7815,28
+2026-02,South Quay-USJ 1,SunMed,12827,28
+2026-02,South Quay-USJ 1,SunU-Monash,12647,28
+2026-02,South Quay-USJ 1,South Quay-USJ 1,1130,28
+2026-02,South Quay-USJ 1,USJ 7,26407,28
+2026-02,USJ 7,Sunway-Setia Jaya,10332,28
+2026-02,USJ 7,Mentari,10009,28
+2026-02,USJ 7,Sunway Lagoon,36991,28
+2026-02,USJ 7,SunMed,33792,28
+2026-02,USJ 7,SunU-Monash,34444,28
+2026-02,USJ 7,South Quay-USJ 1,25971,28
+2026-02,USJ 7,USJ 7,0,28
+2026-03,Sunway-Setia Jaya,Sunway-Setia Jaya,256,31
+2026-03,Sunway-Setia Jaya,Mentari,2321,31
+2026-03,Sunway-Setia Jaya,Sunway Lagoon,10714,31
+2026-03,Sunway-Setia Jaya,SunMed,9234,31
+2026-03,Sunway-Setia Jaya,SunU-Monash,5214,31
+2026-03,Sunway-Setia Jaya,South Quay-USJ 1,2556,31
+2026-03,Sunway-Setia Jaya,USJ 7,12727,31
+2026-03,Mentari,Sunway-Setia Jaya,2127,31
+2026-03,Mentari,Mentari,654,31
+2026-03,Mentari,Sunway Lagoon,6512,31
+2026-03,Mentari,SunMed,9422,31
+2026-03,Mentari,SunU-Monash,5025,31
+2026-03,Mentari,South Quay-USJ 1,2920,31
+2026-03,Mentari,USJ 7,10408,31
+2026-03,Sunway Lagoon,Sunway-Setia Jaya,10259,31
+2026-03,Sunway Lagoon,Mentari,6756,31
+2026-03,Sunway Lagoon,Sunway Lagoon,1149,31
+2026-03,Sunway Lagoon,SunMed,18087,31
+2026-03,Sunway Lagoon,SunU-Monash,8729,31
+2026-03,Sunway Lagoon,South Quay-USJ 1,9486,31
+2026-03,Sunway Lagoon,USJ 7,39137,31
+2026-03,SunMed,Sunway-Setia Jaya,9177,31
+2026-03,SunMed,Mentari,10687,31
+2026-03,SunMed,Sunway Lagoon,19673,31
+2026-03,SunMed,SunMed,1475,31
+2026-03,SunMed,SunU-Monash,19254,31
+2026-03,SunMed,South Quay-USJ 1,14934,31
+2026-03,SunMed,USJ 7,40544,31
+2026-03,SunU-Monash,Sunway-Setia Jaya,4067,31
+2026-03,SunU-Monash,Mentari,4649,31
+2026-03,SunU-Monash,Sunway Lagoon,12030,31
+2026-03,SunU-Monash,SunMed,17122,31
+2026-03,SunU-Monash,SunU-Monash,4118,31
+2026-03,SunU-Monash,South Quay-USJ 1,24345,31
+2026-03,SunU-Monash,USJ 7,50188,31
+2026-03,South Quay-USJ 1,Sunway-Setia Jaya,2304,31
+2026-03,South Quay-USJ 1,Mentari,3209,31
+2026-03,South Quay-USJ 1,Sunway Lagoon,9230,31
+2026-03,South Quay-USJ 1,SunMed,14637,31
+2026-03,South Quay-USJ 1,SunU-Monash,27492,31
+2026-03,South Quay-USJ 1,South Quay-USJ 1,1155,31
+2026-03,South Quay-USJ 1,USJ 7,29602,31
+2026-03,USJ 7,Sunway-Setia Jaya,11296,31
+2026-03,USJ 7,Mentari,10933,31
+2026-03,USJ 7,Sunway Lagoon,39480,31
+2026-03,USJ 7,SunMed,37673,31
+2026-03,USJ 7,SunU-Monash,46387,31
+2026-03,USJ 7,South Quay-USJ 1,29279,31
+2026-03,USJ 7,USJ 7,0,31
+2026-04,Sunway-Setia Jaya,Sunway-Setia Jaya,236,30
+2026-04,Sunway-Setia Jaya,Mentari,2558,30
+2026-04,Sunway-Setia Jaya,Sunway Lagoon,10472,30
+2026-04,Sunway-Setia Jaya,SunMed,9469,30
+2026-04,Sunway-Setia Jaya,SunU-Monash,4810,30
+2026-04,Sunway-Setia Jaya,South Quay-USJ 1,2639,30
+2026-04,Sunway-Setia Jaya,USJ 7,13426,30
+2026-04,Mentari,Sunway-Setia Jaya,2286,30
+2026-04,Mentari,Mentari,615,30
+2026-04,Mentari,Sunway Lagoon,6690,30
+2026-04,Mentari,SunMed,9875,30
+2026-04,Mentari,SunU-Monash,4649,30
+2026-04,Mentari,South Quay-USJ 1,2920,30
+2026-04,Mentari,USJ 7,10839,30
+2026-04,Sunway Lagoon,Sunway-Setia Jaya,10007,30
+2026-04,Sunway Lagoon,Mentari,7112,30
+2026-04,Sunway Lagoon,Sunway Lagoon,1235,30
+2026-04,Sunway Lagoon,SunMed,17113,30
+2026-04,Sunway Lagoon,SunU-Monash,7873,30
+2026-04,Sunway Lagoon,South Quay-USJ 1,8616,30
+2026-04,Sunway Lagoon,USJ 7,41481,30
+2026-04,SunMed,Sunway-Setia Jaya,9544,30
+2026-04,SunMed,Mentari,10925,30
+2026-04,SunMed,Sunway Lagoon,18962,30
+2026-04,SunMed,SunMed,1384,30
+2026-04,SunMed,SunU-Monash,16907,30
+2026-04,SunMed,South Quay-USJ 1,16194,30
+2026-04,SunMed,USJ 7,44679,30
+2026-04,SunU-Monash,Sunway-Setia Jaya,3898,30
+2026-04,SunU-Monash,Mentari,4184,30
+2026-04,SunU-Monash,Sunway Lagoon,10238,30
+2026-04,SunU-Monash,SunMed,14685,30
+2026-04,SunU-Monash,SunU-Monash,4232,30
+2026-04,SunU-Monash,South Quay-USJ 1,20838,30
+2026-04,SunU-Monash,USJ 7,49358,30
+2026-04,South Quay-USJ 1,Sunway-Setia Jaya,2498,30
+2026-04,South Quay-USJ 1,Mentari,3084,30
+2026-04,South Quay-USJ 1,Sunway Lagoon,8769,30
+2026-04,South Quay-USJ 1,SunMed,16499,30
+2026-04,South Quay-USJ 1,SunU-Monash,23661,30
+2026-04,South Quay-USJ 1,South Quay-USJ 1,1095,30
+2026-04,South Quay-USJ 1,USJ 7,30211,30
+2026-04,USJ 7,Sunway-Setia Jaya,12111,30
+2026-04,USJ 7,Mentari,12085,30
+2026-04,USJ 7,Sunway Lagoon,42298,30
+2026-04,USJ 7,SunMed,41924,30
+2026-04,USJ 7,SunU-Monash,45052,30
+2026-04,USJ 7,South Quay-USJ 1,30203,30
+2026-04,USJ 7,USJ 7,0,30
+2026-05,Sunway-Setia Jaya,Sunway-Setia Jaya,244,31
+2026-05,Sunway-Setia Jaya,Mentari,2260,31
+2026-05,Sunway-Setia Jaya,Sunway Lagoon,10344,31
+2026-05,Sunway-Setia Jaya,SunMed,10269,31
+2026-05,Sunway-Setia Jaya,SunU-Monash,5691,31
+2026-05,Sunway-Setia Jaya,South Quay-USJ 1,2569,31
+2026-05,Sunway-Setia Jaya,USJ 7,11872,31
+2026-05,Mentari,Sunway-Setia Jaya,1973,31
+2026-05,Mentari,Mentari,649,31
+2026-05,Mentari,Sunway Lagoon,6740,31
+2026-05,Mentari,SunMed,10430,31
+2026-05,Mentari,SunU-Monash,4942,31
+2026-05,Mentari,South Quay-USJ 1,3066,31
+2026-05,Mentari,USJ 7,10248,31
+2026-05,Sunway Lagoon,Sunway-Setia Jaya,10231,31
+2026-05,Sunway Lagoon,Mentari,7103,31
+2026-05,Sunway Lagoon,Sunway Lagoon,1220,31
+2026-05,Sunway Lagoon,SunMed,18614,31
+2026-05,Sunway Lagoon,SunU-Monash,8411,31
+2026-05,Sunway Lagoon,South Quay-USJ 1,9188,31
+2026-05,Sunway Lagoon,USJ 7,40631,31
+2026-05,SunMed,Sunway-Setia Jaya,10314,31
+2026-05,SunMed,Mentari,11721,31
+2026-05,SunMed,Sunway Lagoon,21380,31
+2026-05,SunMed,SunMed,1577,31
+2026-05,SunMed,SunU-Monash,17295,31
+2026-05,SunMed,South Quay-USJ 1,17918,31
+2026-05,SunMed,USJ 7,46291,31
+2026-05,SunU-Monash,Sunway-Setia Jaya,4473,31
+2026-05,SunU-Monash,Mentari,4533,31
+2026-05,SunU-Monash,Sunway Lagoon,10940,31
+2026-05,SunU-Monash,SunMed,14954,31
+2026-05,SunU-Monash,SunU-Monash,4343,31
+2026-05,SunU-Monash,South Quay-USJ 1,23912,31
+2026-05,SunU-Monash,USJ 7,55037,31
+2026-05,South Quay-USJ 1,Sunway-Setia Jaya,2477,31
+2026-05,South Quay-USJ 1,Mentari,3362,31
+2026-05,South Quay-USJ 1,Sunway Lagoon,9229,31
+2026-05,South Quay-USJ 1,SunMed,17669,31
+2026-05,South Quay-USJ 1,SunU-Monash,27961,31
+2026-05,South Quay-USJ 1,South Quay-USJ 1,1056,31
+2026-05,South Quay-USJ 1,USJ 7,28834,31
+2026-05,USJ 7,Sunway-Setia Jaya,10706,31
+2026-05,USJ 7,Mentari,11027,31
+2026-05,USJ 7,Sunway Lagoon,40777,31
+2026-05,USJ 7,SunMed,40767,31
+2026-05,USJ 7,SunU-Monash,51007,31
+2026-05,USJ 7,South Quay-USJ 1,28352,31
+2026-05,USJ 7,USJ 7,0,31
+2026-06,Sunway-Setia Jaya,Sunway-Setia Jaya,200,30
+2026-06,Sunway-Setia Jaya,Mentari,2278,30
+2026-06,Sunway-Setia Jaya,Sunway Lagoon,11161,30
+2026-06,Sunway-Setia Jaya,SunMed,10311,30
+2026-06,Sunway-Setia Jaya,SunU-Monash,3806,30
+2026-06,Sunway-Setia Jaya,South Quay-USJ 1,2475,30
+2026-06,Sunway-Setia Jaya,USJ 7,13123,30
+2026-06,Mentari,Sunway-Setia Jaya,1931,30
+2026-06,Mentari,Mentari,592,30
+2026-06,Mentari,Sunway Lagoon,6075,30
+2026-06,Mentari,SunMed,9803,30
+2026-06,Mentari,SunU-Monash,3257,30
+2026-06,Mentari,South Quay-USJ 1,2770,30
+2026-06,Mentari,USJ 7,9841,30
+2026-06,Sunway Lagoon,Sunway-Setia Jaya,10802,30
+2026-06,Sunway Lagoon,Mentari,6732,30
+2026-06,Sunway Lagoon,Sunway Lagoon,1037,30
+2026-06,Sunway Lagoon,SunMed,15623,30
+2026-06,Sunway Lagoon,SunU-Monash,5396,30
+2026-06,Sunway Lagoon,South Quay-USJ 1,7726,30
+2026-06,Sunway Lagoon,USJ 7,36082,30
+2026-06,SunMed,Sunway-Setia Jaya,9867,30
+2026-06,SunMed,Mentari,10898,30
+2026-06,SunMed,Sunway Lagoon,18223,30
+2026-06,SunMed,SunMed,1645,30
+2026-06,SunMed,SunU-Monash,9162,30
+2026-06,SunMed,South Quay-USJ 1,13458,30
+2026-06,SunMed,USJ 7,42529,30
+2026-06,SunU-Monash,Sunway-Setia Jaya,3175,30
+2026-06,SunU-Monash,Mentari,2855,30
+2026-06,SunU-Monash,Sunway Lagoon,6476,30
+2026-06,SunU-Monash,SunMed,7907,30
+2026-06,SunU-Monash,SunU-Monash,3707,30
+2026-06,SunU-Monash,South Quay-USJ 1,14749,30
+2026-06,SunU-Monash,USJ 7,40757,30
+2026-06,South Quay-USJ 1,Sunway-Setia Jaya,2248,30
+2026-06,South Quay-USJ 1,Mentari,3159,30
+2026-06,South Quay-USJ 1,Sunway Lagoon,8023,30
+2026-06,South Quay-USJ 1,SunMed,13607,30
+2026-06,South Quay-USJ 1,SunU-Monash,16966,30
+2026-06,South Quay-USJ 1,South Quay-USJ 1,850,30
+2026-06,South Quay-USJ 1,USJ 7,27016,30
+2026-06,USJ 7,Sunway-Setia Jaya,12133,30
+2026-06,USJ 7,Mentari,10895,30
+2026-06,USJ 7,Sunway Lagoon,37321,30
+2026-06,USJ 7,SunMed,39122,30
+2026-06,USJ 7,SunU-Monash,38842,30
+2026-06,USJ 7,South Quay-USJ 1,27622,30
+2026-06,USJ 7,USJ 7,0,30
+2026-07,Sunway-Setia Jaya,Sunway-Setia Jaya,250,31
+2026-07,Sunway-Setia Jaya,Mentari,2526,31
+2026-07,Sunway-Setia Jaya,Sunway Lagoon,11148,31
+2026-07,Sunway-Setia Jaya,SunMed,10028,31
+2026-07,Sunway-Setia Jaya,SunU-Monash,4417,31
+2026-07,Sunway-Setia Jaya,South Quay-USJ 1,2550,31
+2026-07,Sunway-Setia Jaya,USJ 7,14886,31
+2026-07,Mentari,Sunway-Setia Jaya,2125,31
+2026-07,Mentari,Mentari,523,31
+2026-07,Mentari,Sunway Lagoon,7155,31
+2026-07,Mentari,SunMed,10983,31
+2026-07,Mentari,SunU-Monash,3940,31
+2026-07,Mentari,South Quay-USJ 1,2954,31
+2026-07,Mentari,USJ 7,11337,31
+2026-07,Sunway Lagoon,Sunway-Setia Jaya,11051,31
+2026-07,Sunway Lagoon,Mentari,8125,31
+2026-07,Sunway Lagoon,Sunway Lagoon,1306,31
+2026-07,Sunway Lagoon,SunMed,18100,31
+2026-07,Sunway Lagoon,SunU-Monash,6434,31
+2026-07,Sunway Lagoon,South Quay-USJ 1,8199,31
+2026-07,Sunway Lagoon,USJ 7,42977,31
+2026-07,SunMed,Sunway-Setia Jaya,9594,31
+2026-07,SunMed,Mentari,11985,31
+2026-07,SunMed,Sunway Lagoon,20553,31
+2026-07,SunMed,SunMed,1692,31
+2026-07,SunMed,SunU-Monash,9884,31
+2026-07,SunMed,South Quay-USJ 1,14839,31
+2026-07,SunMed,USJ 7,50198,31
+2026-07,SunU-Monash,Sunway-Setia Jaya,3507,31
+2026-07,SunU-Monash,Mentari,3411,31
+2026-07,SunU-Monash,Sunway Lagoon,7934,31
+2026-07,SunU-Monash,SunMed,8502,31
+2026-07,SunU-Monash,SunU-Monash,4087,31
+2026-07,SunU-Monash,South Quay-USJ 1,18531,31
+2026-07,SunU-Monash,USJ 7,57546,31
+2026-07,South Quay-USJ 1,Sunway-Setia Jaya,2433,31
+2026-07,South Quay-USJ 1,Mentari,3289,31
+2026-07,South Quay-USJ 1,Sunway Lagoon,8696,31
+2026-07,South Quay-USJ 1,SunMed,14713,31
+2026-07,South Quay-USJ 1,SunU-Monash,21609,31
+2026-07,South Quay-USJ 1,South Quay-USJ 1,1011,31
+2026-07,South Quay-USJ 1,USJ 7,30595,31
+2026-07,USJ 7,Sunway-Setia Jaya,13836,31
+2026-07,USJ 7,Mentari,12836,31
+2026-07,USJ 7,Sunway Lagoon,43907,31
+2026-07,USJ 7,SunMed,45229,31
+2026-07,USJ 7,SunU-Monash,53071,31
+2026-07,USJ 7,South Quay-USJ 1,31210,31
+2026-07,USJ 7,USJ 7,0,31
+2026-08,Sunway-Setia Jaya,Sunway-Setia Jaya,246,31
+2026-08,Sunway-Setia Jaya,Mentari,2466,31
+2026-08,Sunway-Setia Jaya,Sunway Lagoon,10507,31
+2026-08,Sunway-Setia Jaya,SunMed,8432,31
+2026-08,Sunway-Setia Jaya,SunU-Monash,5014,31
+2026-08,Sunway-Setia Jaya,South Quay-USJ 1,2450,31
+2026-08,Sunway-Setia Jaya,USJ 7,12931,31
+2026-08,Mentari,Sunway-Setia Jaya,1976,31
+2026-08,Mentari,Mentari,555,31
+2026-08,Mentari,Sunway Lagoon,7577,31
+2026-08,Mentari,SunMed,10200,31
+2026-08,Mentari,SunU-Monash,5627,31
+2026-08,Mentari,South Quay-USJ 1,2904,31
+2026-08,Mentari,USJ 7,10767,31
+2026-08,Sunway Lagoon,Sunway-Setia Jaya,10079,31
+2026-08,Sunway Lagoon,Mentari,8452,31
+2026-08,Sunway Lagoon,Sunway Lagoon,1506,31
+2026-08,Sunway Lagoon,SunMed,17264,31
+2026-08,Sunway Lagoon,SunU-Monash,8776,31
+2026-08,Sunway Lagoon,South Quay-USJ 1,9203,31
+2026-08,Sunway Lagoon,USJ 7,43118,31
+2026-08,SunMed,Sunway-Setia Jaya,8054,31
+2026-08,SunMed,Mentari,10892,31
+2026-08,SunMed,Sunway Lagoon,19103,31
+2026-08,SunMed,SunMed,1540,31
+2026-08,SunMed,SunU-Monash,17963,31
+2026-08,SunMed,South Quay-USJ 1,14937,31
+2026-08,SunMed,USJ 7,40830,31
+2026-08,SunU-Monash,Sunway-Setia Jaya,3985,31
+2026-08,SunU-Monash,Mentari,4889,31
+2026-08,SunU-Monash,Sunway Lagoon,11503,31
+2026-08,SunU-Monash,SunMed,15054,31
+2026-08,SunU-Monash,SunU-Monash,4157,31
+2026-08,SunU-Monash,South Quay-USJ 1,24353,31
+2026-08,SunU-Monash,USJ 7,50600,31
+2026-08,South Quay-USJ 1,Sunway-Setia Jaya,2297,31
+2026-08,South Quay-USJ 1,Mentari,3262,31
+2026-08,South Quay-USJ 1,Sunway Lagoon,9487,31
+2026-08,South Quay-USJ 1,SunMed,14818,31
+2026-08,South Quay-USJ 1,SunU-Monash,28290,31
+2026-08,South Quay-USJ 1,South Quay-USJ 1,1163,31
+2026-08,South Quay-USJ 1,USJ 7,29365,31
+2026-08,USJ 7,Sunway-Setia Jaya,11725,31
+2026-08,USJ 7,Mentari,11989,31
+2026-08,USJ 7,Sunway Lagoon,44539,31
+2026-08,USJ 7,SunMed,38818,31
+2026-08,USJ 7,SunU-Monash,46451,31
+2026-08,USJ 7,South Quay-USJ 1,28876,31
+2026-08,USJ 7,USJ 7,0,31
+2026-09,Sunway-Setia Jaya,Sunway-Setia Jaya,226,30
+2026-09,Sunway-Setia Jaya,Mentari,2418,30
+2026-09,Sunway-Setia Jaya,Sunway Lagoon,10424,30
+2026-09,Sunway-Setia Jaya,SunMed,8612,30
+2026-09,Sunway-Setia Jaya,SunU-Monash,4670,30
+2026-09,Sunway-Setia Jaya,South Quay-USJ 1,2427,30
+2026-09,Sunway-Setia Jaya,USJ 7,13187,30
+2026-09,Mentari,Sunway-Setia Jaya,1993,30
+2026-09,Mentari,Mentari,535,30
+2026-09,Mentari,Sunway Lagoon,7079,30
+2026-09,Mentari,SunMed,9846,30
+2026-09,Mentari,SunU-Monash,4971,30
+2026-09,Mentari,South Quay-USJ 1,2676,30
+2026-09,Mentari,USJ 7,10739,30
+2026-09,Sunway Lagoon,Sunway-Setia Jaya,10080,30
+2026-09,Sunway Lagoon,Mentari,7817,30
+2026-09,Sunway Lagoon,Sunway Lagoon,1192,30
+2026-09,Sunway Lagoon,SunMed,16587,30
+2026-09,Sunway Lagoon,SunU-Monash,7933,30
+2026-09,Sunway Lagoon,South Quay-USJ 1,8306,30
+2026-09,Sunway Lagoon,USJ 7,39539,30
+2026-09,SunMed,Sunway-Setia Jaya,8541,30
+2026-09,SunMed,Mentari,10780,30
+2026-09,SunMed,Sunway Lagoon,19028,30
+2026-09,SunMed,SunMed,1676,30
+2026-09,SunMed,SunU-Monash,15868,30
+2026-09,SunMed,South Quay-USJ 1,15201,30
+2026-09,SunMed,USJ 7,43978,30
+2026-09,SunU-Monash,Sunway-Setia Jaya,3710,30
+2026-09,SunU-Monash,Mentari,4528,30
+2026-09,SunU-Monash,Sunway Lagoon,10534,30
+2026-09,SunU-Monash,SunMed,13544,30
+2026-09,SunU-Monash,SunU-Monash,3925,30
+2026-09,SunU-Monash,South Quay-USJ 1,21624,30
+2026-09,SunU-Monash,USJ 7,48386,30
+2026-09,South Quay-USJ 1,Sunway-Setia Jaya,2178,30
+2026-09,South Quay-USJ 1,Mentari,2921,30
+2026-09,South Quay-USJ 1,Sunway Lagoon,8760,30
+2026-09,South Quay-USJ 1,SunMed,15167,30
+2026-09,South Quay-USJ 1,SunU-Monash,25064,30
+2026-09,South Quay-USJ 1,South Quay-USJ 1,1050,30
+2026-09,South Quay-USJ 1,USJ 7,29037,30
+2026-09,USJ 7,Sunway-Setia Jaya,11986,30
+2026-09,USJ 7,Mentari,11841,30
+2026-09,USJ 7,Sunway Lagoon,40849,30
+2026-09,USJ 7,SunMed,40203,30
+2026-09,USJ 7,SunU-Monash,44731,30
+2026-09,USJ 7,South Quay-USJ 1,28663,30
+2026-09,USJ 7,USJ 7,0,30
+2026-10,Sunway-Setia Jaya,Sunway-Setia Jaya,270,31
+2026-10,Sunway-Setia Jaya,Mentari,2559,31
+2026-10,Sunway-Setia Jaya,Sunway Lagoon,12273,31
+2026-10,Sunway-Setia Jaya,SunMed,11430,31
+2026-10,Sunway-Setia Jaya,SunU-Monash,6112,31
+2026-10,Sunway-Setia Jaya,South Quay-USJ 1,3028,31
+2026-10,Sunway-Setia Jaya,USJ 7,14164,31
+2026-10,Mentari,Sunway-Setia Jaya,2164,31
+2026-10,Mentari,Mentari,562,31
+2026-10,Mentari,Sunway Lagoon,7776,31
+2026-10,Mentari,SunMed,11753,31
+2026-10,Mentari,SunU-Monash,6188,31
+2026-10,Mentari,South Quay-USJ 1,3076,31
+2026-10,Mentari,USJ 7,11734,31
+2026-10,Sunway Lagoon,Sunway-Setia Jaya,12034,31
+2026-10,Sunway Lagoon,Mentari,8730,31
+2026-10,Sunway Lagoon,Sunway Lagoon,1307,31
+2026-10,Sunway Lagoon,SunMed,20880,31
+2026-10,Sunway Lagoon,SunU-Monash,10563,31
+2026-10,Sunway Lagoon,South Quay-USJ 1,9682,31
+2026-10,Sunway Lagoon,USJ 7,41986,31
+2026-10,SunMed,Sunway-Setia Jaya,11539,31
+2026-10,SunMed,Mentari,13251,31
+2026-10,SunMed,Sunway Lagoon,24309,31
+2026-10,SunMed,SunMed,1915,31
+2026-10,SunMed,SunU-Monash,18926,31
+2026-10,SunMed,South Quay-USJ 1,20206,31
+2026-10,SunMed,USJ 7,56812,31
+2026-10,SunU-Monash,Sunway-Setia Jaya,4863,31
+2026-10,SunU-Monash,Mentari,5598,31
+2026-10,SunU-Monash,Sunway Lagoon,13697,31
+2026-10,SunU-Monash,SunMed,16436,31
+2026-10,SunU-Monash,SunU-Monash,4591,31
+2026-10,SunU-Monash,South Quay-USJ 1,28274,31
+2026-10,SunU-Monash,USJ 7,65699,31
+2026-10,South Quay-USJ 1,Sunway-Setia Jaya,2794,31
+2026-10,South Quay-USJ 1,Mentari,3286,31
+2026-10,South Quay-USJ 1,Sunway Lagoon,9803,31
+2026-10,South Quay-USJ 1,SunMed,19730,31
+2026-10,South Quay-USJ 1,SunU-Monash,33348,31
+2026-10,South Quay-USJ 1,South Quay-USJ 1,1253,31
+2026-10,South Quay-USJ 1,USJ 7,31932,31
+2026-10,USJ 7,Sunway-Setia Jaya,12641,31
+2026-10,USJ 7,Mentari,12946,31
+2026-10,USJ 7,Sunway Lagoon,41790,31
+2026-10,USJ 7,SunMed,48314,31
+2026-10,USJ 7,SunU-Monash,59667,31
+2026-10,USJ 7,South Quay-USJ 1,30314,31
+2026-10,USJ 7,USJ 7,0,31
+2026-11,Sunway-Setia Jaya,Sunway-Setia Jaya,334,30
+2026-11,Sunway-Setia Jaya,Mentari,2273,30
+2026-11,Sunway-Setia Jaya,Sunway Lagoon,11340,30
+2026-11,Sunway-Setia Jaya,SunMed,10297,30
+2026-11,Sunway-Setia Jaya,SunU-Monash,4791,30
+2026-11,Sunway-Setia Jaya,South Quay-USJ 1,2939,30
+2026-11,Sunway-Setia Jaya,USJ 7,13561,30
+2026-11,Mentari,Sunway-Setia Jaya,1903,30
+2026-11,Mentari,Mentari,679,30
+2026-11,Mentari,Sunway Lagoon,7568,30
+2026-11,Mentari,SunMed,10544,30
+2026-11,Mentari,SunU-Monash,4594,30
+2026-11,Mentari,South Quay-USJ 1,2883,30
+2026-11,Mentari,USJ 7,11498,30
+2026-11,Sunway Lagoon,Sunway-Setia Jaya,11323,30
+2026-11,Sunway Lagoon,Mentari,8244,30
+2026-11,Sunway Lagoon,Sunway Lagoon,1628,30
+2026-11,Sunway Lagoon,SunMed,19181,30
+2026-11,Sunway Lagoon,SunU-Monash,8293,30
+2026-11,Sunway Lagoon,South Quay-USJ 1,9057,30
+2026-11,Sunway Lagoon,USJ 7,40740,30
+2026-11,SunMed,Sunway-Setia Jaya,10025,30
+2026-11,SunMed,Mentari,11892,30
+2026-11,SunMed,Sunway Lagoon,21274,30
+2026-11,SunMed,SunMed,2147,30
+2026-11,SunMed,SunU-Monash,12434,30
+2026-11,SunMed,South Quay-USJ 1,17527,30
+2026-11,SunMed,USJ 7,51292,30
+2026-11,SunU-Monash,Sunway-Setia Jaya,3826,30
+2026-11,SunU-Monash,Mentari,4167,30
+2026-11,SunU-Monash,Sunway Lagoon,10303,30
+2026-11,SunU-Monash,SunMed,10477,30
+2026-11,SunU-Monash,SunU-Monash,4435,30
+2026-11,SunU-Monash,South Quay-USJ 1,21332,30
+2026-11,SunU-Monash,USJ 7,51497,30
+2026-11,South Quay-USJ 1,Sunway-Setia Jaya,2680,30
+2026-11,South Quay-USJ 1,Mentari,3135,30
+2026-11,South Quay-USJ 1,Sunway Lagoon,9365,30
+2026-11,South Quay-USJ 1,SunMed,17327,30
+2026-11,South Quay-USJ 1,SunU-Monash,24306,30
+2026-11,South Quay-USJ 1,South Quay-USJ 1,1421,30
+2026-11,South Quay-USJ 1,USJ 7,29661,30
+2026-11,USJ 7,Sunway-Setia Jaya,11828,30
+2026-11,USJ 7,Mentari,12664,30
+2026-11,USJ 7,Sunway Lagoon,41215,30
+2026-11,USJ 7,SunMed,44994,30
+2026-11,USJ 7,SunU-Monash,46436,30
+2026-11,USJ 7,South Quay-USJ 1,28592,30
+2026-11,USJ 7,USJ 7,1,30
+2026-12,Sunway-Setia Jaya,Sunway-Setia Jaya,212,25
+2026-12,Sunway-Setia Jaya,Mentari,1945,25
+2026-12,Sunway-Setia Jaya,Sunway Lagoon,9549,25
+2026-12,Sunway-Setia Jaya,SunMed,7966,25
+2026-12,Sunway-Setia Jaya,SunU-Monash,2949,25
+2026-12,Sunway-Setia Jaya,South Quay-USJ 1,2344,25
+2026-12,Sunway-Setia Jaya,USJ 7,10902,25
+2026-12,Mentari,Sunway-Setia Jaya,1527,25
+2026-12,Mentari,Mentari,458,25
+2026-12,Mentari,Sunway Lagoon,6084,25
+2026-12,Mentari,SunMed,8342,25
+2026-12,Mentari,SunU-Monash,2884,25
+2026-12,Mentari,South Quay-USJ 1,2332,25
+2026-12,Mentari,USJ 7,9823,25
+2026-12,Sunway Lagoon,Sunway-Setia Jaya,9190,25
+2026-12,Sunway Lagoon,Mentari,6840,25
+2026-12,Sunway Lagoon,Sunway Lagoon,1259,25
+2026-12,Sunway Lagoon,SunMed,15610,25
+2026-12,Sunway Lagoon,SunU-Monash,4753,25
+2026-12,Sunway Lagoon,South Quay-USJ 1,7413,25
+2026-12,Sunway Lagoon,USJ 7,38170,25
+2026-12,SunMed,Sunway-Setia Jaya,7345,25
+2026-12,SunMed,Mentari,9050,25
+2026-12,SunMed,Sunway Lagoon,17248,25
+2026-12,SunMed,SunMed,1237,25
+2026-12,SunMed,SunU-Monash,7047,25
+2026-12,SunMed,South Quay-USJ 1,11278,25
+2026-12,SunMed,USJ 7,37567,25
+2026-12,SunU-Monash,Sunway-Setia Jaya,2444,25
+2026-12,SunU-Monash,Mentari,2662,25
+2026-12,SunU-Monash,Sunway Lagoon,5771,25
+2026-12,SunU-Monash,SunMed,5471,25
+2026-12,SunU-Monash,SunU-Monash,3190,25
+2026-12,SunU-Monash,South Quay-USJ 1,13031,25
+2026-12,SunU-Monash,USJ 7,33386,25
+2026-12,South Quay-USJ 1,Sunway-Setia Jaya,2104,25
+2026-12,South Quay-USJ 1,Mentari,2421,25
+2026-12,South Quay-USJ 1,Sunway Lagoon,7697,25
+2026-12,South Quay-USJ 1,SunMed,11065,25
+2026-12,South Quay-USJ 1,SunU-Monash,14549,25
+2026-12,South Quay-USJ 1,South Quay-USJ 1,903,25
+2026-12,South Quay-USJ 1,USJ 7,23364,25
+2026-12,USJ 7,Sunway-Setia Jaya,9397,25
+2026-12,USJ 7,Mentari,10364,25
+2026-12,USJ 7,Sunway Lagoon,38814,25
+2026-12,USJ 7,SunMed,34336,25
+2026-12,USJ 7,SunU-Monash,31170,25
+2026-12,USJ 7,South Quay-USJ 1,22587,25
+2026-12,USJ 7,USJ 7,0,25
