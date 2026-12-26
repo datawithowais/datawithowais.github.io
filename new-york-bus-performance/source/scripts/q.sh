@@ -1,0 +1,3 @@
+# usage: q.sh id out  key=val...
+id=$1; out=$2; shift 2; a=(); for x in "$@"; do a+=(--data-urlencode "$x"); done
+curl -s -m 100 -G "https://data.ny.gov/resource/$id.json" "${a[@]}" -o $out; echo "$out $(wc -c <$out) $(head -c 160 $out)"

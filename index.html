@@ -15,7 +15,7 @@
 <meta name="author" content="Muhammad Owais">
 <meta name="keywords" content="transportation data scientist, transit data scientist, public transport analytics, GTFS analysis, BRT, metro, electric bus, ridership forecasting, Sigmatecs, Muhammad Owais">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","jobTitle":"Senior Data Scientist Consultant","worksFor":{"@type":"Organization","name":"Sigmatecs"},"description":"Data scientist for public transport and mobility: GTFS schedule analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","email":"mailto:awaisafridi55@gmail.com","alumniOf":"Riphah International University","sameAs":["https://www.linkedin.com/in/muhammad-owais-962071292/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammad Owais","image":"https://datawithowais.github.io/muhammad-owais.jpg","jobTitle":"Senior Data Scientist Consultant","worksFor":{"@type":"Organization","name":"Sigmatecs"},"description":"Data scientist for public transport and mobility: GTFS schedule analysis, BRT and metro performance, electric bus feasibility and ridership forecasting.","url":"https://datawithowais.github.io/","email":"mailto:awaisafridi55@gmail.com","alumniOf":"Riphah International University","sameAs":["https://www.linkedin.com/in/muhammad-owais-962071292/","https://github.com/datawithowais","https://www.kaggle.com/awaisakhan"],"knowsAbout":["Public transport","Bus rapid transit","Metro systems","GTFS","Electric buses","Ridership forecasting","Data science"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -172,6 +172,9 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
   dl{grid-template-columns:1fr;gap:4px}
   dd{margin-bottom:12px}
 }
+.who{display:flex;align-items:center;gap:20px}.who img{width:112px;height:112px;border-radius:50%;object-fit:cover}.who strong{display:block;font-size:22px;color:var(--ink);font-weight:800;letter-spacing:-.01em;line-height:1.3}
+h1{margin-top:24px}
+@media(max-width:620px){.who img{width:84px;height:84px}.who{gap:16px}}
 .dsets{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
 .ds{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:16px;margin-top:16px}
 .ds th,.ds td{text-align:left;padding:10px 10px 8px 0;border-bottom:1px solid var(--rule);font-weight:400}
@@ -201,7 +204,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="role"><b>Senior Data Scientist Consultant</b> at Sigmatecs</p>
+      <div class="who"><img src="muhammad-owais.jpg" width="112" height="112" alt="Portrait of Muhammad Owais"><p class="role"><strong>Muhammad Owais</strong><b>Senior Data Scientist Consultant</b> at Sigmatecs</p></div>
       <h1>Public transport, measured properly.</h1>
       <p class="intro">I turn schedules, fare and vehicle data into clear answers on service, fleet and ridership. More than eleven years in bus rapid transit and bus operations, now applied to networks around the world.</p>
       <div class="cta">
@@ -328,6 +331,12 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
     <div class="group bus">
       <div class="group-title"><i style="background:var(--bus)"></i>Bus networks and demand</div>
       <ul class="stops">
+        <li><a class="stop" id="s-new-york" href="new-york-bus-performance/">
+          <span class="dot"></span>
+          <div><h3>The riders missing from New York's bus numbers</h3><p>Nearly half of riders do not pay, so the ridership figures leave them out. 345 routes ranked again by the people on board, with speed and reliability.</p></div>
+          <div class="fig"><b>46th to 5th</b><span>the Bx19, once everyone on board is counted</span></div>
+          <div class="thumb"><img src="new-york-bus-performance/preview.png" alt="" loading="lazy"></div>
+        </a></li>
         <li><a class="stop" id="s-chicago-routes" href="chicago-bus-performance/">
           <span class="dot"></span>
           <div><h3>Chicago Bus Route Performance</h3><p>A live dashboard: which routes are filling up, which are losing riders and which are quiet for the service they get. Every figure can be downloaded.</p></div>
@@ -354,7 +363,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
 <section class="band" id="datasets">
   <div class="wrap">
     <h2>Datasets</h2>
-    <p class="lede">18 open datasets for anyone who studies or runs public transport. Download them, check them and use them in your own work.</p>
+    <p class="lede">19 open datasets for anyone who studies or runs public transport. Download them, check them and use them in your own work.</p>
     <div class="dsets">
       <div>
         <div class="group-title"><i style="background:var(--metro)"></i>Metro and rail</div>
@@ -372,6 +381,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0;font-size:14px;color:var(
       <div>
         <div class="group-title"><i style="background:var(--bus)"></i>Bus and bus rapid transit</div>
         <table class="ds"><thead><tr><th>Dataset</th><th>Data</th><th>Charts</th><th>Results</th></tr></thead><tbody>
+          <tr><th scope="row">New York route performance</th><td><a href="new-york-bus-performance/data/route_performance.csv" download>CSV</a></td><td></td><td><a href="new-york-bus-performance/">Study</a></td></tr>
           <tr><th scope="row">Chicago route performance</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/chicago-bus-route-performance-2001-to-2026">Kaggle</a></td><td></td><td><a href="chicago-bus-performance/">Study</a></td></tr>
           <tr><th scope="row">Chicago ridership forecasts</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/chicago-bus-ridership-forecasts-and-backtests">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/can-you-trust-chicago-bus-ridership-forecasts">Notebook</a></td><td><a href="cta-bus-ridership-forecast/output/report.html">Study</a></td></tr>
           <tr><th scope="row">Chicago forecast ranges</th><td><a href="https://www.kaggle.com/datasets/awaisakhan/chicago-bus-ridership-prediction-intervals">Kaggle</a></td><td><a href="https://www.kaggle.com/code/awaisakhan/when-chicago-bus-routes-miss-together">Notebook</a></td><td></td></tr>
