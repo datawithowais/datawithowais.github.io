@@ -18,6 +18,10 @@
 - [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
 
 ## Articles
+- [What time does the metro close? First and last trains in 54 systems](https://datawithowais.github.io/articles/metro-first-last-train-times/): Weekday first and last train times for 54 metro and urban rail systems, from Paris and Berlin to Dubai, Santiago and Toronto. Marseille closes first, at 21:30.
+- [The most frequent metro lines tend to have no driver](https://datawithowais.github.io/articles/most-frequent-metro-lines/): Trains leave every 80 seconds in Lille. Of the nine most frequent metro lines in 54 systems with open schedules, seven run without a driver.
+- [The fastest and slowest metros in 55 systems](https://datawithowais.github.io/articles/fastest-and-slowest-metros/): San Francisco’s BART averages 56 km/h with stops. The Paris Metro manages 26. What decides how fast a metro feels, with the figure for every system.
+- [Where the metro almost disappears on Sunday](https://datawithowais.github.io/articles/sunday-metro-service/): The typical metro runs about seven Sunday trains for every ten on a weekday. In some cities it is fewer than five. Figures for 46 systems.
 - [Bus ridership in 2026: New York and Chicago grew while London shrank](https://datawithowais.github.io/articles/bus-ridership-2026/): Weekday bus riders rose 3.7% in New York and 2.3% in Chicago in a year, while London’s bus journeys fell 3%. A look at four systems with open data.
 - [The ten slowest busy bus routes in London](https://datawithowais.github.io/articles/slowest-london-bus-routes/): Route 22 from Putney Common to Oxford Circus is scheduled at 5.6 mph. These are the ten slowest London bus routes with at least 5,000 riders a day.
 - [The fullest London bus routes at their busiest hour](https://datawithowais.github.io/articles/fullest-london-buses-rush-hour/): On route 117, 92% of places are taken for a whole hour in the morning. The ten London bus routes that get fullest, where it happens and when.
