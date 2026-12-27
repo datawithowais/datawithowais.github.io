@@ -13,7 +13,7 @@ Pick the one with the clearest real finding. Vary city and subject from day to d
 - [ ] The London routes that gained riders, and why some gains are only route changes
 - [ ] London's Superloop express routes compared (no 2023 figure for SL1 to SL5 and SL10)
 - [ ] London night buses: which carry the most people
-- [ ] When London travels by bus: the day hour by hour (riders_by_hour.csv)
+- [x] When London travels by bus: the day hour by hour (riders_by_hour.csv) (2026-12-27)
 - [ ] London routes that most often leave late (on_time_pct, low frequency routes)
 ## New York (new-york-bus-performance/data/)
 - [ ] New York bus routes that became faster since 2019
