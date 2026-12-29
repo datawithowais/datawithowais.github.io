@@ -18,6 +18,9 @@
 - [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
 
 ## Articles
+- [Rapid KL ridership: how many people use it each day?](https://datawithowais.github.io/articles/rapid-kl-ridership/): Rapid KL carried 1.16 million passengers a day in the year to November 2026. Figures by line, by year and the busiest day, from official data.
+- [What is the busiest bus route in London, New York and Chicago?](https://datawithowais.github.io/articles/busiest-bus-routes/): Route 18 in London, the M15 Select in New York and route 53 in Chicago. Weekday passengers for the top five in each city, from open data.
+- [Which city has the most metro stations?](https://datawithowais.github.io/articles/city-with-most-metro-stations/): Seoul has the most metro stations of any city, 527 on the map, ahead of New York and Shenzhen. The top cities, and why other lists disagree.
 - [When are London buses busiest? The afternoon matches the morning rush](https://datawithowais.github.io/articles/london-bus-busiest-time-of-day/): London weekday bus boardings peak from 3.15pm to 4.15pm, only 2% above the morning high. Counting by clock hour makes the gap look much larger.
 - [Chicago lost more bus riders before 2020 than it is still missing](https://datawithowais.github.io/articles/chicago-bus-riders-lost-before-2020/): Weekday bus boardings in Chicago fell by 274,000 from 2008 to 2019. The gap between 2019 and 2026 is smaller, even allowing for a new way of counting.
 - [What time does the metro close? First and last trains in 54 systems](https://datawithowais.github.io/articles/metro-first-last-train-times/): Weekday first and last train times for 54 metro and urban rail systems, from Paris and Berlin to Dubai, Santiago and Toronto. Marseille closes first, at 21:30.
