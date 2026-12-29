@@ -1,5 +1,17 @@
 [
  {
+  "slug": "what-is-brt",
+  "title": "What is BRT? Bus rapid transit explained with real figures",
+  "desc": "BRT means bus rapid transit: a bus line built to work like a metro. What makes one, how fast it is, and how it compares with light rail and metro.",
+  "t": "2026-12-29T04:26:20Z"
+ },
+ {
+  "slug": "what-is-light-rail",
+  "title": "What is light rail, and how is it different from a metro?",
+  "desc": "Light rail is an electric city railway that can run in the street or on its own track. How it differs from a tram and a metro, with real speeds.",
+  "t": "2026-12-29T04:26:19Z"
+ },
+ {
   "slug": "rapid-kl-ridership",
   "title": "Rapid KL ridership: how many people use it each day?",
   "desc": "Rapid KL carried 1.16 million passengers a day in the year to November 2026. Figures by line, by year and the busiest day, from official data.",
@@ -109,8 +121,8 @@
  },
  {
   "slug": "electric-bus-range",
-  "title": "Can an electric bus cover a full day of service?",
-  "desc": "Tested on 2,306 daily bus duties in Bogotá. With 250 km of usable range, 94% work on overnight charging alone. At 200 km it falls to 53%.",
+  "title": "How far can an electric bus go on one charge?",
+  "desc": "A bus with a 350 kWh battery goes about 215 km on one charge when new and 172 km when the battery has aged. How to work it out, with a real test.",
   "t": "2026-12-26T15:35:00Z"
  }
 ]
