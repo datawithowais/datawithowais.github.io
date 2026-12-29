@@ -18,6 +18,7 @@
 - [Chicago bus ridership forecast](https://datawithowais.github.io/cta-bus-ridership-forecast/output/report.html): daily forecasts tested against simple rules
 
 ## Articles
+- [How much does an electric bus cost?](https://datawithowais.github.io/articles/electric-bus-cost/): Recent contracts put a new electric city bus at 1.25 to 1.53 million dollars in the United States. What the price leaves out, and the cost of charging.
 - [How far can an electric bus go on one charge?](https://datawithowais.github.io/articles/electric-bus-range/): A bus with a 350 kWh battery goes about 215 km on one charge when new and 172 km when the battery has aged. How to work it out, with a real test.
 - [What is BRT? Bus rapid transit explained with real figures](https://datawithowais.github.io/articles/what-is-brt/): BRT means bus rapid transit: a bus line built to work like a metro. What makes one, how fast it is, and how it compares with light rail and metro.
 - [What is light rail, and how is it different from a metro?](https://datawithowais.github.io/articles/what-is-light-rail/): Light rail is an electric city railway that can run in the street or on its own track. How it differs from a tram and a metro, with real speeds.
