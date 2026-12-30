@@ -53,6 +53,7 @@
 
 ## Bus maps
 - [London bus map](https://datawithowais.github.io/london-bus-map/): 670 routes, stops in order, live buses
+- [One day of New York's buses](https://datawithowais.github.io/new-york-buses-24-hours/): moving map of 55,159 bus trips on 345 routes, minute by minute
 - [New York bus map](https://datawithowais.github.io/new-york-bus-map/): 345 routes, stops in order, riders and speed
 
 ## Data
