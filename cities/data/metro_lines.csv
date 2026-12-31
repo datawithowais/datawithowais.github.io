@@ -1,0 +1,1391 @@
+﻿line_id,city,country,system_type,line_name,line_colour,stations,length_km_straight,first_station,last_station
+abuja-L01,Abuja,Nigeria,light rail,Blue Line,,5,15.7,Gbazango,Idu
+abuja-L02,Abuja,Nigeria,light rail,Yellow Line,,8,24.1,Abuja Metro,Airport
+adana-L01,Adana,Turkey,metro,M1,,9,12.4,Akıncılar,Hastane
+addis-ababa-L01,Addis Ababa,Ethiopia,light rail,E-W,,22,16.6,Tor Hailoch,Ayat
+addis-ababa-L02,Addis Ababa,Ethiopia,light rail,S-N,,22,15.7,Kality,Menelik II Square
+ahmedabad-L01,Ahmedabad,India,metro,Line 1,,18,18.5,Vastral Gam,Thaltej Gam
+ahmedabad-L02,Ahmedabad,India,metro,Line 2,,14,15.5,APMC,Motera Stadium
+ahmedabad-L03,Ahmedabad,India,metro,Line 3,#FFFF00,21,21.0,Mahatma Mandir,Motera Stadium
+ahmedabad-L04,Ahmedabad,India,metro,Line 4,,3,3.9,GIFT City,GNLU
+algiers-L01,Algiers,Algeria,metro,L1,#659acd,19,15.6,Place des Martyrs,El-Harrach Center
+almaty-L01,Almaty,Kazakhstan,metro,Line 1,,12,15.3,Raiymbek batyr,Qalqaman
+altea-L01,Altea,Spain,light rail,L9,#706e6d,17,45.1,Benidorm,Dénia
+amsterdam-L01,Amsterdam,Netherlands,metro,Line 50,#29AB4D,20,18.7,Gein,Isolatorweg
+amsterdam-L02,Amsterdam,Netherlands,metro,Line 51,#F69931,19,17.1,Centraal,Isolatorweg
+amsterdam-L03,Amsterdam,Netherlands,metro,Line 52,#00ADEF,8,9.1,Noord,Zuid
+amsterdam-L04,Amsterdam,Netherlands,metro,Line 53,#FF0000,14,10.6,Centraal,Gaasperplas
+amsterdam-L05,Amsterdam,Netherlands,metro,Line 54,#FCFB05,15,11.8,Centraal,Gein
+ankara-L01,Ankara,Turkey,metro,Line A,#056D2E,11,7.7,AŞTİ,Dikimevi
+ankara-L02,Ankara,Turkey,metro,M1 Batıkent,#BF0E1C,12,13.8,Batıkent,15 Temmuz Kızılay Millî İrade
+ankara-L03,Ankara,Turkey,metro,M1 Kızılay,#BF0E1C,12,13.8,15 Temmuz Kızılay Millî İrade,Batıkent
+ankara-L04,Ankara,Turkey,metro,M2 Koru,#BF0E1C,12,15.7,Koru,15 Temmuz Kızılay Millî İrade
+ankara-L05,Ankara,Turkey,metro,M2 Kızılay,#BF0E1C,12,15.7,15 Temmuz Kızılay Millî İrade,Koru
+ankara-L06,Ankara,Turkey,metro,M3 Batıkent,#BF0E1C,12,15.0,Batıkent,OSB-Törekent
+ankara-L07,Ankara,Turkey,metro,M3 OSB Törekent,#BF0E1C,12,15.0,OSB-Törekent,Batıkent
+ankara-L08,Ankara,Turkey,metro,M4 Kızılay,#EDAF2E,12,11.2,15 Temmuz Kızılay Millî İrade,Şehitler
+ankara-L09,Ankara,Turkey,metro,M4 Şehitler/Gazino,#EDAF2E,12,11.2,Şehitler,15 Temmuz Kızılay Millî İrade
+arhus-L01,Århus,Denmark,light rail,L1,#30556E,19,62.5,Grenaa,Aarhus H
+arhus-L02,Århus,Denmark,light rail,L2,#30556E,36,41.2,Lystrup,Odder
+astana-L01,Astana,Kazakhstan,light rail,Line LRT,#7ae7b4,18,20.4,Nurly Zhol,Airport
+astana-L02,Astana,Kazakhstan,light rail,Tarlan Astana,#7ae7b4,18,20.4,Airport,Nurly Zhol
+athens-L01,Athens,Greece,metro,Line 1,#007A33,24,24.1,Piraeus,Kifissia
+athens-L02,Athens,Greece,metro,Line 2,#DA291C,20,17.0,Elliniko,Anthoupoli
+athens-L03,Athens,Greece,metro,Line 3,#10069F,27,43.6,Dimotiko Theatro,Athens Airport
+atlanta-L01,Atlanta,United States,metro,MARTA Blue Line,#0274BA,15,23.1,Hamilton E. Holmes,Indian Creek
+atlanta-L02,Atlanta,United States,metro,MARTA Gold Line,#F67705,18,34.5,Doraville,Airport
+atlanta-L03,Atlanta,United States,metro,MARTA Green Line,#009544,10,15.2,Bankhead,Avondale
+atlanta-L04,Atlanta,United States,metro,MARTA Red Line,#CC0000,19,36.3,North Springs,Airport
+atlanta-L05,Atlanta,United States,metro,SkyTrain line,,3,1.9,Airport,Rental Car Center
+atlanta-L06,Atlanta,United States,metro,The Plane Train,,8,2.1,Domestic Terminal,F Gates & International Terminal
+baku-L01,Baku,Azerbaijan,metro,Line 1,,13,19.0,Icherisheher,Hazi Aslanov
+baku-L02,Baku,Azerbaijan,metro,Line 2,,8,10.8,Dərnəgül,Nizami
+baku-L03,Baku,Azerbaijan,metro,Line 3,,4,4.5,Khojasan,8 Noyabr
+baltimore-L01,Baltimore,United States,metro,LR,#00aeef,35,45.1,Hunt Valley,BWI Airport
+baltimore-L02,Baltimore,United States,metro,Line M,#00a651,14,22.0,Johns Hopkins Hospital,Owings Mills
+bangkok-L01,Bangkok,Thailand,metro,BTS Silom Line,#02817D,11,11.4,National Stadium,Bang Wa
+bangkok-L02,Bangkok,Thailand,metro,BTS Sukhumvit Line,#65B724,47,50.1,Khu Khot,Kheha
+bangkok-L03,Bangkok,Thailand,metro,Blue Line,#1E398D,38,45.2,Tha Phra,Lak Song
+bangkok-L04,Bangkok,Thailand,metro,Gold Line,#A58704,3,1.4,Krung Thon Buri,Khlong San
+bangkok-L05,Bangkok,Thailand,metro,Pink Line,#E76589,32,35.9,Nonthaburi Civic Center,Min Buri
+bangkok-L06,Bangkok,Thailand,metro,Purple Line,#893B90,16,19.7,Khlong Bang Phai,Tao Poon
+bangkok-L07,Bangkok,Thailand,metro,Yellow Line,#FFD400,23,28.4,Lat Phrao,Samrong
+barcelona-L01,Barcelona,Spain,metro,L1,#C8102E,30,19.4,Hospital de Bellvitge,Fondo
+barcelona-L02,Barcelona,Spain,metro,L10N,#02AEEC,6,4.8,La Sagrera,Gorg
+barcelona-L03,Barcelona,Spain,metro,L10S,#02AEEC,11,7.9,Collblanc,ZAL | Riu Vell
+barcelona-L04,Barcelona,Spain,metro,L11,#97D700,5,1.9,Trinitat Nova,Can Cuiàs
+barcelona-L05,Barcelona,Spain,metro,L2,#93328E,18,12.1,Paral·lel,Badalona Pompeu Fabra
+barcelona-L06,Barcelona,Spain,metro,L3,#43B02A,26,16.9,Trinitat Nova,Zona Universitària
+barcelona-L07,Barcelona,Spain,metro,L4,#F2A900,22,15.8,La Pau,Trinitat Nova
+barcelona-L08,Barcelona,Spain,metro,L5,#0072CE,27,18.0,Cornellà Centre,Vall d’Hebron | Sant Genís
+barcelona-L09,Barcelona,Spain,metro,L6,#797FBC,8,4.4,Barcelona-Plaça Catalunya,Sarrià
+barcelona-L10,Barcelona,Spain,metro,L7,#B2600B,7,3.8,Barcelona-Plaça Catalunya,Avinguda Tibidabo
+barcelona-L11,Barcelona,Spain,metro,L8,#E274AA,11,11.3,Barcelona-Plaça Espanya,Molí Nou | Ciutat Cooperativa
+barcelona-L12,Barcelona,Spain,metro,L9N,#FE5000,9,6.3,La Sagrera,Can Zam
+barcelona-L13,Barcelona,Spain,metro,L9S,#FE5000,15,14.8,Aeroport T1,Zona Universitària
+bari-L01,Bari,Italy,light rail,FM2,#FFC100,8,16.1,Bari Centrale,Bitonto Centrale
+beau-bassin-rose-hill-L01,Beau Bassin-Rose Hill,Mauritius,light rail,Metro Express,,22,26.4,Curepipe Central,Place d'Armes
+beijing-L01,Beijing,China,metro,Line 1,#A12830,35,49.6,Universal Resort,Pingguoyuan
+beijing-L02,Beijing,China,metro,Line 1E,,15,21.2,Sihui,Universal Resort
+beijing-L03,Beijing,China,metro,Line 2,#00529b,18,21.8,Xizhimen,Xizhimen
+beijing-L04,Beijing,China,metro,Line 3,#D90627,10,13.3,Dongbabei,Dongsi Shitiao
+beijing-L05,Beijing,China,metro,Line 4,#008994,35,46.7,Tiangongyuan,Anheqiaobei
+beijing-L06,Beijing,China,metro,Line 4S,#007E84,11,17.7,Xin'Gong,Tiangongyuan
+beijing-L07,Beijing,China,metro,Line 5,#ae005f,23,26.6,Tiantongyuan North,Songjiazhuang
+beijing-L08,Beijing,China,metro,Line 6,#BB8900,36,53.1,Luyang,Jin'anqiao
+beijing-L09,Beijing,China,metro,Line 7,#FFC66E,30,37.6,Universal Resort,Beijing West
+beijing-L10,Beijing,China,metro,Line 8,#00997A,35,45.7,Yinghai,Zhuxinzhuang
+beijing-L11,Beijing,China,metro,Line 9,#87D300,13,15.2,Guogongzhuang,National Library
+beijing-L12,Beijing,China,metro,Line 10,#178ABB,45,54.7,Xiju,Xiju
+beijing-L13,Beijing,China,metro,Line 11,#ED796A,4,2.9,Moshikou,Shougang Park
+beijing-L14,Beijing,China,metro,Line 12,#9B5A1A,20,26.3,Dongbabei,Sijiqing Qiao
+beijing-L15,Beijing,China,metro,Line 13,#F9E700,17,37.8,Dongzhimen,Xizhimen
+beijing-L16,Beijing,China,metro,Line 14,#D4A7A1,33,44.0,Shan'gezhuang,Zhangguozhuang
+beijing-L17,Beijing,China,metro,Line 15,#653279,20,38.2,Qinghua Donglu Xikou,Fengbo
+beijing-L18,Beijing,China,metro,Line 16,#6DA843,30,45.7,Beianhe,Wanpingcheng
+beijing-L19,Beijing,China,metro,Line 17,#00A9A9,20,45.8,Future Science City North,Jiahuihu
+beijing-L20,Beijing,China,metro,Line 18,#5554a2,6,16.4,Malianwa,Tiantongyuandong
+beijing-L21,Beijing,China,metro,Line 19,#D6AAC1,10,19.5,Mudanyuan,Xin'Gong
+beijing-L22,Beijing,China,metro,Line 22,#D4A7A1,20,72.7,Hongmiao,Pinggu
+beijing-L23,Beijing,China,metro,Line 24,#D61572,14,21.2,Songjiazhuang,Yizhuang
+beijing-L24,Beijing,China,metro,Line 25N,#D85F26,16,29.3,Dongguantou South,Yancun East
+beijing-L25,Beijing,China,metro,Line 25S,,9,12.4,Yancun East,Yanshan
+beijing-L26,Beijing,China,metro,Line 27,#D47DAA,20,40.4,Changping Xishankou,Jimenqiao
+beijing-L27,Beijing,China,metro,Daxing Airport Express,#3F48CC,3,37.2,Caoqiao,Daxing Airport
+beijing-L28,Beijing,China,metro,Daxingjichangxian,,3,37.2,Daxing Airport,Caoqiao
+beijing-L29,Beijing,China,metro,S1,,8,8.8,Shichang,Pingguoyuan
+beijing-L30,Beijing,China,metro,Subway Airport Express,#9B91B1,5,24.8,Beixinqiao,Capital Airport Terminal 2
+beijing-L31,Beijing,China,metro,Xijiaoxian,,6,8.3,Bagou,Fragrant Hills
+belo-horizonte-L01,Belo Horizonte,Brazil,metro,Line 1,#FF7400,21,27.1,Novo Eldorado,Vilarinho
+bengaluru-L01,Bengaluru,India,metro,Green Line,#009933,32,31.6,Silk Institute,Madavara
+bengaluru-L02,Bengaluru,India,metro,Pink Line,#FF49A7,6,6.5,S.G. Palya,Kalena Agrahara
+bengaluru-L03,Bengaluru,India,metro,Purple Line,#8e24aa,37,40.4,Whitefield,Challaghatta
+bengaluru-L04,Bengaluru,India,metro,Yellow Line,,16,17.5,Rashtreeya Vidyalaya Road,Delta Electronics Bommasandra
+bergen-L01,Bergen,Norway,light rail,Line 1,#BF4525,27,18.2,Byparken,Bergen lufthavn
+bergen-L02,Bergen,Norway,light rail,Line 2,#BF4525,9,8.0,Fyllingsdalen terminal,Kaigaten
+bergen-L03,Bergen,Norway,light rail,Bybanen til Fyllingsdalen,,6,8.6,Kristianborg,Fløen
+berlin-L01,Berlin,Germany,metro,S-Bahn Circle Line,#9F4C37,27,35.4,Gesundbrunnen,Gesundbrunnen
+berlin-L02,Berlin,Germany,metro,S1,#D474AE,35,50.3,Oranienburg,Wannsee
+berlin-L03,Berlin,Germany,metro,S2,#018A47,28,45.3,Bernau,Blankenfelde
+berlin-L04,Berlin,Germany,metro,S25,#018A47,27,38.0,Hennigsdorf,Teltow Stadt
+berlin-L05,Berlin,Germany,metro,S26,#018A47,21,26.3,Teltow Stadt,Blankenburg
+berlin-L06,Berlin,Germany,metro,S3,#055A99,30,43.8,Erkner,Spandau
+berlin-L07,Berlin,Germany,metro,S46,#BA8A4D,23,39.5,Königs Wusterhausen,Westend
+berlin-L08,Berlin,Germany,metro,S47,#BA8A4D,9,14.3,Südkreuz,Spindlersfeld
+berlin-L09,Berlin,Germany,metro,S5,#F25721,30,48.1,Strausberg Nord,Westkreuz
+berlin-L10,Berlin,Germany,metro,S7,#8070B7,29,45.6,Ahrensfelde,Potsdam Hauptbahnhof
+berlin-L11,Berlin,Germany,metro,S75,#8070B7,10,13.8,Ostbahnhof,Wartenberg
+berlin-L12,Berlin,Germany,metro,S8,#52B447,26,55.0,Birkenwerder,Wildau
+berlin-L13,Berlin,Germany,metro,S85,#52B447,27,45.4,Frohnau,Flughafen BER
+berlin-L14,Berlin,Germany,metro,S9,#9A3052,30,45.5,Flughafen BER,Spandau
+berlin-L15,Berlin,Germany,metro,U1,#7DAD4C,13,8.6,Uhlandstraße,Warschauer Straße
+berlin-L16,Berlin,Germany,metro,U2,#DA421E,29,19.8,Pankow,Ruhleben
+berlin-L17,Berlin,Germany,metro,U3,#16683D,24,18.2,Krumme Lanke,Warschauer Straße
+berlin-L18,Berlin,Germany,metro,U4,#F0D722,5,2.8,Innsbrucker Platz,Nollendorfplatz
+berlin-L19,Berlin,Germany,metro,U5,#7E5330,26,21.3,Hauptbahnhof,Hönow
+berlin-L20,Berlin,Germany,metro,U6,#8C6DAB,24,15.5,Alt-Mariendorf,Kurt-Schumacher-Platz
+berlin-L21,Berlin,Germany,metro,U7,#528DBA,40,30.6,Rudow,Rathaus Spandau
+berlin-L22,Berlin,Germany,metro,U8,#224F86,24,17.5,Hermannstraße,Wittenau
+berlin-L23,Berlin,Germany,metro,U9,#F3791D,18,12.3,Osloer Straße,Rathaus Steglitz
+bhopal-L01,Bhopal,India,metro,Line 1,#FB4F14,8,5.6,AIIMS,Subhash Nagar
+bielefeld-L01,Bielefeld,Germany,metro,Line 1,,22,10.6,Senne,Schildesche
+bielefeld-L02,Bielefeld,Germany,metro,Line 2,,21,10.9,Altenhagen,Sieker
+bielefeld-L03,Bielefeld,Germany,metro,Line 3,,11,4.7,Babenhausen Süd,Dürkopp Tor 6
+bielefeld-L04,Bielefeld,Germany,metro,Line 4,,19,9.4,Lohmannshof,Stieghorst
+bilbao-L01,Bilbao,Spain,metro,L1,,29,25.8,Plentzia,Etxebarri
+bilbao-L02,Bilbao,Spain,metro,L2,,25,19.2,Basauri,Kabiezes
+bilbao-L03,Bilbao,Spain,metro,L3,#E3007D,7,4.6,Matiko,Kukullaga
+bochum-L01,Bochum,Germany,metro,U35,#294488,22,14.5,Hustadt,Schloss Strünkede
+boston-L01,Boston,United States,metro,MBTA Blue Line,#003DA5,10,9.2,Bowdoin,Wonderland
+boston-L02,Boston,United States,metro,MBTA Green Line,#00843D,69,43.9,Riverside,Union Square
+boston-L03,Boston,United States,metro,MBTA Orange Line,#ED8B00,20,17.7,Oak Grove,Forest Hills
+boston-L04,Boston,United States,metro,MBTA Red Line,#DA291C,19,31.4,Ashmont/Peabody Square,Alewife
+boston-L05,Boston,United States,metro,Mattapan line,#DA291C,8,3.9,Ashmont/Peabody Square,Mattapan
+brasilia-L01,Brasília,Brazil,metro,Laranja line,#EB9710,18,25.3,Central,Samambaia
+brasilia-L02,Brasília,Brazil,metro,Verde,#076C57,23,30.4,Central,Ceilândia
+brescia-L01,Brescia,Italy,metro,Metropolitana line,#ed1c24,17,12.6,Prealpino,Sant'Eufemia - Buffalora
+brussels-L01,Brussels,Belgium,metro,Line 1,#B5378C,21,11.9,Gare de l'Ouest - Weststation,Stockel - Stokkel
+brussels-L02,Brussels,Belgium,metro,Line 2,#ED6C23,19,10.1,Simonis,Elisabeth
+brussels-L03,Brussels,Belgium,metro,Line 5,#F6A90B,28,16.6,Erasme - Erasmus,Herrmann-Debroux
+brussels-L04,Brussels,Belgium,metro,Line 6,#0066A3,26,15.1,Roi Baudouin - Koning Boudewijn,Elisabeth
+bucharest-L01,Bucharest,Romania,metro,M1,#FFFF00,22,26.2,Pantelimon,Dristor 2
+bucharest-L02,Bucharest,Romania,metro,M2,#003399,15,18.8,Tudor Arghezi,Pipera
+bucharest-L03,Bucharest,Romania,metro,M3,#BC1725,16,21.7,Preciziei,Anghel Saligny
+bucharest-L04,Bucharest,Romania,metro,M4,#006633,8,7.1,Gara de Nord 2,Străulești
+bucharest-L05,Bucharest,Romania,metro,M5,#FF8040,10,6.5,Râul Doamnei,Eroilor
+budapest-L01,Budapest,Hungary,metro,H5,#8A236C,18,22.3,Szentendre,Batthyány tér
+budapest-L02,Budapest,Hungary,metro,H6,#7B4400,22,38.9,Ráckeve,Közvágóhíd
+budapest-L03,Budapest,Hungary,metro,H7,#EE7101,6,6.4,Boráros tér,Csepel
+budapest-L04,Budapest,Hungary,metro,H8,#ED6E86,20,23.8,Gödöllő,Örs vezér tere
+budapest-L05,Budapest,Hungary,metro,H9,#ED6E86,12,10.6,Csömör,Örs vezér tere
+budapest-L06,Budapest,Hungary,metro,M1,#FFD800,11,4.0,Vörösmarty tér,Mexikói út
+budapest-L07,Budapest,Hungary,metro,M2,#E41F18,11,9.6,Déli pályaudvar,Örs vezér tere
+budapest-L08,Budapest,Hungary,metro,M3,#005CA5,20,16.2,Kőbánya-Kispest,Újpest-központ
+budapest-L09,Budapest,Hungary,metro,M4,#4CA22F,10,6.5,Kelenföld vasútállomás,Keleti pályaudvar
+budapest-L10,Budapest,Hungary,metro,Skanzenvasút,,6,1.8,Főbejárat,Néprajzi látványtár
+buenos-aires-L01,Buenos Aires,Argentina,metro,Line A,#1CA4CB,18,10.9,Plaza de Mayo,San Pedrito
+buenos-aires-L02,Buenos Aires,Argentina,metro,Line B,#C20924,17,11.8,Leandro N. Alem,Juan Manuel de Rosas
+buenos-aires-L03,Buenos Aires,Argentina,metro,Line C,#003EA1,10,5.3,Retiro,Constitución
+buenos-aires-L04,Buenos Aires,Argentina,metro,Line D,#217861,16,10.2,Catedral,Congreso de Tucumán
+buenos-aires-L05,Buenos Aires,Argentina,metro,Line E,#6B297E,18,11.5,Plaza de los Virreyes - Eva Perón,Retiro
+buenos-aires-L06,Buenos Aires,Argentina,metro,Line H,#F4CC21,12,7.7,Facultad de Derecho - Julieta Lanteri,Hospitales
+buenos-aires-L07,Buenos Aires,Argentina,metro,TC,#37bbed,11,14.8,Avenida Maipú,Delta
+buffalo-L01,Buffalo,United States,light rail,Line Metro,#004990,14,10.3,DL&W,University
+bursa-L01,Bursa,Turkey,metro,B1,,21,18.3,Geçit/Balat,Arabayatağı
+bursa-L02,Bursa,Turkey,metro,B2,,32,30.1,Üniversite,Kestel
+busan-L01,Busan,South Korea,metro,Line 1,#F06A00,40,37.6,Nopo,Dadaepo Beach
+busan-L02,Busan,South Korea,metro,Line 2,#81BF48,43,43.0,Jangsan,Yangsan
+busan-L03,Busan,South Korea,metro,Line 3,#BB8C00,17,17.4,Suyeong,Daejeo
+busan-L04,Busan,South Korea,metro,Line 4,#217DCB,14,11.3,Minam,Anpyeong
+busan-L05,Busan,South Korea,metro,Busan–Gimhae Light Rail Transit,#8652A1,21,21.4,Sasang,Kaya University
+cagliari-L01,Cagliari,Italy,light rail,Line 1,,11,7.3,Repubblica,Policlinico
+cagliari-L02,Cagliari,Italy,light rail,Line 2,,3,4.7,Settimo San Pietro,Selargius Camelie
+cairo-L01,Cairo,Egypt,metro,Line 1,#0000FF,35,41.9,Helwan,New El-Marg
+cairo-L02,Cairo,Egypt,metro,Line 2,#FF7000,20,19.4,Al-Mounib,Shobra Al-Kheima
+cairo-L03,Cairo,Egypt,metro,Line 3,#00AF23,35,40.3,Adly Mansour,El-Dabaa Axis
+cairo-L04,Cairo,Egypt,metro,East Nile line,#00309A,22,49.5,Cairo Stadium Monorail,Justice City
+cairo-L05,Cairo,Egypt,metro,MiniMetro,,4,1.8,TB1,TB2 & TB3
+calgary-L01,Calgary,Canada,light rail,Line 201,,28,35.8,Tuscany,Somerset–Bridlewood
+calgary-L02,Calgary,Canada,light rail,Line 202,,25,25.7,69 Street,Saddletowne
+canberra-L01,Canberra,Australia,light rail,Line 1,#343F4B,14,11.5,Alinga Street,Gungahlin Place
+caracas-L01,Caracas,Venezuela,metro,CAT,#008f75,3,0.9,Petare,5 de Julio
+caracas-L02,Caracas,Venezuela,metro,L1,#ff7400,22,19.2,Palo Verde,Propatria
+caracas-L03,Caracas,Venezuela,metro,L2,#00dc3c,13,17.7,Zoológico,El Silencio
+caracas-L04,Caracas,Venezuela,metro,L3,#0887ff,9,9.4,Plaza Venezuela,La Rinconada
+caracas-L05,Caracas,Venezuela,metro,L4,#fff000,16,21.3,Las Adjuntas,Zona Rental
+caracas-L06,Caracas,Venezuela,metro,T1,,5,10.3,Independencia,Las Adjuntas
+catania-L01,Catania,Italy,metro,Line 1,,12,7.8,Stesicoro,Monte Po
+changchun-L01,Changchun,China,metro,Line 1,#e50011,18,22.1,North Ring Road,Xingqi Lu
+changchun-L02,Changchun,China,metro,Line 2,#3b6a96,27,34.7,Automobile Park,Wukaihe Dajie
+changchun-L03,Changchun,China,metro,Line 3,#009943,36,36.0,Puppet Regime Palace Museum,Wenyuan Dalu
+changchun-L04,Changchun,China,metro,Line 4,#7d4697,21,19.7,Changchun,Tianxin Road
+changchun-L05,Changchun,China,metro,Line 5,#A57823,18,18.0,Dongdaqiao Bridge,Zhuoyue Dajie
+changchun-L06,Changchun,China,metro,Line 6,#E88F99,22,27.3,Shuangfeng,Changchun Movie Wonderland
+changchun-L07,Changchun,China,metro,Line 7,#A5308C,19,21.5,Automobile Park,East Ring Road
+changchun-L08,Changchun,China,metro,Line 8,#25b7bc,12,11.9,North Ring Road,Guangtong Road
+changsha-L01,Changsha,China,metro,Line 1,#E60012,25,32.6,Jinpenqiu,Shangshuangtang
+changsha-L02,Changsha,China,metro,Line 2,#00AFEC,32,35.3,Longhuling,Guangda
+changsha-L03,Changsha,China,metro,Line 3,#ABCD03,33,51.1,Guangsheng,Xiangtan North
+changsha-L04,Changsha,China,metro,Line 4,#920783,25,31.0,Guanziling,Dujiaping
+changsha-L05,Changsha,China,metro,Line 5,#FFE200,18,21.3,Shuiduhe,Maozhutang
+changsha-L06,Changsha,China,metro,Line 6,#005BAC,34,45.5,Huanghua Airport T1 & T2,Xiejiaqiao
+changsha-L07,Changsha,China,metro,Changsha Dawangshan SkyShuttle,#008080,9,6.8,Shantang,Guanyingang
+changsha-L08,Changsha,China,metro,Changsha Maglev Express,#F891A5,3,15.7,Changsha Huanghua International Airport,Changshanan
+changzhou-L01,Changzhou,China,metro,Line 1,#cd5c5c,29,32.6,Forest Park,Nan Xia Shu
+changzhou-L02,Changzhou,China,metro,Line 2,#529fc9,15,18.0,Qinfeng Park,Wuyi Road
+charleroi-L01,Charleroi,Belgium,light rail,M1,#E5442E,24,16.9,Gare Centrale,Monument
+charleroi-L02,Charleroi,Belgium,light rail,M2,#489224,24,17.0,Monument,Gare Centrale
+charleroi-L03,Charleroi,Belgium,light rail,M3,#FFCF06,27,13.5,Faubourg de Bruxelles,Gare Centrale
+charleroi-L04,Charleroi,Belgium,light rail,M4,#84C8EB,14,7.8,Gare Centrale,Soleilmont
+charlotte-L01,Charlotte,United States,light rail,LYNX Blue Line,,26,29.1,UNC Charlotte–Main,I-485/South Boulevard
+chemnitz-L01,Chemnitz,Germany,light rail,C11,,20,21.1,Stollberg,Chemnitz Hauptbahnhof
+chemnitz-L02,Chemnitz,Germany,light rail,C13,,36,52.5,Aue,Burgstädt
+chemnitz-L03,Chemnitz,Germany,light rail,C14,,29,39.9,Thalheim,Mittweida
+chemnitz-L04,Chemnitz,Germany,light rail,C15,,18,26.0,Technopark,Hainichen
+chengdu-L01,Chengdu,China,metro,Line 1,#10069F,35,38.8,Weijianian,Science City
+chengdu-L02,Chengdu,China,metro,Line 2,#FF5C39,33,39.4,Xipu,Longquanyi
+chengdu-L03,Chengdu,China,metro,Line 3,#D40F7D,37,46.6,Chengdu Medical College,Shuangliu West
+chengdu-L04,Chengdu,China,metro,Line 4,#44AF52,30,40.8,Wansheng,Xihe
+chengdu-L05,Chengdu,China,metro,Line 5,#BB29BB,41,46.5,Huagui Road,Huilong
+chengdu-L06,Chengdu,China,metro,Line 6,#B36924,56,65.3,Wangcong Temple,Lanjiagou
+chengdu-L07,Chengdu,China,metro,Line 7,#6AD1E3,31,37.6,Cuijiadian,Cuijiadian
+chengdu-L08,Chengdu,China,metro,Line 8,#88DD00,32,34.1,Guilong Road,Longgang
+chengdu-L09,Chengdu,China,metro,Line 9,#FFB81C,13,20.6,Financial City East,Huangtianba
+chengdu-L10,Chengdu,China,metro,Line 10,#003DA5,18,39.0,Wohou Shrine,Xinping
+chengdu-L11,Chengdu,China,metro,Line 13,#C5A900,21,27.8,Long'an,Wayaotan
+chengdu-L12,Chengdu,China,metro,Line 17,#80E0A7,21,29.1,Jiujiang North,Gaohong
+chengdu-L13,Chengdu,China,metro,Line 18,#006272,12,63.4,South,Tianfu International Airport North
+chengdu-L14,Chengdu,China,metro,Line 19,#5c88db,22,90.4,Tianfu International Airport North,Jinxing
+chengdu-L15,Chengdu,China,metro,Line 27,#00A3E0,22,23.4,Shifo,Shuxin Road
+chengdu-L16,Chengdu,China,metro,Line 30,#f63676,16,25.6,Longquanyi South,East of Terminal 2 of Shuangliu International Airport
+chennai-L01,Chennai,India,metro,Line 1,#3281c4,26,29.9,Chennai International Airport,Wimco Nagar Depot
+chennai-L02,Chennai,India,metro,Line 2,#53b848,17,19.7,St. Thomas Mount,Central Metro
+chennai-L03,Chennai,India,metro,Line 2A,,19,23.4,Chennai International Airport,Central Metro
+chennai-L04,Chennai,India,metro,Line 4,#FFDF00,11,14.7,Vadapalani,Poonamallee Bypass
+chennai-L05,Chennai,India,metro,Line 5,#FF0000,21,44.3,Alwarthirunagar,Villivakkam Metro
+chiba-L01,Chiba,Japan,monorail,Chiba Urban Monorail Line,#EA5413,18,13.6,Chiba-Minato,Chishirodai
+chiba-L02,Chiba,Japan,monorail,Yamaman Yukarigaoka Line,,6,3.8,Yūkarigaoka,Yūkarigaoka
+chicago-L01,Chicago,United States,metro,CTA Blue Line,#00A1DE,33,43.1,Forest Park,O'Hare
+chicago-L02,Chicago,United States,metro,CTA Brown Line,#62361b,26,16.0,Washington/Wells,Kimball
+chicago-L03,Chicago,United States,metro,CTA Green Line,#009b3a,30,31.7,Ashland/63rd,Harlem/Lake
+chicago-L04,Chicago,United States,metro,CTA Orange Line,#f9461c,15,17.7,Harold Washington Library-State/Van Buren,Midway
+chicago-L05,Chicago,United States,metro,CTA Pink Line,#E27EA6,21,15.7,Clark/Lake,54th/Cermak
+chicago-L06,Chicago,United States,metro,CTA Purple Line,#522398,26,24.5,Clark/Lake,Linden
+chicago-L07,Chicago,United States,metro,CTA Red Line,#c60c30,33,34.4,95th/Dan Ryan,Howard
+chicago-L08,Chicago,United States,metro,CTA Yellow Line,#F9E300,3,7.7,Dempster-Skokie,Howard
+chicago-L09,Chicago,United States,metro,Line ATS,#FC0200,5,3.6,Terminal 1,O'Hare Multi-Modal Facility
+chongqing-L01,Chongqing,China,metro,Line 1,#E4002B,25,41.8,Bishan,Chaotianmen
+chongqing-L02,Chongqing,China,metro,Line 1,#1974D2,15,14.8,Subway Line 1,Chengyu
+chongqing-L03,Chongqing,China,metro,Line 2,#007A33,25,29.0,Yudong,Jiaochangkou
+chongqing-L04,Chongqing,China,metro,Line 3,#003DA5,45,61.3,Yudong,Jiangbei Airport T2
+chongqing-L05,Chongqing,China,metro,Line 4,#DC8633,32,54.1,Shimahelijiao,Huangling
+chongqing-L06,Chongqing,China,metro,Line 5,#00A3E0,32,45.0,Tiaodeng,Yuegangbeilu
+chongqing-L07,Chongqing,China,metro,Line 6,#F67599,43,86.1,Beibei,Chayuan
+chongqing-L08,Chongqing,China,metro,Line 9,#862041,29,37.5,Huashigou,Gaotanyan
+chongqing-L09,Chongqing,China,metro,Line 10,#3C1053,26,40.4,Wangjiazhuang,Lanhua Road
+chongqing-L10,Chongqing,China,metro,Line 15,#0057B8,19,50.2,Jingkou,Liangjiang Movie City
+chongqing-L11,Chongqing,China,metro,Line 18,#2CD5C4,19,25.9,Tiaodeng South,Fuhua Road
+chongqing-L12,Chongqing,China,metro,4–Loop–5 Express,#C16C18,12,38.7,Tangjiatuo,Tiaodeng
+chongqing-L13,Chongqing,China,metro,Bitong Line,#0057B8,9,40.9,Tongliangxi,Bishan
+chongqing-L14,Chongqing,China,metro,JT,,7,25.8,Tiaodeng,Shengquansi
+chongqing-L15,Chongqing,China,metro,Loop line,#F2A900,33,47.1,Chongqing West,Chongqing West
+chuzhou-L01,Chuzhou,China,metro,Ningchuxian,#FF631B,10,41.3,Chahe,Chuzhou
+cleveland-L01,Cleveland,United States,metro,RTA Blue Line,,24,17.2,Warrensville–Van Aken,South Harbor
+cleveland-L02,Cleveland,United States,metro,RTA Green Line,,24,18.1,Green Road,South Harbor
+cleveland-L03,Cleveland,United States,metro,RTA Red Line,,18,29.1,Louis Stokes at Windermere,Airport
+cochabamba-L01,Cochabamba,Bolivia,light rail,Line A,,6,5.6,Cochabamba,Maica Chica
+cochabamba-L02,Cochabamba,Bolivia,light rail,Line R,,11,8.3,Cochabamba,Kiñiloma
+cochabamba-L03,Cochabamba,Bolivia,light rail,Line V,,25,27.1,Suticollo,Cochabamba
+copenhagen-L01,Copenhagen,Denmark,metro,Line 910,#00214D,8,7.0,Jægersborg,Nærum
+copenhagen-L02,Copenhagen,Denmark,metro,Bx,#adce6d,20,31.9,Høje Taastrup,Buddinge
+copenhagen-L03,Copenhagen,Denmark,metro,Line A,#00a4eb,36,72.9,Køge,Hillerød
+copenhagen-L04,Copenhagen,Denmark,metro,Line B,#50ae30,29,44.1,Farum,Høje Taastrup
+copenhagen-L05,Copenhagen,Denmark,metro,Line C,#f68b1f,32,53.2,Frederikssund,Klampenborg
+copenhagen-L06,Copenhagen,Denmark,metro,Line E,#7670b3,27,55.2,Holte,Køge
+copenhagen-L07,Copenhagen,Denmark,metro,Line F,#fcc019,12,11.3,Hellerup,København Syd
+copenhagen-L08,Copenhagen,Denmark,metro,Line H,#e63511,12,19.7,Ballerup,Østerport
+copenhagen-L09,Copenhagen,Denmark,metro,Line L,#32ac5c,29,25.5,Lundtofte,Ishøj
+copenhagen-L10,Copenhagen,Denmark,metro,M1,#008d41,15,13.0,Vanløse,Vestamager
+copenhagen-L11,Copenhagen,Denmark,metro,M2,#ffc600,16,13.4,Vanløse,Københavns Lufthavn
+copenhagen-L12,Copenhagen,Denmark,metro,M3,#ff0a0a,17,13.9,Aksel Møllers Have,Aksel Møllers Have
+copenhagen-L13,Copenhagen,Denmark,metro,M4,#009cd3,13,10.6,Orientkaj,København Syd
+daegu-L01,Daegu,South Korea,metro,Line 1,#D93F5C,35,36.6,Seolhwa·Myeonggok,Hayang
+daegu-L02,Daegu,South Korea,metro,Line 2,#00AA80,29,30.2,Munyang,Yeungnam University
+daegu-L03,Daegu,South Korea,metro,Line 3,#FFB100,30,22.3,Chilgok Kyungpook Nat'l Univ. Medical Center,Yongji
+daejeon-L01,Daejeon,South Korea,metro,Line 1,#007448,22,19.6,Banseok,Panam
+dalian-L01,Dalian,China,metro,Line 1,#42B227,22,25.1,Yaojia,Hekou（1haoxian）
+dalian-L02,Dalian,China,metro,Line 2,#0066A1,29,34.8,Haizhiyun,Dalianbeizhan（2haoxian）
+dalian-L03,Dalian,China,metro,Line 3,#dd00bb,18,58.7,Dalianzhan（3haoxian）,Golden Pebble Beach
+dalian-L04,Dalian,China,metro,Line 5,#E60012,18,22.7,Hutan Xinqu,Houguan
+dalian-L05,Dalian,China,metro,Line 12,#523E98,8,34.8,Hekou（12haoxian）,Lüshun New Port
+dalian-L06,Dalian,China,metro,Line 13,#FFE400,12,40.3,Jiuli,Pulandianzhenxingjie
+dallas-L01,Dallas,United States,light rail,Blue Line,#0275A4,22,47.1,UNT Dallas,Downtown Rowlett
+dallas-L02,Dallas,United States,light rail,Green Line,#00873F,24,43.1,North Carrollton/Frankford,Buckner
+dallas-L03,Dallas,United States,light rail,Orange Line,#CC6600,31,59.4,Parker Road,DFW Airport Terminal A
+dallas-L04,Dallas,United States,light rail,Red Line,#CC0000,25,42.6,Westmoreland,Parker Road
+delhi-L01,Delhi,India,metro,Line 1,#FF4040,29,32.6,Rithala,Shaheed Sthal
+delhi-L02,Delhi,India,metro,Line 1,#d8514d,12,20.9,Meerut South,Modipuram
+delhi-L03,Delhi,India,metro,Line 2,#FFDF00,37,45.5,Samaypur Badli,Millennium City Centre Gurugram
+delhi-L04,Delhi,India,metro,Line 3,#4169E1,50,53.9,Noida Electronic City,Dwarka Sector 21
+delhi-L05,Delhi,India,metro,Line 4,#4169e1,8,8.0,Yamuna Bank,Vaishali
+delhi-L06,Delhi,India,metro,Line 5,#008000,24,26.9,Inderlok,Brigadier Hoshiyar Singh
+delhi-L07,Delhi,India,metro,Line 6,#553592,34,43.0,Kashmere Gate,Raja Nahar Singh
+delhi-L08,Delhi,India,metro,Line 7,#FC8EAC,46,63.9,Shiv Vihar,Maujpur-Babarpur
+delhi-L09,Delhi,India,metro,Line 8,#CC338B,33,44.5,Botanical Garden,Krishna Park Extension
+delhi-L10,Delhi,India,metro,Line 9,#838996,4,4.4,Dwarka - Kakrola,Dhansa Bus Stand
+delhi-L11,Delhi,India,metro,Airport Express Line,#FF8C00,7,22.1,Yashobhoomi Dwarka Sector 25,New Delhi
+delhi-L12,Delhi,India,metro,Aqua Line,,21,27.1,Depot,Noida Sector 51
+delhi-L13,Delhi,India,metro,Delhi–Meerut RapidX line,#F0631E,15,76.9,Sarai Kale Khan - Nizamuddin,Modipuram
+delhi-L14,Delhi,India,metro,RMGL,,11,10.7,Sector 55–56,Sikanderpur
+denver-L01,Denver,United States,light rail,Line D,#047835,14,20.2,Littleton - Mineral,18th & California
+denver-L02,Denver,United States,light rail,Line E,#691f74,21,30.9,Union,RidgeGate Parkway
+denver-L03,Denver,United States,light rail,Line H,#0055b8,18,26.4,18th & Stout,Florida
+denver-L04,Denver,United States,light rail,Line L,#ffcd00,8,2.9,16th & California,30th & Downing
+denver-L05,Denver,United States,light rail,Line R,#c1d32f,16,29.4,Lincoln,Peoria
+denver-L06,Denver,United States,light rail,Line W,#0091b3,15,19.6,Union,Jeffco Government Center
+dhaka-L01,Dhaka,Bangladesh,metro,Line 6,#006E34,16,18.2,Uttara North,Motijheel
+doha-L01,Doha,Qatar,metro,Gold Line,#F9B428,11,13.7,Al Aziziyah,Ras Bu Abboud
+doha-L02,Doha,Qatar,metro,Green Line,#009530,11,21.2,Al Mansoura,Al Riffa
+doha-L03,Doha,Qatar,metro,Red Line,#E2251C,18,35.1,Lusail QNB,Al Wakra
+dongguan-L01,Dongguan,China,metro,Line 1,#3190cb,25,53.9,Meitang,Dongguanxi
+dongguan-L02,Dongguan,China,metro,Line 1,,7,2.4,Jqu fulibao,Zone H Cesky Krumlov
+dongguan-L03,Dongguan,China,metro,Line 2,#ED1C24,15,36.2,Dongguan,Humen
+dongguan-L04,Dongguan,China,metro,Line 2,,13,5.7,Jqu fulibao,Zone D Windermere
+dongguan-L05,Dongguan,China,metro,Line 3,,15,6.8,Jqu fulibao,Zone A Oxford North
+douglas-L01,Douglas,Isle of Man,light rail,Manx Electric Railway,,59,29.3,Derby Castle MER,Ballastowell Halt
+douglas-L02,Douglas,Isle of Man,light rail,Snaefell Mountain Railway,,3,5.5,Laxey,Snaefell Summit
+dubai-L01,Dubai,United Arab Emirates,metro,Green Line,#00CC00,20,20.6,e&,Creek
+dubai-L02,Dubai,United Arab Emirates,metro,Palm Jumeirah Monorail,,4,5.0,Palm Gateway,Atlantis Aquaventure
+dubai-L03,Dubai,United Arab Emirates,metro,Red1,#CC0000,30,50.5,Centrepoint,Expo City Dubai
+dubai-L04,Dubai,United Arab Emirates,metro,Red2,#CC0000,29,48.8,Life Pharmacy,Centrepoint
+dusseldorf-L01,Düsseldorf,Germany,metro,SkyTrain 1 line,,4,2.2,Flughafen Terminal C,Flughafen Bahnhof
+dusseldorf-L02,Düsseldorf,Germany,metro,U70,#70b1d0,18,22.4,Handelszentrum/Moskauer Straße,Rheinstraße
+dusseldorf-L03,Düsseldorf,Germany,metro,U71,#59c6f2,25,10.4,Hellriegelstraße,Rath S
+dusseldorf-L04,Düsseldorf,Germany,metro,U72,#25b8c5,43,21.9,Ratingen Mitte,Benrath Betriebshof
+dusseldorf-L05,Düsseldorf,Germany,metro,U73,#4465AD,29,13.2,Gerresheim S,Universität Ost/Botanischer Garten
+dusseldorf-L06,Düsseldorf,Germany,metro,U75,#008fc2,28,15.1,Vennhauser Allee,Neuss Hbf
+dusseldorf-L07,Düsseldorf,Germany,metro,U76,#0063af,37,27.7,Holthausen,Rheinstraße
+dusseldorf-L08,Düsseldorf,Germany,metro,U77,#7197cf,16,7.7,Am Seestern,Lierenfeld Betriebshof
+dusseldorf-L09,Düsseldorf,Germany,metro,U78,#009adf,15,7.8,Düsseldorf Hauptbahnhof,MERKUR SPIEL-ARENA/Messe Nord
+dusseldorf-L10,Düsseldorf,Germany,metro,U79,#009A93,48,36.5,Duisburg-Meiderich Bf,Universität Ost/Botanischer Garten
+dusseldorf-L11,Düsseldorf,Germany,metro,U80,#005558,13,7.8,Düsseldorf Hauptbahnhof,D-Flughafen Terminal S U
+dusseldorf-L12,Düsseldorf,Germany,metro,U81,#668982,3,2.7,MERKUR SPIEL-ARENA/Messe Nord,D-Flughafen Terminal S U
+dusseldorf-L13,Düsseldorf,Germany,metro,U83,#1d3a8f,23,10.5,Hellriegelstraße,Gerresheim Krankenhaus
+edmonton-L01,Edmonton,Canada,light rail,Capital Line,#3a59a9,15,19.4,Clareview,Century Park
+edmonton-L02,Edmonton,Canada,light rail,Line Metro,#fc6357,10,7.1,Health Sciences/Jubilee,NAIT/Blatchford Market
+edmonton-L03,Edmonton,Canada,light rail,Valley Line,#009158,12,11.4,Mill Woods,102 Street
+essen-L01,Essen,Germany,metro,U11,#342a82,23,13.9,Buerer Straße,Messe West/Süd/Gruga
+essen-L02,Essen,Germany,metro,U17,#68b6e3,17,10.0,Karlsplatz,Margarethenhöhe
+essen-L03,Essen,Germany,metro,U18,#0080c8,17,10.4,Berliner Platz,Mülheim Hbf
+fortaleza-L01,Fortaleza,Brazil,metro,Oeste,#008000,10,17.5,Tirol - Moura Brasil,Caucaia
+fortaleza-L02,Fortaleza,Brazil,metro,Parangaba-Mucuripe line,#6B297E,11,12.4,Parangaba,Iate
+fortaleza-L03,Fortaleza,Brazil,metro,Sul,#FF0000,20,22.9,Carlito Benevides,Central - Chico da Silva
+frankfurt-am-main-L01,Frankfurt am Main,Germany,metro,SkyLine,,5,2.0,"Terminal 2 — Flugsteige D, E","Terminal 1 — Flugsteige A, Z"
+frankfurt-am-main-L02,Frankfurt am Main,Germany,metro,SkyLine,,3,3.6,Terminal 1,Terminal 3
+frankfurt-am-main-L03,Frankfurt am Main,Germany,metro,U1,#b8282e,20,11.8,Ginnheim Mitte,Südbahnhof
+frankfurt-am-main-L04,Frankfurt am Main,Germany,metro,U2,#00a54f,21,15.9,Gonzenheim,Südbahnhof
+frankfurt-am-main-L05,Frankfurt am Main,Germany,metro,U3,#4a5eaa,28,18.4,Hohemark,Südbahnhof
+frankfurt-am-main-L06,Frankfurt am Main,Germany,metro,U4,#F172AC,15,9.9,Bockenheimer Warte,Enkheim
+frankfurt-am-main-L07,Frankfurt am Main,Germany,metro,U5,#007942,11,5.3,Konstablerwache,Preungesheim
+frankfurt-am-main-L08,Frankfurt am Main,Germany,metro,U6,#007ec6,12,7.1,Hausen,Ostbahnhof
+frankfurt-am-main-L09,Frankfurt am Main,Germany,metro,U7,#E4A024,23,12.8,Enkheim,Heerstraße
+frankfurt-am-main-L10,Frankfurt am Main,Germany,metro,U8,#C77DB5,19,11.4,Riedberg,Südbahnhof
+frankfurt-am-main-L11,Frankfurt am Main,Germany,metro,U9,#EED700,12,9.1,Nieder-Eschbach,Ginnheim Mitte
+fukui-shi-L01,Fukui-shi,Japan,light rail,Fukubu Line,#008000,19,19.9,Yueqianwusheng,Tawaramachi
+fukuoka-L01,Fukuoka,Japan,metro,Fukuoka City Subway Hakozaki Line,#0077CC,7,4.6,Nakasu-Kawabata,Kaizuka
+fukuoka-L02,Fukuoka,Japan,metro,Fukuoka City Subway Kūkō Line,#FF4500,13,12.4,Fukuokakūkō,Meinohama
+fukuoka-L03,Fukuoka,Japan,metro,Fukuoka City Subway Nanakuma Line,#008000,18,12.8,Hashimoto,Hakata
+fuzhou-L01,Fuzhou,China,metro,Line 1,#EB212F,25,27.8,Xiangfeng,Sanjiangkou
+fuzhou-L02,Fuzhou,China,metro,"Line 2, Fuzhou Metro",#00643A,21,29.4,Suyang,Yangli
+fuzhou-L03,Fuzhou,China,metro,Line 4,#FF7F00,23,26.8,Difengjiang,Banzhou
+fuzhou-L04,Fuzhou,China,metro,Line 5,#893B67,20,24.6,Jingxi Houyu,Fuzhou South
+fuzhou-L05,Fuzhou,China,metro,Line 6,#005EB8,19,33.7,Shibakongzha,Pandun
+fuzhou-L06,Fuzhou,China,metro,Intercity Binhai Express,#00adbb,12,59.1,Fuzhou,Wenling
+genoa-L01,Genoa,Italy,metro,Metropolitana line,,8,5.9,Brignole,Brin
+genoa-L02,Genoa,Italy,metro,Principe-Granarolo line,,9,2.3,Granarolo,Salita Granarolo
+glasgow-L01,Glasgow,United Kingdom,metro,Subway Inner Circle,#3D3D3C,15,10.2,Govan,Govan
+glasgow-L02,Glasgow,United Kingdom,metro,Subway Outer Circle,#FF6600,15,10.2,Govan,Govan
+gold-coast-L01,Gold Coast,Australia,light rail,L1,#ffc425,27,24.9,Helensvale,Burleigh Heads
+granada-L01,Granada,Spain,light rail,L1,#c00b31,26,14.8,Albolote,Armilla
+guadalajara-L01,Guadalajara,Mexico,metro,TL-1,#c5112c,20,15.8,Auditorio,Periférico Sur
+guadalajara-L02,Guadalajara,Mexico,metro,TL-2,#27be31,10,8.4,Tetlán,Juárez
+guadalajara-L03,Guadalajara,Mexico,metro,TL-3,#dd0e98,18,19.1,Arcos de Zapopan,Central de Autobuses
+guadalajara-L04,Guadalajara,Mexico,metro,TL-4,,8,19.5,Tlajomulco Centro,Las Juntas
+guangzhou-L01,Guangzhou,China,metro,Line 1,#F3D03E,16,17.5,Xilang,Guangzhou East
+guangzhou-L02,Guangzhou,China,metro,Line 2,#00629B,24,30.2,Guangzhou South,Jiahewanggang
+guangzhou-L03,Guangzhou,China,metro,Line 3,#ECA154,33,71.4,Airport North,Haibang
+guangzhou-L04,Guangzhou,China,metro,Line 4,#00843D,23,55.0,Nansha Passenger Port,Huangcun
+guangzhou-L05,Guangzhou,China,metro,Line 5,#C5003E,30,39.9,Jiaokou,Huangpu New Port
+guangzhou-L06,Guangzhou,China,metro,Line 6,#80225F,32,39.6,Xiangxue,Xunfenggang
+guangzhou-L07,Guangzhou,China,metro,Line 7,#97D700,27,49.1,Meidi Dadao,Yanshan
+guangzhou-L08,Guangzhou,China,metro,Line 8,#008C95,28,31.0,Jiaoxin,Wanshengwei
+guangzhou-L09,Guangzhou,China,metro,Line 9,#71cc98,11,18.1,Fei'eling,Gaozeng
+guangzhou-L10,Guangzhou,China,metro,Line 10,#7389B2,12,15.4,Xilang,Yangji East
+guangzhou-L11,Guangzhou,China,metro,Line 11,#fac525,30,40.4,Chisha,Chisha
+guangzhou-L12,Guangzhou,China,metro,Line 12,#435428,18,24.0,Ersha Island,Higher Education Mega Center South
+guangzhou-L13,Guangzhou,China,metro,Line 13,#8E8C13,16,37.2,Tianhe Park,Xinsha
+guangzhou-L14,Guangzhou,China,metro,Line 14,#81312F,29,79.0,Lejia Road,Dongfeng
+guangzhou-L15,Guangzhou,China,metro,Line 18,#0047BA,8,54.0,Xiancun,Wanqingsha
+guangzhou-L16,Guangzhou,China,metro,Line 21,#201747,20,56.0,Tianhe Park,Zengcheng Square
+guangzhou-L17,Guangzhou,China,metro,Line 22,#CD5228,8,26.9,Fangcun,Panyu Square
+guangzhou-L18,Guangzhou,China,metro,APM Line,#00B5E2,9,3.9,Linhexi,Canton Tower
+guangzhou-L19,Guangzhou,China,metro,Foshan Metro Line 2,#C10230,17,30.6,Guangzhou South,Nanzhuang
+guangzhou-L20,Guangzhou,China,metro,Foshan Metro Line 3,#002F87,37,61.4,Shunde College,Foshandaxue
+guangzhou-L21,Guangzhou,China,metro,Guangfo Line,#C4D600,25,36.7,Lijiao,Xincheng Dong
+guangzhou-L22,Guangzhou,China,metro,Haizhu Tram Line 1,#43B02A,9,6.8,Canton Tower,Wanshengwei
+guangzhou-L23,Guangzhou,China,metro,Huangpu Tram Line 1,#D42D1B,19,13.8,Xiangxue,Xinfeng Lu
+guangzhou-L24,Guangzhou,China,metro,Huangpu Tram Line 2,#DC143C,8,4.7,Kaiyuan Road East,Xiangxue
+guangzhou-L25,Guangzhou,China,metro,Light Rail Nanhai Tram Line,#5EB3E4,15,13.4,Leigang,Linyuedong
+guiyang-L01,Guiyang,China,metro,Line 1,#259b24,25,32.1,Xiaomeng Industrial Park,Douguan
+guiyang-L02,Guiyang,China,metro,Line 2,#005bac,32,36.1,Zhongxing Road,Baiyunbeilu
+guiyang-L03,Guiyang,China,metro,Line 3,#EE2737,29,40.7,Luowan,Tongmuling
+guiyang-L04,Guiyang,China,metro,Guiyang Metro Line S1,#972284,13,28.5,Zaojiaoba,Wangchengpo
+gwangju-L01,Gwangju,South Korea,metro,Line 1,#009088,20,19.7,Pyeongdong,Nokdong
+gwangju-L02,Gwangju,South Korea,metro,Line 2,,36,33.7,City Hall,Yudeok
+hamburg-L01,Hamburg,Germany,metro,S1,#1A962B,31,40.2,Wedel,Poppenbüttel
+hamburg-L02,Hamburg,Germany,metro,S2,#B51143,17,31.2,Aumühle,Hamburg-Altona
+hamburg-L03,Hamburg,Germany,metro,S3,#622181,25,41.4,Pinneberg,Neugraben
+hamburg-L04,Hamburg,Germany,metro,S5,#0089BB,27,63.6,Elbgaustraße,Stade
+hamburg-L05,Hamburg,Germany,metro,U1,#006AB3,47,52.5,Großhansdorf,Norderstedt Mitte
+hamburg-L06,Hamburg,Germany,metro,U2,#E2001A,25,23.3,Niendorf Nord,Mümmelmannsberg
+hamburg-L07,Hamburg,Germany,metro,U3,#FFDD00,25,19.0,Barmbek,Wandsbek-Gartenstadt
+hamburg-L08,Hamburg,Germany,metro,U4,#256D7B,12,11.2,Billstedt,Elbbrücken
+hamhung-L01,Hamhŭng,North Korea,light rail,Sŏho Line,,9,15.5,Soho,West Hamhŭng
+hangu-L01,Hangu,China,metro,Z4,#a57fb2,10,20.4,Zhangshang,Beitang
+hangzhou-L01,Hangzhou,China,metro,Line 1,#df4661,33,49.1,Xianghu,Xiaoshan International Airport
+hangzhou-L02,Hangzhou,China,metro,Line 2,#ff7300,34,43.7,Chaoyang,Liangzhu
+hangzhou-L03,Hangzhou,China,metro,Line 3,#FFD700,37,51.0,Xingqiao,Wushanqiancun
+hangzhou-L04,Hangzhou,China,metro,Line 4,#6bc349,32,41.4,Puyan,Chihua Street
+hangzhou-L05,Hangzhou,China,metro,Line 5,#0db0c8,40,53.5,East Nanhu,Guniangqiao
+hangzhou-L06,Hangzhou,China,metro,Line 6,#0072ce,37,56.7,Guihuaxilu,Goujunong
+hangzhou-L07,Hangzhou,China,metro,Line 7,#88129e,24,44.0,Jiangdong'er Road,Wushanguangchang
+hangzhou-L08,Hangzhou,China,metro,Line 8,#ac145a,9,16.0,Xinwanlu,South Wenhai Road
+hangzhou-L09,Hangzhou,China,metro,Line 9,#be4d00,21,27.8,Long’an,Guanyintang
+hangzhou-L10,Hangzhou,China,metro,Line 10,#DAA520,25,44.9,Deqinggaotie,Huanglong Sports Center
+hangzhou-L11,Hangzhou,China,metro,Line 16,#ffb25b,12,32.2,Lvting Road,Jiuzhou Street
+hangzhou-L12,Hangzhou,China,metro,Line 19,#05C3DE,17,51.2,Yongsheng Road,West
+hangzhou-L13,Hangzhou,China,metro,Hanghaichengjitielu,#0077c8,12,44.0,Zhedaguojixiaoqu,Linpingnan
+hangzhou-L14,Hangzhou,China,metro,Hanghaichengjitieludazhanche,#0077c8,5,42.9,Zhedaguojixiaoqu,Linpingnan
+hannover-L01,Hannover,Germany,light rail,Line 1,#E4003A,44,26.7,Sarstedt,Langenhagen
+hannover-L02,Hannover,Germany,light rail,Line 2,#E4003A,35,20.1,Alte Heide,Gleidingen
+hannover-L03,Hannover,Germany,light rail,Line 3,#0069B4,31,17.9,Altwarmbüchen,Wettbergen
+hannover-L04,Hannover,Germany,light rail,Line 4,#F9B000,34,19.6,Garbsen,Roderbruch
+hannover-L05,Hannover,Germany,light rail,Line 5,#F9B000,29,16.5,Anderten,Stöcken
+hannover-L06,Hannover,Germany,light rail,Line 6,#F9B000,30,17.1,Messe/Ost,Nordhafen
+hannover-L07,Hannover,Germany,light rail,Line 7,#0069B4,30,17.1,Misburg,Wettbergen
+hannover-L08,Hannover,Germany,light rail,Line 8,#E4003A,16,10.1,Messe / Nord,Dragonerstraße
+hannover-L09,Hannover,Germany,light rail,Line 9,#0069B4,15,7.4,Empelde,Hauptbahnhof
+hannover-L10,Hannover,Germany,light rail,Line 10,#76B82A,12,5.6,Ahlem,Hauptbahnhof
+hannover-L11,Hannover,Germany,light rail,Line 11,#F9B000,7,4.7,Haltenhoffstraße,Braunschweiger Platz
+hannover-L12,Hannover,Germany,light rail,Line 12,#76B82A,13,6.3,Hauptbahnhof,Ahlem
+hannover-L13,Hannover,Germany,light rail,Line 13,#0069B4,29,15.7,Fasanenkrug,Hemmingen
+hannover-L14,Hannover,Germany,light rail,Line 16,#F9B000,20,11.8,Königsworther Platz,Messe/Ost
+hannover-L15,Hannover,Germany,light rail,Line 17,#76B82A,12,5.2,Hauptbahnhof,Wallensteinstraße
+hanoi-L01,Hanoi,Vietnam,metro,Hanoi Metro Line 2A,#00C000,12,12.3,Cát Linh,Yên Nghĩa
+hanoi-L02,Hanoi,Vietnam,metro,T3,#a5b635,8,7.6,Nhổn,Cầu Giấy
+harbin-L01,Harbin,China,metro,Line 1,#c8102e,23,25.1,Harbin East,Xinjiang Street
+harbin-L02,Harbin,China,metro,Line 2,#00ae59,19,26.8,Meteorological Observatory,Jiangbei University Town
+harbin-L03,Harbin,China,metro,Line 3,#ffc72c,36,35.9,Jinxiang Street,Jinxiang Street
+hefei-L01,Hefei,China,metro,Line 1,#F50000,26,27.6,Zhangwa,Jiulianwei
+hefei-L02,Hefei,China,metro,Line 2,#006BFA,35,40.8,Nangang,Cuozhen
+hefei-L03,Hefei,China,metro,Line 3,#098137,40,43.9,Sheng Ertong Yiyuan Xinqu,Xiangchenglu
+hefei-L04,Hefei,China,metro,Line 4,#FF850D,38,51.0,Shaomaigang,Hefei Integrated Free Trade Zone
+hefei-L05,Hefei,China,metro,Line 5,#C1D522,33,37.8,Guiyanglu,Jiqiao Road
+hefei-L06,Hefei,China,metro,Line 6,#C99FCD,21,32.6,Qinglonggang,Longtang
+hefei-L07,Hefei,China,metro,Line 7,#F1CC40,14,14.7,Sheng Wenhuahefeiyiguan,Feicuigongyuan
+hefei-L08,Hefei,China,metro,Line 8,#64aee3,12,20.8,Yilijing,Beichenggaotie
+hefei-L09,Hefei,China,metro,Hefei Metro Suburban Line,#baa284,10,32.9,Shengzhongyiyuan Xiqu,Xinqiao Terminal 2
+heilbronn-L01,Heilbronn,Germany,light rail,S4,#9f184c,33,39.5,Schwaigern West,Öhringen-Cappel
+heilbronn-L02,Heilbronn,Germany,light rail,S41,,21,29.6,Hauptbahnhof/Willy-Brandt-Platz,Mosbach
+heilbronn-L03,Heilbronn,Germany,light rail,S42,,23,43.1,Hauptbahnhof/Willy-Brandt-Platz,Sinsheim Hauptbahnhof
+helsinki-L01,Helsinki,Finland,metro,Line 15,#007E79,34,22.8,Keilaniemi,Itäkeskus
+helsinki-L02,Helsinki,Finland,metro,M1,#FF6319,27,34.3,Kivenlahti,Vuosaari
+helsinki-L03,Helsinki,Finland,metro,M2,#FF6319,19,23.9,Tapiola,Mellunmäki
+hiroshima-L01,Hiroshima,Japan,metro,Line 1,,22,17.8,Hondōri,Kōiki-kōen-mae
+hiroshima-L02,Hiroshima,Japan,metro,Skyrail Midorizaka Line,,3,1.2,Midori-Chūō,Midoriguchi
+ho-chi-minh-city-L01,Ho Chi Minh City,Vietnam,metro,Ben Thanh,#0079b8,14,18.6,Bến Thành,Bến xe Suối Tiên
+ho-chi-minh-city-L02,Ho Chi Minh City,Vietnam,metro,Suoi Tien,#0079b8,14,18.6,Bến xe Suối Tiên,Bến Thành
+hohhot-L01,Hohhot,China,metro,Line 1,#E82311,20,22.7,Yili Health Valley,Baita
+hohhot-L02,Hohhot,China,metro,Line 2,#005bac,24,25.9,A'ershanlu,Talidonglu
+hong-kong-L01,Hong Kong,Hong Kong,metro,APM T1,,3,1.7,T1 Midfield Concourse,T1 East Hall
+hong-kong-L02,Hong Kong,Hong Kong,metro,Airport Express,#00888a,5,29.4,AsiaWorld-Expo,Hong Kong
+hong-kong-L03,Hong Kong,Hong Kong,metro,East Rail Line,#53b7e8,16,44.3,Lok Ma Chau,Admiralty
+hong-kong-L04,Hong Kong,Hong Kong,metro,Island Line,#007dc5,17,14.0,Chai Wan,Kennedy Town
+hong-kong-L05,Hong Kong,Hong Kong,metro,Kwun Tong Line,#00ab4e,17,15.8,Tiu Keng Leng,Whampoa
+hong-kong-L06,Hong Kong,Hong Kong,metro,South Island Line,#B6BD00,5,6.3,Admiralty,South Horizons
+hong-kong-L07,Hong Kong,Hong Kong,metro,Tseung Kwan O Line,#7d499d,8,10.2,North Point,Po Lam
+hong-kong-L08,Hong Kong,Hong Kong,metro,Tsuen Wan Line,#ed1d24,16,14.7,Tsuen Wan,Central
+hong-kong-L09,Hong Kong,Hong Kong,metro,Tuen Ma Line,#923011,27,53.4,Tuen Mun,Wu Kai Sha
+hong-kong-L10,Hong Kong,Hong Kong,metro,Tung Chung Line,#f7943e,8,29.6,Tung Chung,Hong Kong
+honolulu-L01,Honolulu,United States,metro,Skyline,#134574,13,23.7,Kualaka‘i / East Kapolei,Kahauiki / Middle Street–Kalihi Transit Center
+houston-L01,Houston,United States,light rail,METRORail Green Line,,10,8.1,Theater District,Magnolia Park Transit Center
+houston-L02,Houston,United States,light rail,METRORail Purple Line,,11,10.1,Theater District,Palm Center Transit Center
+houston-L03,Houston,United States,light rail,METRORail Red Line,,25,19.4,Fannin South,Northline Transit Center/HCC
+houston-L04,Houston,United States,light rail,Skyway line,,4,1.6,Terminal A,Terminal D/E
+hyderabad-L01,Hyderabad,India,metro,Line 1,,27,27.2,Miyapur,L. B. Nagar
+hyderabad-L02,Hyderabad,India,metro,Line 2,,10,8.2,Mahatma Gandhi Bus,JBS
+hyderabad-L03,Hyderabad,India,metro,Line 3,,23,24.2,Raidurg,Nagole
+indore-L01,Indore,India,metro,Yellow Line,,17,18.0,Radisson Square,Gandhi Nagar
+isfahan-L01,Isfahan,Iran,metro,Line 1,#1A988C,20,19.8,Qods,Defa-e Moghaddas
+istanbul-L01,Istanbul,Turkey,metro,M11,#ab548f,15,64.0,Halkalı,Gayrettepe
+istanbul-L02,Istanbul,Turkey,metro,M12,#CAD300,9,11.1,60.Yıl Parkı,Kazım Karabekir
+istanbul-L03,Istanbul,Turkey,metro,M1A,#ee3124,18,18.6,Yenikapı,Atatürk Havalimanı
+istanbul-L04,Istanbul,Turkey,metro,M1B,#ee3124,13,12.7,Yenikapı,Kirazlı
+istanbul-L05,Istanbul,Turkey,metro,M2,#009944,15,17.9,Hacıosman,Yenikapı
+istanbul-L06,Istanbul,Turkey,metro,M3,#00a8e1,20,22.9,Bakırköy Sahil,Kayaşehir Merkez
+istanbul-L07,Istanbul,Turkey,metro,M4,#e91e76,23,31.4,Kadıköy,Sabiha Gökçen Havalimanı
+istanbul-L08,Istanbul,Turkey,metro,M5,#683064,24,26.0,Üsküdar,Sultanbeyli
+istanbul-L09,Istanbul,Turkey,metro,M6,#caa977,4,2.9,Boğaziçi Üniversitesi/Hisarüstü,Levent
+istanbul-L10,Istanbul,Turkey,metro,M7,#f89aba,17,18.0,Mecidiyeköy,Mahmutbey
+istanbul-L11,Istanbul,Turkey,metro,M8,#447abe,13,13.1,Bostancı,Parseller
+istanbul-L12,Istanbul,Turkey,metro,M9,#f0e514,14,15.4,Ataköy,Olimpiyat
+izmir-L01,İzmir,Turkey,metro,M1,,24,24.1,Narlıdere Kaymakamlık,Evka 3
+jacksonville-L01,Jacksonville,United States,monorail,JTA Skyway Northbank Line,#004990,5,1.7,Rosa Parks,LaVilla
+jacksonville-L02,Jacksonville,United States,monorail,JTA Skyway Southbank Line,#00B8F1,6,2.7,Rosa Parks,Kings Avenue
+jaipur-L01,Jaipur,India,metro,Pink Line,#ff748c,11,10.3,Manasarovar,Badi Chaupar
+jakarta-L01,Jakarta,Indonesia,metro,Bekasi Line,#0E6938,14,25.2,Jatimulya,Dukuh Atas Bank Syariah Indonesia
+jakarta-L02,Jakarta,Indonesia,metro,Cibubur Line,#20409A,12,22.6,Dukuh Atas Bank Syariah Indonesia,Harjamukti
+jakarta-L03,Jakarta,Indonesia,metro,Line S,#f16227,11,10.7,Manggarai,Kelapa Gading
+jakarta-L04,Jakarta,Indonesia,metro,North-South Line,#CE0037,13,14.3,Lebak Bulus Bank Syariah Indonesia,Bundaran HI Bank Jakarta
+jerusalem-L01,Jerusalem,Israel,light rail,Green Line,,22,9.5,Gilo – West,HaTurim
+jerusalem-L02,Jerusalem,Israel,light rail,Red Line,,35,35.7,Hadassah Ein Kerem,HaTurim
+jerusalem-L03,Jerusalem,Israel,light rail,Yellow Line,#FEBE15,18,8.6,Malha Tech Park,Damascus Gate
+jinan-L01,Jinan,China,metro,Line 1,#b3499b,11,23.7,Gongyanyuan,Fangte
+jinan-L02,Jinan,China,metro,Line 2,#efa93d,19,34.6,Wangfuzhuang,Pengjiazhuang
+jinan-L03,Jinan,China,metro,Line 3,#18469d,19,31.7,Longdong,Yaoqiang Airport
+jinan-L04,Jinan,China,metro,Line 4,#2f9248,33,38.1,Pengjiazhuang,Shandong First Medical University
+jinan-L05,Jinan,China,metro,Line 6,#26bff0,17,18.7,Liangwang,Shandong University
+jinan-L06,Jinan,China,metro,Line 8,#62449b,14,24.4,Xingcun Lijiaoqiao East,Qingyuan Dajie
+jinan-L07,Jinan,China,metro,Jinan SkyShuttle Line,#277ba2,32,28.6,Xuma,Xuma
+jinan-L08,Jinan,China,metro,SkyShuttle Line,#277ba2,32,28.6,Xuma,Xuma
+jinhua-L01,Jinhua,China,metro,Jinyi line,#d8273d,15,54.9,Qintang,Jinhua
+jinhua-L02,Jinhua,China,metro,Yidong line,,13,36.4,Ming & Qing Dynasty Palace,Lingyun
+joao-pessoa-L01,João Pessoa,Brazil,light rail,Line CBTU,,13,28.7,Santa Rita,Cabedelo
+juazeiro-do-norte-L01,Juazeiro do Norte,Brazil,light rail,Central line,,9,12.1,Fátima,Crato
+kanayannur-L01,Kanayannur,India,metro,Line I,#7FFFD4,25,26.3,Aluva,Thrippunithura Terminal
+kanpur-L01,Kanpur,India,metro,Line 1,#ff6600,14,14.0,IIT Kanpur,Kanpur Central
+kaohsiung-L01,Kaohsiung,Taiwan,metro,Circular Light Rail,#80B352,38,21.2,Kaisyuan Park,Kaisyuan Park
+kaohsiung-L02,Kaohsiung,Taiwan,metro,Orange Line,#FFA500,14,12.2,Hamasen,Daliao
+kaohsiung-L03,Kaohsiung,Taiwan,metro,Red Line,#FF0000,25,28.9,Siaogang,Gangshan
+karlsruhe-L01,Karlsruhe,Germany,light rail,S1,#008000,53,45.1,Hochstetten,Bad Herrenalb
+karlsruhe-L02,Karlsruhe,Germany,light rail,S11,#008000,55,43.2,Ittersbach Rathaus,Hochstetten
+karlsruhe-L03,Karlsruhe,Germany,light rail,S12,#008000,24,26.2,Tullastraße/Alter Schlachthof,Ittersbach Rathaus
+karlsruhe-L04,Karlsruhe,Germany,light rail,S4,#9f184c,78,101.7,Öhringen-Cappel,Albtalbahnhof
+karlsruhe-L05,Karlsruhe,Germany,light rail,S5,#f49694,55,56.8,Wörth Badepark,Pforzheim Hauptbahnhof
+karlsruhe-L06,Karlsruhe,Germany,light rail,S51,#f49694,56,66.9,Pforzheim Hauptbahnhof,Germersheim
+karlsruhe-L07,Karlsruhe,Germany,light rail,S51,#f49694,54,58.2,Germersheim,Söllingen Reetzstraße
+karlsruhe-L08,Karlsruhe,Germany,light rail,S52,#f49694,26,39.2,Germersheim,Marktplatz
+karlsruhe-L09,Karlsruhe,Germany,light rail,S6,#3d2d7c,19,21.8,Pforzheim Hauptbahnhof,Bad Wildbad Kurpark
+karlsruhe-L10,Karlsruhe,Germany,light rail,S7,#FFF90A,19,32.7,Baden-Baden,Tullastraße/Alter Schlachthof
+karlsruhe-L11,Karlsruhe,Germany,light rail,S8,#6d682a,36,49.7,Tullastraße/Alter Schlachthof,Forbach
+kazan-L01,Kazan,Russia,metro,Line 1,,11,16.2,Aviastroitelnaya,Dubravnaya
+kharkiv-L01,Kharkiv,Ukraine,metro,Kholodnohirsko-Zavodska line,,13,17.0,Kholodna Hora,Industrialna
+kharkiv-L02,Kharkiv,Ukraine,metro,Kholodnohirsko-Zavodskaya line,,13,17.0,Industrialna,Kholodna Hora
+kharkiv-L03,Kharkiv,Ukraine,metro,Oleksiivska metro line,,9,10.6,Metrobudivnykiv,Peremoga
+kharkiv-L04,Kharkiv,Ukraine,metro,Saltivska line,,8,9.8,Istorychnyi Muzei,Saltivska
+kitakyushu-L01,Kitakyushu,Japan,light rail,Chikuhō Electric Railroad Line,,21,15.4,Kurosaki-Ekimae,Chikuhō-Nōgata
+kitakyushu-L02,Kitakyushu,Japan,light rail,Kokura Line,#3333FF,13,8.6,Kokura,Kikugaoka
+kitchener-L01,Kitchener,Canada,light rail,Line 301,#244895,19,17.8,Conestoga,Fairway
+kobe-L01,Kobe,Japan,metro,Kaigan Line,#267DCE,10,7.7,Shin-Nagata,Sannomiya-Hanadokeimae
+kobe-L02,Kobe,Japan,metro,Seishin-Yamate Line,#00AE8E,17,28.6,Seishin Chuo,Tanigami
+kolkata-L01,Kolkata,India,metro,Blue Line,#0000ff,25,28.4,Shahid Khudiram,Dakshineshwar
+kolkata-L02,Kolkata,India,metro,Green Line,,12,13.1,Howrah Maidan,Salt Lake Sector V
+kolkata-L03,Kolkata,India,metro,Orange Line,#F47421,9,9.4,Beleghata,Kavi Subhash
+kolkata-L04,Kolkata,India,metro,Purple Line,#800080,7,7.7,Majerhat,Joka
+kolkata-L05,Kolkata,India,metro,Yellow Line,#FFFF00,4,4.9,Jai Hind,Noapara
+kosice-L01,Košice,Slovakia,light rail,R1,#0377ae,16,13.0,Staničné námestie,Vstupný areál NIPPON STEEL
+kosice-L02,Košice,Slovakia,light rail,R2,#0377ae,20,16.6,Važecká,Vstupný areál NIPPON STEEL
+kosice-L03,Košice,Slovakia,light rail,R3,#0377ae,21,16.0,Havlíčkova,Vstupný areál NIPPON STEEL
+kosice-L04,Košice,Slovakia,light rail,R4,#0377ae,18,22.7,Vstupný areál NIPPON STEEL,Botanická záhrada
+kosice-L05,Košice,Slovakia,light rail,R5,#0377ae,17,21.9,Vstupný areál NIPPON STEEL,Ryba
+kosice-L06,Košice,Slovakia,light rail,R6,#0377ae,10,10.6,Dopravný podnik mesta Košice,Vstupný areál NIPPON STEEL
+kosice-L07,Košice,Slovakia,light rail,R7,#0377ae,15,13.7,Amfiteáter,Vstupný areál NIPPON STEEL
+kryvyy-rih-L01,Kryvyy Rih,Ukraine,light rail,Line 1,,8,10.5,Maidan Pratsi,Kiltseva
+kryvyy-rih-L02,Kryvyy Rih,Ukraine,light rail,Line 2,,10,15.6,Kiltseva,Zarichna
+kryvyy-rih-L03,Kryvyy Rih,Ukraine,light rail,Line 3,,13,16.4,Kiltse PAT «ArselorMittal Kriviy Rig»,Zarichna
+kryvyy-rih-L04,Kryvyy Rih,Ukraine,light rail,Line 4,,27,24.7,PGZK,Zarichna
+kuala-lumpur-L01,Kuala Lumpur,Malaysia,metro,Line 9,#008000,29,43.0,Kwasa Damansara,Kajang
+kuala-lumpur-L02,Kuala Lumpur,Malaysia,metro,Line 11,#87cefa,20,34.6,Johan Setia,Bandar Utama
+kuala-lumpur-L03,Kuala Lumpur,Malaysia,metro,Line 12,#ffcc00,36,52.6,Putrajaya Sentral,Kwasa Damansara
+kuala-lumpur-L04,Kuala Lumpur,Malaysia,metro,Ampang Line,#fe8e10,18,14.2,Sentul Timur,Ampang
+kuala-lumpur-L05,Kuala Lumpur,Malaysia,metro,KL Monorail Line,#7dba00,11,7.3,KL Sentral,Titiwangsa
+kuala-lumpur-L06,Kuala Lumpur,Malaysia,metro,Kelana Jaya Line,#e0115f,37,41.4,Gombak,Putra Heights
+kuala-lumpur-L07,Kuala Lumpur,Malaysia,metro,Sri Petaling Line,#721422,29,34.0,Sentul Timur,Putra Heights
+kunming-L01,Kunming,China,metro,Line 1,#BF3334,22,32.2,South Ring Road,University Town South
+kunming-L02,Kunming,China,metro,Line 2,#235A99,14,12.0,South Ring Road,North Coach
+kunming-L03,Kunming,China,metro,Line 3,#FE4998,20,22.2,Western Hills Park,East Coach
+kunming-L04,Kunming,China,metro,Line 4,#DD8800,29,40.8,Kunming South,Jinchuan Road
+kunming-L05,Kunming,China,metro,Line 5,#2AA844,22,24.6,Baofeng,World Horti-Expo Garden
+kunming-L06,Kunming,China,metro,Line 6,#0290A4,8,23.3,Kunming Airport,Tangzixiang
+kyiv-L01,Kyiv,Ukraine,metro,Line 1,#78ccc9,16,11.2,Mykhailivska Borshchahivka,Starovokzalna
+kyiv-L02,Kyiv,Ukraine,metro,Line 2,#78ccc9,8,4.3,Zhulia Verna,Akademika Korolova Avenue
+kyiv-L03,Kyiv,Ukraine,metro,Line 3,#78ccc9,11,8.8,Zhulia Verna,Starovokzalna
+kyiv-L04,Kyiv,Ukraine,metro,Line 4,#78ccc9,7,6.1,Raiduzhnyi,Myloslavska
+kyiv-L05,Kyiv,Ukraine,metro,Line 5,#78ccc9,19,11.3,Vulitsya Serzha Lifarya,Raiduzhnyi
+kyiv-L06,Kyiv,Ukraine,metro,Obolonsko-Teremkivska Line,#2782c5,21,24.7,Teremky,Heroiv Dnipra
+kyiv-L07,Kyiv,Ukraine,metro,Sviatoshynsko-Brovarska Line,#dd2a26,19,25.2,Akademmistechko,Lisova
+kyiv-L08,Kyiv,Ukraine,metro,Syretsko-Pecherska Line,#35ab52,19,31.5,Syrets,Chervonyi Khutir
+kyoto-L01,Kyoto,Japan,metro,Karasuma Line,#3CB371,15,13.2,Kokusaikaikan,Takeda
+kyoto-L02,Kyoto,Japan,metro,Tōzai Line,#FF4500,17,16.8,Rokujizo,Uzumasa-Tenjingawa
+la-plata-L01,La Plata,Argentina,light rail,TU,#37bbed,11,13.1,La Plata,Hospital San Juan de Dios
+lanzhou-L01,Lanzhou,China,metro,Line 1,#0080BC,19,24.8,Chenguanying,Donggang
+lanzhou-L02,Lanzhou,China,metro,Line 2,#ff0000,9,7.4,Yanbai Bridge,Dongfanghong Square
+las-vegas-L01,Las Vegas,United States,light rail,Line,,4,0.8,Excalibur North,Mandalay Bay
+las-vegas-L02,Las Vegas,United States,light rail,Line M,#133D8C,7,5.0,MGM Grand,Sahara
+lausanne-L01,Lausanne,Switzerland,metro,m1,#E2007A,16,7.7,Lausanne-Flon,"Renens VD, gare"
+lausanne-L02,Lausanne,Switzerland,metro,m2,#E2007A,14,5.6,Ouchy-Olympique,Croisettes
+lille-L01,Lille,France,metro,Line 1,#FFD400,18,11.6,Quatre Cantons – Stade Pierre Mauroy,CHU – Eurasanté
+lille-L02,Lille,France,metro,Line 2,#ED1D24,44,29.9,Saint-Philibert,C.H. Dron
+lima-L01,Lima,Peru,metro,Line 2,#FFC300,5,4.1,Evitamiento,Mercado Santa Anita
+lima-L02,Lima,Peru,metro,Linea 1,#228B22,26,32.2,Estación Villa El Salvador,Estación Bayóvar
+lisbon-L01,Lisbon,Portugal,metro,Line 1,#01A3E1,13,6.7,Cacilhas,Corroios
+lisbon-L02,Lisbon,Portugal,metro,Line 2,#FFCC01,9,5.1,Pragal,Corroios
+lisbon-L03,Lisbon,Portugal,metro,Line 3,#BCD019,12,6.3,Cacilhas,Universidade
+lisbon-L04,Lisbon,Portugal,metro,Amarela line,#F4BC18,13,9.6,Rato,Odivelas
+lisbon-L05,Lisbon,Portugal,metro,Azul,#4E84C4,18,12.7,Santa Apolónia,Reboleira
+lisbon-L06,Lisbon,Portugal,metro,Verde,#00AAA6,13,8.1,Cais do Sodré,Telheiras
+lisbon-L07,Lisbon,Portugal,metro,Vermelha line,#DF096F,12,9.9,São Sebastião,Aeroporto
+liuzhou-L01,Liuzhou,China,monorail,Line 1,,28,93.6,Xijiang Intersection,OCT
+liuzhou-L02,Liuzhou,China,monorail,Line 2,,18,27.3,Liuzhou High School,Luowei Industrial Park
+london-L01,London,United Kingdom,metro,Bakerloo line,#ae6017,25,22.2,Harrow & Wealdstone,Elephant & Castle
+london-L02,London,United Kingdom,metro,Central line,#e42313,49,71.1,West Ruislip,Epping
+london-L03,London,United Kingdom,metro,Circle line,#FFD329,35,25.7,Hammersmith,Edgware Road
+london-L04,London,United Kingdom,metro,District line,#00a166,60,60.8,Ealing Broadway,Upminster
+london-L05,London,United Kingdom,metro,Docklands Light Railway,#00afad,45,34.2,Lewisham,Stratford
+london-L06,London,United Kingdom,metro,Hammersmith & City line,#F4A9BE,29,24.6,Hammersmith,Barking
+london-L07,London,United Kingdom,metro,Jubilee line,#949699,27,34.5,Stratford,Stanmore
+london-L08,London,United Kingdom,metro,Metropolitan line,#91005a,34,63.8,Aldgate,Amersham
+london-L09,London,United Kingdom,metro,Northern line,#000000,52,58.9,Morden,High Barnet
+london-L10,London,United Kingdom,metro,Piccadilly line,#094fa3,53,66.6,Uxbridge,Cockfosters
+london-L11,London,United Kingdom,metro,Track Transit System,,3,0.7,Gates C52-C66,Gates A1-A23
+london-L12,London,United Kingdom,metro,Victoria line,#0a9cda,16,20.2,Brixton,Walthamstow Central
+los-angeles-L01,Los Angeles,United States,metro,Line A,#0072bc,48,91.3,Pomona North,Downtown Long Beach
+los-angeles-L02,Los Angeles,United States,metro,Line B,#e3131b,14,22.4,North Hollywood,Union
+los-angeles-L03,Los Angeles,United States,metro,Line C,#58a738,11,27.4,Aviation/Century,Norwalk
+los-angeles-L04,Los Angeles,United States,metro,Line D,#a05da5,11,13.8,Wilshire/La Cienega,Union
+los-angeles-L05,Los Angeles,United States,metro,Line E,#f7b618,29,34.7,Atlantic,Downtown Santa Monica
+los-angeles-L06,Los Angeles,United States,metro,Line K,#e96bb0,12,17.5,Redondo Beach,Expo/Crenshaw
+lucknow-L01,Lucknow,India,metro,Line 1,,21,21.2,Chaudhary Charan Singh International Airport,Munshipulia
+luoyang-L01,Luoyang,China,metro,Line 1,#C4608C,19,24.0,Hongshan,Yangwan
+luoyang-L02,Luoyang,China,metro,Line 2,#6FBA2C,15,16.3,Erqiao Road,Balitang
+lusail-L01,Lusail,Qatar,light rail,Lusaii LRT Purple Line,#7C66A4,5,1.9,Lusail QNB,Lusail QNB
+lusail-L02,Lusail,Qatar,light rail,Lusail Tram Orange Line,#DD722D,17,12.5,Legtaifiya,Legtaifiya
+lusail-L03,Lusail,Qatar,light rail,Lusail Tram Pink Line,#D64488,11,6.4,Legtaifiya,Seef Lusail - North
+lusail-L04,Lusail,Qatar,light rail,Lusail Tram Turquoise Line,#4BA7A6,11,6.2,Lusail QNB,Lusail QNB
+lyon-L01,Lyon,France,metro,Line A,#e03f89,14,9.1,Perrache,Vaulx-en-Velin - La Soie
+lyon-L02,Lyon,France,metro,Line B,#2575bc,12,9.6,Charpennes - Charles Hernu,Saint-Genis-Laval Hôpital Lyon Sud
+lyon-L03,Lyon,France,metro,Line C,#eb6736,5,2.2,Hôtel de Ville - Louis Pradel,Cuire
+lyon-L04,Lyon,France,metro,Line D,#489e43,15,12.3,Gare de Vaise - Gérard Collomb,Gare de Vénissieux
+lyon-L05,Lyon,France,metro,Rhônexpress line,#e33530,4,19.4,Gare Part-Dieu - Villette,Aéroport Lyon Saint-Éxupéry
+macau-L01,Macau,Macao,light rail,Taipa Line,#96C93C,13,9.6,Taipa Ferry Terminal,Barra
+maceio-L01,Maceió,Brazil,light rail,Azul,#1a5ba3,11,22.2,Bebedouro,Lourenço de Albuquerque
+maceio-L02,Maceió,Brazil,light rail,Verde,#78b942,4,4.3,Bom Parto,Jaraguá
+madrid-L01,Madrid,Spain,metro,L1,#67C0DD,33,20.6,Pinar de Chamartín,Valdecarros
+madrid-L02,Madrid,Spain,metro,L10,#015396,31,35.8,Tres Olivos,Puerta del Sur
+madrid-L03,Madrid,Spain,metro,L11,#006400,7,6.1,Plaza Elíptica,La Fortuna
+madrid-L04,Madrid,Spain,metro,L12,#a49a00,28,36.6,Puerta del Sur,Puerta del Sur
+madrid-L05,Madrid,Spain,metro,L2,#fb0f0c,20,13.0,Cuatro Caminos,Las Rosas
+madrid-L06,Madrid,Spain,metro,L3,#FFDF00,19,15.3,Moncloa,El Casar
+madrid-L07,Madrid,Spain,metro,L4,#824100,23,13.9,Pinar de Chamartín,Argüelles
+madrid-L08,Madrid,Spain,metro,L5,#96bf0d,32,21.6,Casa de Campo,Alameda de Osuna
+madrid-L09,Madrid,Spain,metro,L6,#939393,28,22.4,Laguna,Laguna
+madrid-L10,Madrid,Spain,metro,L7,#ed7b24,31,24.9,Pitis,Hospital de Henares
+madrid-L11,Madrid,Spain,metro,L8,#eba6c9,8,14.6,Nuevos Ministerios,Aeropuerto T4
+madrid-L12,Madrid,Spain,metro,L9,#9C3293,29,36.2,Paco de Lucía,Arganda del Rey
+madrid-L13,Madrid,Spain,metro,ML1,#4682b4,9,4.7,Pinar de Chamartín,Las Tablas
+madrid-L14,Madrid,Spain,metro,ML2,#660066,13,7.7,Aravaca,Colonia Jardín
+madrid-L15,Madrid,Spain,metro,ML3,#FF0000,16,12.1,Puerta de Boadilla,Colonia Jardín
+makkah-L01,Makkah,Saudi Arabia,metro,Mashaaer Al Mugaddassah Metro Southern Line,#FFC0CB,9,14.3,Arafat 1,Jamarat
+malaga-L01,Málaga,Spain,light rail,L1,#E60000,13,7.2,Andalucía Tech,Atarazanas
+malaga-L02,Málaga,Spain,light rail,L2,#173BA0,8,4.4,Palacio de los Deportes,Guadalmedina
+marseille-L01,Marseille,France,metro,M1,#0075be,18,11.9,La Fourragère,La Rose
+marseille-L02,Marseille,France,metro,M2,#e30513,13,8.3,Capitaine Gèze,Sainte-Marguerite Dromel
+mashhad-L01,Mashhad,Iran,metro,Line 1,#0026FF,24,23.0,Vakilabad,Airport
+mashhad-L02,Mashhad,Iran,metro,Line 2,#66CC00,13,13.3,Tabarsi,Shahid Fakouri
+mashhad-L03,Mashhad,Iran,metro,Line 3,,4,4.7,Shohada,Imam Reza
+medellin-L01,Medellín,Colombia,metro,Line A,,22,28.1,La Estrella,Niquía
+medellin-L02,Medellín,Colombia,metro,Line B,,7,5.2,San Antonio,San Javier
+mendoza-L01,Mendoza,Argentina,light rail,Line 100,,25,16.5,Gutiérrez,Avellaneda
+mendoza-L02,Mendoza,Argentina,light rail,Line 101,,25,16.5,Avellaneda,Gutiérrez
+mendoza-L03,Mendoza,Argentina,light rail,Line 102,,11,7.8,Mendoza,Gobernador Benegas
+mendoza-L04,Mendoza,Argentina,light rail,Line 103,,11,7.8,Gobernador Benegas,Mendoza
+mexico-city-L01,Mexico City,Mexico,metro,Line 1,#F04E98,20,15.9,Pantitlán,Observatorio
+mexico-city-L02,Mexico City,Mexico,metro,Line 2,#005EB8,24,19.7,Cuatro Caminos,Tasqueña
+mexico-city-L03,Mexico City,Mexico,metro,Line 3,#AF9800,21,20.5,Indios Verdes,Universidad
+mexico-city-L04,Mexico City,Mexico,metro,Line 4,#6BBBAE,10,9.2,Martín Carrera,Santa Anita
+mexico-city-L05,Mexico City,Mexico,metro,Line 5,#FFD100,13,13.8,Politécnico,Pantitlán
+mexico-city-L06,Mexico City,Mexico,metro,Line 6,#DA291C,11,11.1,Martín Carrera,El Rosario
+mexico-city-L07,Mexico City,Mexico,metro,Line 7,#E87722,14,16.2,El Rosario,Barranca del Muerto
+mexico-city-L08,Mexico City,Mexico,metro,Line 8,#009A44,19,16.5,Garibaldi/Lagunilla,Constitución de 1917
+mexico-city-L09,Mexico City,Mexico,metro,Line 9,#512F2E,12,12.5,Tacubaya,Pantitlán
+mexico-city-L10,Mexico City,Mexico,metro,Line 12,#B0A32A,20,23.8,Mixcoac,Tláhuac
+mexico-city-L11,Mexico City,Mexico,metro,L1,#0554ba,18,12.2,Tasqueña,Xochimilco
+mexico-city-L12,Mexico City,Mexico,metro,Line A,#981D97,10,14.3,La Paz,Pantitlán
+mexico-city-L13,Mexico City,Mexico,metro,Line B,#B1B3B3,21,19.8,Buenavista,Ciudad Azteca
+miami-L01,Miami,United States,metro,Line 1,#005CAB,14,4.6,School Board,School Board
+miami-L02,Miami,United States,metro,Line 2,#13B6EA,8,2.6,Government Center,Government Center
+miami-L03,Miami,United States,metro,Line 3,#FDB924,14,4.3,Financial District,Financial District
+miami-L04,Miami,United States,metro,Green Line,#62BB46,22,34.6,Palmetto,Dadeland South
+miami-L05,Miami,United States,metro,Orange Line,#F78F1E,16,25.9,Dadeland South,Miami International Airport
+milan-L01,Milan,Italy,metro,M1,#EE333E,38,24.9,Rho Fieramilano,Sesto 1º Maggio FS
+milan-L02,Milan,Italy,metro,M2,#5D9842,35,36.4,Abbiategrasso-Chiesa Rossa,Gessate
+milan-L03,Milan,Italy,metro,M3,#FEBF2E,21,15.2,San Donato,Comasina
+milan-L04,Milan,Italy,metro,M4,#224981,21,13.6,Linate Aeroporto,San Cristoforo
+milan-L05,Milan,Italy,metro,M5,#9D91C5,19,11.3,San Siro Stadio,Bignami
+minneapolis-L01,Minneapolis,United States,light rail,Line 901,#0000ff,19,18.2,Target Field,Mall of America
+minneapolis-L02,Minneapolis,United States,light rail,Line 902,#008144,23,16.6,Union Depot,Target Field
+minsk-L01,Minsk,Belarus,metro,Line 1,,15,18.6,Malinaŭka,Uruchcha
+minsk-L02,Minsk,Belarus,metro,Line 2,,14,17.6,Mahilioŭskaja,Kamiennaja Horka
+minsk-L03,Minsk,Belarus,metro,Line 3,,7,7.3,Jubiliejnaja Plošča,Slucki Hasciniec
+monterrey-L01,Monterrey,Mexico,metro,Line 1,#FEC04F,19,18.3,Exposición,Talleres
+monterrey-L02,Monterrey,Mexico,metro,Line 2,#6BC069,13,12.1,Sendero,General I. Zaragoza
+monterrey-L03,Monterrey,Mexico,metro,Line 3,#FF8000,9,7.0,Hospital Metropolitano,General I. Zaragoza
+montreal-L01,Montréal,Canada,metro,Line 1,#069037,27,20.0,Angrignon,Honoré-Beaugrand
+montreal-L02,Montréal,Canada,metro,Line 2,#D06D07,31,28.2,Côte-Vertu,Montmorency
+montreal-L03,Montréal,Canada,metro,Line 4,#F1CE00,3,3.9,Longueuil–Université-de-Sherbrooke,Berri-UQAM
+montreal-L04,Montréal,Canada,metro,Line 5,#3465B4,12,9.4,Snowdon,Saint-Michel
+montreal-L05,Montréal,Canada,metro,A1,#84BD00,23,61.5,Deux-Montagnes,Brossard
+montreal-L06,Montréal,Canada,metro,A3,#84BD00,17,44.4,Brossard,Anse-à-l'Orme
+montreal-L07,Montréal,Canada,metro,A4,#84BD00,19,43.0,Brossard,Deux-Montagnes
+moscow-L01,Moscow,Russia,metro,Line 1,#E42313,27,41.1,Bulvar Rokossovskogo,Potapovo
+moscow-L02,Moscow,Russia,metro,Line 2,#4FB04F,24,40.7,Alma-Atinskaya,Khovrino
+moscow-L03,Moscow,Russia,metro,Line 3,#0072BA,22,41.7,Shchyolkovskaya,Pyatnitskoe shosse
+moscow-L04,Moscow,Russia,metro,Line 4,#1EBCEF,11,11.0,Aleksandrovskiy sad,Kuntsevskaya
+moscow-L05,Moscow,Russia,metro,Line 5,#A35539,12,18.3,Belorusskaya,Belorusskaya
+moscow-L06,Moscow,Russia,metro,Line 6,#F07E23,24,36.1,Medvedkovo,Novoyasenevskaya
+moscow-L07,Moscow,Russia,metro,Line 7,#943E90,23,39.5,Planernaya,Kotelniki
+moscow-L08,Moscow,Russia,metro,Line 8,#FFCD1C,8,15.3,Tretyakovskaya,Novokosino
+moscow-L09,Moscow,Russia,metro,Line 9,#ADACAC,25,39.3,Altufevo,Bulvar Dmitriya Donskogo
+moscow-L10,Moscow,Russia,metro,Line 10,#BED12C,26,41.6,Fiztekh,Zyablikovo
+moscow-L11,Moscow,Russia,metro,Line 11,#78C7C9,29,54.0,Sokolniki,Sokolniki
+moscow-L12,Moscow,Russia,metro,Line 12,#bac8e8,7,9.2,Buninskaya alleya,Bittsevskiy park
+moscow-L13,Moscow,Russia,metro,Line 15,#F088B6,8,13.5,Nekrasovka,Nizhegorodskaya
+moscow-L14,Moscow,Russia,metro,Line 16,#007763,11,21.5,Novomoskovskaya,ZIL
+moscow-L15,Moscow,Russia,metro,Line 17,#474a51,5,5.7,Bulvar Generala Karbysheva,Delovoy Tsentr
+moscow-L16,Moscow,Russia,metro,Filyovskaya liniya,#1EBCEF,6,5.0,Aleksandrovskiy sad,Moscow-City
+moscow-L17,Moscow,Russia,metro,Solntsevskaya liniya,#FFCD1C,14,25.1,Aeroport Vnukovo,Delovoy Tsentr
+mulhouse-L01,Mulhouse,France,light rail,T14,#FAFF07,18,21.6,Gare Centrale,Thann Saint-Jacques
+mumbai-L01,Mumbai,India,metro,Line 1,,12,10.6,Versova,Ghatkopar
+mumbai-L02,Mumbai,India,metro,Line 2,,17,16.8,Andheri,Dahisar [Line 2]
+mumbai-L03,Mumbai,India,metro,Line 2B,,6,5.2,Mandale,Chembur
+mumbai-L04,Mumbai,India,metro,Line 3,,27,29.7,Aarey JVLR,Cuffe Parade
+mumbai-L05,Mumbai,India,metro,Line 4,,33,32.4,Gaimukh,Wadala TT
+mumbai-L06,Mumbai,India,metro,Line 7,,14,15.3,Gundavali,Dahisar [Line 7]
+mumbai-L07,Mumbai,India,metro,Line 9,,4,3.4,Kashigaon,Dahisar [Line 9]
+mumbai-L08,Mumbai,India,metro,N1,#77248B,12,12.2,Pendhar,CBD Belapur
+munich-L01,Munich,Germany,metro,U1,#000000,15,11.5,Mangfallplatz,Olympia-Einkaufszentrum
+munich-L02,Munich,Germany,metro,U2,#B4283C,27,23.2,Feldmoching,Messestadt Ost
+munich-L03,Munich,Germany,metro,U3,#E66432,25,19.8,Fürstenried West,Moosach
+munich-L04,Munich,Germany,metro,U4,#00A082,13,8.9,Arabellapark,Westendstraße
+munich-L05,Munich,Germany,metro,U5,#A06E1E,18,14.7,Laimer Platz,Neuperlach Süd
+munich-L06,Munich,Germany,metro,U6,#005A96,26,25.9,Garching-Forschungszentrum,Klinikum Großhadern
+munich-L07,Munich,Germany,metro,U7,#46B450,19,15.8,Neuperlach Zentrum,Olympia-Einkaufszentrum
+munich-L08,Munich,Germany,metro,U8,#B4283C,19,15.0,Olympiazentrum,Neuperlach Zentrum
+nagoya-L01,Nagoya,Japan,metro,Higashiyama Line,#FAB123,22,20.0,Takabata,Fujigaoka
+nagoya-L02,Nagoya,Japan,metro,Line L,#0067C0,9,8.4,Fujigaoka,Yakusa
+nagoya-L03,Nagoya,Japan,metro,Meijō Line,#B074D6,30,29.0,Kanayama,Kanayama
+nagoya-L04,Nagoya,Japan,metro,Meikō Line,#B074D6,7,6.0,Kanayama,Nagoyakō
+nagoya-L05,Nagoya,Japan,metro,Sakura Dōri Line,#C92F44,21,18.9,Taiko-dori,Tokushige
+nagoya-L06,Nagoya,Japan,metro,Tsurumai Line,#009BBF,20,19.7,Kami-Otai,Akaike
+nagpur-L01,Nagpur,India,metro,Aqua Line,,20,16.9,Prajapati Nagar,Lokmanya Nagar
+nagpur-L02,Nagpur,India,metro,Orange Line,,18,18.2,Khapri,Automotive Square
+naha-L01,Naha,Japan,monorail,Okinawa Urban Monorail,#E70F3F,19,15.3,Naha Airport,Tedako-Uranishi
+nanchang-L01,Nanchang,China,metro,Line 1,#E60039,33,47.0,Maqiu,Changbei Airport
+nanchang-L02,Nanchang,China,metro,Line 2,#FFDA01,28,29.3,Xinjia'an,Nanlu
+nanchang-L03,Nanchang,China,metro,Line 3,#0079C3,22,27.3,Jingdongdadao,Yinsanjiao North
+nanchang-L04,Nanchang,China,metro,Line 4,#00A560,29,37.4,Baimashan,Yuweizhou
+nanjing-L01,Nanjing,China,metro,Line 1,#00a2df,32,42.1,Baguazhoudaqiaonan,China Pharmaceutical University
+nanjing-L02,Nanjing,China,metro,Line 2,#c7003f,30,39.7,Yuzui,Jingtianlu
+nanjing-L03,Nanjing,China,metro,Line 3,#009651,31,44.8,Linchang,Moling
+nanjing-L04,Nanjing,China,metro,Line 4,#a513c0,18,30.7,Xianlinhu,Liongjiang
+nanjing-L05,Nanjing,China,metro,Line 5,#f2da51,30,33.8,Fangjiaying,Jiyindadao
+nanjing-L06,Nanjing,China,metro,Line 6,#4BBBB4,20,30.0,Nanjing South,Qixiashan
+nanjing-L07,Nanjing,China,metro,Line 7,#4A7729,27,33.4,Xishanqiao,Xianxinlu
+nanjing-L08,Nanjing,China,metro,Line 10,#eac384,23,32.5,Dongqilu,Yushanlu
+nanjing-L09,Nanjing,China,metro,HEXI,#46F0FF,5,7.2,Olympic Stadium East Gate,Yuzui
+nanjing-L10,Nanjing,China,metro,Nanjing Metro Line S1,#4BBBB4,9,31.0,Nanjing South,Konggangxinchengjiangning
+nanjing-L11,Nanjing,China,metro,Nanjing Metro Line S1-S7 Express,#74A7AC,7,52.7,Nanjing South,Wuxiangshan
+nanjing-L12,Nanjing,China,metro,Nanjing Metro Line S2 / Ningma Line,#92282b,16,52.2,Taibai,Xishanqiao
+nanjing-L13,Nanjing,China,metro,Nanjing Metro Line S3,#BA84AC,19,32.9,Gaojiachong,Nanjing South
+nanjing-L14,Nanjing,China,metro,Nanjing Metro Line S7,#ca8687,9,26.8,Konggangxinchengjiangning,Wuxiangshan
+nanjing-L15,Nanjing,China,metro,Nanjing Metro Line S8,#eca153,19,45.8,Changjiangdaqiaobei,Jinniuhu
+nanjing-L16,Nanjing,China,metro,Nanjing Metro Line S9,#f1bc1a,6,48.0,Xiangyulunan,Gaochun
+nanjing-L17,Nanjing,China,metro,QILIN,#57C45B,3,6.6,Maqun,Shiyanglu
+nanjing-L18,Nanjing,China,metro,S6,#b58bd7,13,39.3,Jurong,Maqun
+nanning-L01,Nanning,China,metro,Line 1,#00B04F,25,30.1,Shibu,Nanning East
+nanning-L02,Nanning,China,metro,Line 2,#EB3D1A,23,26.2,Xijin,Tanze
+nanning-L03,Nanning,China,metro,Line 3,#571887,23,26.3,Keyuan Dadao,PINGLIANG Overpass
+nanning-L04,Nanning,China,metro,Line 4,#DAE600,18,23.8,Longgang,Hongyun Lu
+nanning-L05,Nanning,China,metro,Line 5,#3B62A9,17,19.3,JINQIAO Coach,GUOKAI DADAO
+nantes-L01,Nantes,France,light rail,TER T1 line,#a3429b,11,60.4,Châteaubriant Tram-Train,Nantes
+nantes-L02,Nantes,France,light rail,TER T2 line,#a3429b,8,25.0,Clisson,Nantes
+nantong-L01,Nantong,China,metro,Line 1,#FF0000,28,36.4,Pingchao,Zhenxing Lu
+nantong-L02,Nantong,China,metro,Line 2,#0072C8,17,19.6,Xingfu,Xianfeng
+naples-L01,Naples,Italy,metro,Line 1,#FECA1B,19,15.4,Piscinola-Scampia,Centro Direzionale
+naples-L02,Naples,Italy,metro,Line 6,#0099CC,8,5.3,Mostra,Municipio
+naples-L03,Naples,Italy,metro,Line 7,#EB262B,11,10.6,Napoli Porta Nolana,San Giorgio a Cremano
+naples-L04,Naples,Italy,metro,Line 9,#771E1B,31,41.1,Napoli Porta Nolana,Baiano
+naples-L05,Naples,Italy,metro,Line 11,#EB6A2D,5,9.7,Piscinola-Scampia,Aversa Centro
+naples-L06,Naples,Italy,metro,Line 12,#f799b5,26,36.8,Napoli Porta Nolana,Sarno
+naples-L07,Naples,Italy,metro,Line 13,#751056,33,40.9,Napoli Porta Nolana,Sorrento
+naples-L08,Naples,Italy,metro,Line 14,#8480d7,28,32.7,Napoli Porta Nolana,Poggiomarino
+natal-L01,Natal,Brazil,light rail,North Line,,14,34.9,Natal,Ceará-Mirim
+natal-L02,Natal,Brazil,light rail,South Line,,14,35.1,Natal,São José de Mipibu
+new-york-L01,New York,United States,metro,Line 1,#D82233,38,23.4,South Ferry,Van Cortlandt Park–242nd Street
+new-york-L02,New York,United States,metro,Line 2,#D82233,61,42.7,Wakefield–241st Street,Flatbush Avenue–Brooklyn College
+new-york-L03,New York,United States,metro,Line 3,#d82233,35,31.4,New Lots Avenue,Harlem–148th Street
+new-york-L04,New York,United States,metro,Line 4,#009952,55,38.7,Woodlawn,New Lots Avenue
+new-york-L05,New York,United States,metro,Line 5,#009952,45,49.0,Flatbush Avenue–Brooklyn College,Eastchester–Dyre Avenue
+new-york-L06,New York,United States,metro,Line 6,#009952,39,25.6,Pelham Bay Park,Brooklyn Bridge–City Hall
+new-york-L07,New York,United States,metro,Line 6 express,#009952,30,24.9,Pelham Bay Park,Brooklyn Bridge–City Hall
+new-york-L08,New York,United States,metro,Line 7,#9a38a1,22,15.9,34th Street–Hudson Yards,Flushing–Main Street
+new-york-L09,New York,United States,metro,Line 7,#3096C2,17,9.8,Newark Penn,Grove Street
+new-york-L10,New York,United States,metro,Line 7 express,#9a38a1,12,15.6,34th Street–Hudson Yards,Flushing–Main Street
+new-york-L11,New York,United States,metro,HBLR,#FBB03F,24,24.7,Tonnelle Avenue,West Side Avenue
+new-york-L12,New York,United States,metro,HOB–33 line,#0082c6,6,4.3,33rd Street,Hoboken
+new-york-L13,New York,United States,metro,HOB–WTC line,#009e58,4,4.2,Hoboken,World Trade Center
+new-york-L14,New York,United States,metro,JSQ–33 line,#fdb827,8,8.2,Journal Square Transportation Center,33rd Street
+new-york-L15,New York,United States,metro,JSQ–33 via HOB line,,9,8.7,33rd Street,Journal Square Transportation Center
+new-york-L16,New York,United States,metro,Line A,#0062cf,66,80.6,Far Rockaway–Mott Avenue,207th Street–Inwood
+new-york-L17,New York,United States,metro,Line B,#eb6800,37,39.0,Brighton Beach,Bedford Park Boulevard
+new-york-L18,New York,United States,metro,Line C,#0062cf,40,30.6,Euclid Avenue,168th Street
+new-york-L19,New York,United States,metro,Line D,#eb6800,41,39.9,Coney Island–Stillwell Avenue,Norwood–205th Street
+new-york-L20,New York,United States,metro,Line E,#0062cf,32,24.5,World Trade Center,Jamaica Center–York College
+new-york-L21,New York,United States,metro,Line F,#eb6800,49,49.8,Coney Island–Stillwell Avenue,Jamaica–179th Street
+new-york-L22,New York,United States,metro,Line F express,#eb6800,39,40.5,Jamaica–179th Street,Coney Island–Stillwell Avenue
+new-york-L23,New York,United States,metro,Line G,#799534,21,16.0,Church Avenue,Court Square–23rd Street
+new-york-L24,New York,United States,metro,Line J,#8E5C33,30,21.1,Broad Street,Jamaica Center–York College
+new-york-L25,New York,United States,metro,Line L,#7C858C,24,15.9,8th Avenue,Canarsie–Rockaway Parkway
+new-york-L26,New York,United States,metro,Line M,#EB6800,36,28.4,Forest Hills–71st Avenue,Middle Village–Metropolitan Avenue
+new-york-L27,New York,United States,metro,Line N,#F6BC26,47,47.3,Coney Island–Stillwell Avenue,Astoria–Ditmars Boulevard
+new-york-L28,New York,United States,metro,Line Q,#F6BC26,35,32.8,Coney Island–Stillwell Avenue,96th Street
+new-york-L29,New York,United States,metro,Line R,#F6BC26,45,34.4,Forest Hills–71st Avenue,Bay Ridge–95th Street
+new-york-L30,New York,United States,metro,Line S,#7C858C,9,6.5,Rockaway Park–Beach 116th Street,Broad Channel
+new-york-L31,New York,United States,metro,Line W,#F6BC26,23,16.1,Astoria–Ditmars Boulevard,Whitehall Street–South Ferry
+new-york-L32,New York,United States,metro,Line Z,#8E5C33,20,20.9,Broad Street,Jamaica Center–York College
+new-york-L33,New York,United States,metro,NLR,#3096C2,12,7.3,Grove Street,Newark Penn
+new-york-L34,New York,United States,metro,NWK–WTC line,#ef3941,6,13.7,Newark Penn,World Trade Center
+new-york-L35,New York,United States,metro,SIR,#08179C,21,22.9,Tottenville,St. George
+newcastle-upon-tyne-L01,Newcastle upon Tyne,United Kingdom,light rail,Green Line,#009933,31,36.4,Airport,South Hylton
+newcastle-upon-tyne-L02,Newcastle upon Tyne,United Kingdom,light rail,Yellow Line,#d39f06,41,48.3,St James,South Shields
+ningbo-L01,Ningbo,China,metro,Line 1,#138fc9,29,44.2,Gaoqiao West,Xiapu
+ningbo-L02,Ningbo,China,metro,Line 2,#d60b17,27,34.2,Lishe International Airport,Honglian
+ningbo-L03,Ningbo,China,metro,Line 3,#eaae1a,24,36.0,Jinhai Road,Datong Bridge
+ningbo-L04,Ningbo,China,metro,Line 4,#80b82b,27,37.1,Cicheng West,International Conference Center
+ningbo-L05,Ningbo,China,metro,Line 5,#091f8f,27,35.0,Buzheng,Luotuo Bridge
+ningbo-L06,Ningbo,China,metro,Line 6,#197c39,23,33.9,Honglian,Gulin
+ningbo-L07,Ningbo,China,metro,Line 7,#855622,25,37.3,Yufan,Yunlong
+ningbo-L08,Ningbo,China,metro,Line 8,#e61477,18,21.0,Kaiyuan Road,Hansong Road
+ningbo-L09,Ningbo,China,metro,Line 12,#36ccdb,10,58.8,Damuwan,Xiaoyangjiang
+nizhniy-novgorod-L01,Nizhniy Novgorod,Russia,metro,Line 1,#E50B00,11,13.9,Gorkovskaya,Park kultury
+nizhniy-novgorod-L02,Nizhniy Novgorod,Russia,metro,Line 2,#006ABC,5,5.3,Burevestnik,Strelka
+norfolk-L01,Norfolk,United States,light rail,Tide,#004D9F,11,11.0,Newtown Road,EVMC/Fort Norfolk
+novosibirsk-L01,Novosibirsk,Russia,metro,Line 1,,9,10.2,Zaeltsovskaya,Ploschad Marksa
+novosibirsk-L02,Novosibirsk,Russia,metro,Line 2,,5,5.3,Zolotaya Niva,Ploshchad Garina-Mikhaylovskogo
+nuremberg-L01,Nuremberg,Germany,metro,U1,#000066,27,17.9,Fürth Hardhöhe,Langwasser Süd
+nuremberg-L02,Nuremberg,Germany,metro,U2,,16,12.4,Röthenbach,Flughafen
+nuremberg-L03,Nuremberg,Germany,metro,U3,#00868B,14,8.7,Großreuth bei Schweinau,Nürnberg Nordwestring
+osaka-L01,Osaka,Japan,metro,Chūō Line,#019A66,15,19.9,Yumeshima,Nagata
+osaka-L02,Osaka,Japan,metro,Imazatosuji Line,#EE7B1A,11,11.4,Imazato,Itakano
+osaka-L03,Osaka,Japan,metro,Kintetsu Keihanna Line,#65C03A,8,16.9,Nagata,Gakken-Nara-Tomigaoka
+osaka-L04,Osaka,Japan,metro,Kokusai Bunka Koen Toshi Monorail Line,#2e4fb5,5,6.3,Saito-Nishi,Bampakukinenkoen
+osaka-L05,Osaka,Japan,metro,Line N,#A9CC51,17,14.5,Taisho,Kadoma-Minami
+osaka-L06,Osaka,Japan,metro,Midosuji Line,#E5171F,20,24.0,Esaka,Nakamozu
+osaka-L07,Osaka,Japan,metro,Nankō Port Town Line,#00A0DE,10,7.6,Cosmo Square,Suminoekoen
+osaka-L08,Osaka,Japan,metro,Osaka Monorail Main Line,#2e4fb5,14,19.5,Kadomashi,Osaka Airport
+osaka-L09,Osaka,Japan,metro,Sakaisuji Line,#814721,10,8.2,Tenjinbashisuji-rokuchome,Tengachaya
+osaka-L10,Osaka,Japan,metro,Sennichimae Line,#E44D93,14,12.3,Nodahanshin,Minami-Tatsumi
+osaka-L11,Osaka,Japan,metro,Tanimachi Line,#522886,26,26.5,Dainichi,Yao-Minami
+osaka-L12,Osaka,Japan,metro,Yotsubashi Line,#0078BE,11,11.1,Suminoekoen,Nishi-Umeda
+oslo-L01,Oslo,Norway,metro,Line 1,#0073db,35,22.4,Bergkrystallen,Frognerseteren
+oslo-L02,Oslo,Norway,metro,Line 2,#ec700c,25,21.0,Ellingsrudåsen,Østerås
+oslo-L03,Oslo,Norway,metro,Line 3,#a85fa5,33,27.9,Mortensrud,Kolsås
+oslo-L04,Oslo,Norway,metro,Line 4,#004a98,37,29.2,Bergkrystallen,Vestli
+oslo-L05,Oslo,Norway,metro,Line 5,#32aa35,28,24.5,Vestli,Berg
+ottawa-L01,Ottawa,Canada,light rail,Line 1,,14,13.2,Blair,Tunney's Pasture
+ottawa-L02,Ottawa,Canada,light rail,Line 2,,11,18.5,Limebank,Bayview
+ottawa-L03,Ottawa,Canada,light rail,Line 4,,3,3.7,Airport / Aéroport,South Keys
+palembang-L01,Palembang,Indonesia,light rail,Line 1,,14,24.1,DJKA,Bandara
+palma-L01,Palma,Spain,light rail,M1,#f1b03e,10,8.6,Plaça d'Espanya,ParcBit
+palma-L02,Palma,Spain,light rail,M2,#e93324,10,8.2,Intermodal,Marratxí
+panama-city-L01,Panama City,Panama,metro,L1,#DF2937,15,16.4,Villa Zaita,Albrook
+panama-city-L02,Panama City,Panama,metro,L2,#48A23E,16,19.8,Nuevo Tocumen,San Miguelito
+panama-city-L03,Panama City,Panama,metro,Ramal línea 2,,3,2.0,Corredor Sur,Aeropuerto
+panevezys-L01,Panevėžys,Lithuania,light rail,Aukštaitijos siaurukas line,,13,65.5,Rubikiai,Panevėžys
+paris-L01,Paris,France,metro,Line 1,#ffbe00,25,16.8,Château de Vincennes,La Défense - Grande Arche
+paris-L02,Paris,France,metro,Line 2,#0055c8,25,12.1,Nation,Porte Dauphine
+paris-L03,Paris,France,metro,Line 2,#142B4A,3,0.9,Terminal 2E - Portes M,Terminal 2E - Portes K
+paris-L04,Paris,France,metro,Line 3,#6e6e00,25,11.4,Pont de Levallois - Bécon,Gallieni
+paris-L05,Paris,France,metro,Line 4,#a0006e,29,12.6,Porte de Clignancourt,Bagneux-Lucie Aubrac
+paris-L06,Paris,France,metro,Line 5,#FF7F32,22,13.5,Bobigny - Pablo Picasso,Place d'Italie
+paris-L07,Paris,France,metro,Line 6,#82dc73,28,13.3,Charles de Gaulle - Étoile,Nation
+paris-L08,Paris,France,metro,Line 7,#ff82b4,38,21.9,La Courneuve - 8 mai 1945,Mairie d'Ivry
+paris-L09,Paris,France,metro,Line 8,#d282be,38,22.3,Pointe du Lac,Balard
+paris-L10,Paris,France,metro,Line 9,#b6bd00,37,19.3,Pont de Sèvres,Mairie de Montreuil
+paris-L11,Paris,France,metro,Line 10,#dc9600,23,14.0,Boulogne - Pont de Saint-Cloud,Gare d'Austerlitz
+paris-L12,Paris,France,metro,Line 11,#6e491e,19,11.2,Châtelet,Rosny - Bois-Perrier
+paris-L13,Paris,France,metro,Line 12,#00643c,31,16.2,Mairie d'Aubervilliers,Mairie d'Issy
+paris-L14,Paris,France,metro,Line 13,#82c8e6,33,24.9,Saint-Denis - Université,Châtillon-Montrouge
+paris-L15,Paris,France,metro,Line 14,#640082,21,25.8,Saint-Denis Pleyel,Aéroport d'Orly
+paris-L16,Paris,France,metro,3bis,#82c8e6,4,1.6,Porte des Lilas,Gambetta
+paris-L17,Paris,France,metro,7bis,#82dc73,8,4.0,Louis Blanc,Pré Saint-Gervais
+paris-L18,Paris,France,metro,CDGVAL line,#142B4A,5,3.0,Terminal 1,Terminal 2 Gare
+paris-L19,Paris,France,metro,Orlyval line,#FFCF00,3,5.7,Antony,Orly 4
+paris-L20,Paris,France,metro,T13,#8a5f20,12,16.6,Saint-Cyr,Saint-Germain-en-Laye
+philadelphia-L01,Philadelphia,United States,metro,B3,#f58220,8,10.6,8th & Market,Fern Rock Transportation Center
+philadelphia-L02,Philadelphia,United States,metro,Line PATCO,#DB5450,14,21.6,15th-16th & Locust,Lindenwold
+philadelphia-L03,Philadelphia,United States,metro,River Line,#015698,21,51.8,Entertainment Center,Trenton
+philadelphia-L04,Philadelphia,United States,metro,SEPTA Broad Street Line,#f58220,22,15.6,NRG,Fern Rock Transportation Center
+philadelphia-L05,Philadelphia,United States,metro,SEPTA Market-Frankford Line,#0097d6,28,20.2,Frankford Transportation Center,69th Street Transportation Center
+philadelphia-L06,Philadelphia,United States,metro,SEPTA Norristown High Speed Line,#5f249f,22,20.7,Norristown Transportation Center,69th Street Transportation Center
+phoenix-L01,Phoenix,United States,light rail,Line A,#448BCD,27,34.7,Downtown Phoenix Hub/Jefferson Street,Gilbert Road/Main Street
+phoenix-L02,Phoenix,United States,light rail,Line B,#F58D20,30,27.9,Baseline/Central Avenue,Metro Parkway
+pittsburgh-L01,Pittsburgh,United States,light rail,PRT Blue Line,#77b6e4,24,16.6,South Hills Village,Allegheny
+pittsburgh-L02,Pittsburgh,United States,light rail,PRT Red Line,#ec1b24,31,17.1,Allegheny,South Hills Village
+pittsburgh-L03,Pittsburgh,United States,light rail,PRT Silver Line,#BCBDC0,31,21.6,Library,Allegheny
+poprad-L01,Poprad,Slovakia,light rail,Os 81XX line,,15,23.1,Štrbské Pleso,Poprad-Tatry TEŽ
+poprad-L02,Poprad,Slovakia,light rail,Os 82XX line,,6,5.3,Starý Smokovec,Tatranská Lomnica
+portland-L01,Portland,United States,light rail,MAX Blue Line,,47,51.3,Cleveland Avenue,Hatfield Government Center
+portland-L02,Portland,United States,light rail,MAX Green Line,,9,10.7,Clackamas Town Center Transit Center,Gateway/Northeast 99th Avenue Transit Center
+portland-L03,Portland,United States,light rail,MAX Orange Line,,18,13.4,Union/Northwest 5th & Glisan,Southeast Park Avenue
+portland-L04,Portland,United States,light rail,MAX Red Line,,35,43.1,Hillsboro Airport/Fairgrounds,Portland International Airport
+portland-L05,Portland,United States,light rail,MAX Yellow Line,,18,12.2,PSU South/Southwest 6th & College,Expo Center
+porto-L01,Porto,Portugal,light rail,Line A,#3CAEEF,23,14.5,Senhor de Matosinhos,Estádio do Dragão
+porto-L02,Porto,Portugal,light rail,Line B,#E62621,36,32.5,Póvoa de Varzim,Estádio do Dragão
+porto-L03,Porto,Portugal,light rail,Line C,#8BC63E,24,18.3,ISMAI,Campanhã
+porto-L04,Porto,Portugal,light rail,Line D,#F9C212,19,10.6,Vila D'Este,Hospital São João
+porto-L05,Porto,Portugal,light rail,Line E,#937BB8,21,15.7,Estádio do Dragão,Aeroporto
+porto-L06,Porto,Portugal,light rail,Line F,#F68B1F,33,20.6,Senhor de Matosinhos,Fânzeres
+porto-alegre-L01,Porto Alegre,Brazil,metro,Line 1,#000080,22,41.2,Novo Hamburgo,Mercado
+potenza-L01,Potenza,Italy,light rail,Line FAL,,13,27.2,Avigliano Città,Tiera
+prague-L01,Prague,Czechia,metro,Line A,#75ac40,16,16.0,Nemocnice Motol,Depo Hostivař
+prague-L02,Prague,Czechia,metro,Line B,#f5d30f,24,24.2,Černý Most,Zličín
+prague-L03,Prague,Czechia,metro,Line C,#e63323,20,20.7,Letňany,Háje
+pune-L01,Pune,India,metro,Line 1,,13,16.1,Swargate,PCMC Bhavan
+pune-L02,Pune,India,metro,Line 2,,16,13.7,Ramwadi,Vanaz
+pune-L03,Pune,India,metro,Line 3,#F91C91,19,21.3,District Court,Maan
+pyongyang-L01,Pyongyang,North Korea,metro,Line 1,,9,9.7,Pulgunbyol,Puhung
+pyongyang-L02,Pyongyang,North Korea,metro,Line 2,,9,14.5,Rakwon,Kwangbok
+qingdao-L01,Qingdao,China,metro,Line 1,#F7B000,42,59.1,Wangjiagang,Dongguozhuang
+qingdao-L02,Qingdao,China,metro,Line 2,#C42C05,33,35.5,Sichuan Road,International Horticultural Expo Park
+qingdao-L03,Qingdao,China,metro,Line 3,#006DBB,23,25.3,Qingdao,Qingdao North
+qingdao-L04,Qingdao,China,metro,Line 4,#007A33,25,29.0,Dahedong,Hall of the People
+qingdao-L05,Qingdao,China,metro,Line 6,#6CACE4,21,28.6,Hengyunshanlu,Lingshan Bay
+qingdao-L06,Qingdao,China,metro,Line 8,#DF1995,17,53.5,Jiaozhoubei,May 4th Square
+qingdao-L07,Qingdao,China,metro,Line 8 Express,#DF1995,6,53.4,May 4th Square,Jiaozhoubei
+qingdao-L08,Qingdao,China,metro,Oceantec Valley Line,#3850a2,21,52.5,Qiangu Mountain,Miaoling Road
+qingdao-L09,Qingdao,China,metro,West Coast Line,#00AB84,23,65.4,Jialingjiang West Road,Dongjiakou
+quezon-city-L01,Quezon City,Philippines,metro,Line 1,#008000,26,25.4,Fernando Poe Jr.,Dr. Santos
+quezon-city-L02,Quezon City,Philippines,metro,Line 2,#800080,13,16.0,Antipolo,Recto
+quezon-city-L03,Quezon City,Philippines,metro,Line 3,#FFCC00,13,16.3,North Avenue,Taft Avenue
+quito-L01,Quito,Ecuador,metro,Line 1,#E31D1B,15,19.8,Quitumbe,El Labrador
+recife-L01,Recife,Brazil,metro,Line 1,#e77405,15,17.6,Recife,Camaragibe
+recife-L02,Recife,Brazil,metro,Line 2,#D9001C,14,15.3,Jaboatão,Recife
+recife-L03,Recife,Brazil,metro,Sul,#1a5ba3,12,13.0,Recife,Cajueiro Seco
+recife-L04,Recife,Brazil,metro,VLT Cabo,#008000,6,17.9,Cabo,Cajueiro Seco
+recife-L05,Recife,Brazil,metro,VLT Cabo - Cajueiro Seco line,#008000,6,17.9,Cajueiro Seco,Cabo
+recife-L06,Recife,Brazil,metro,VLT Curado-Cajueiro Seco line,#999e9e,4,12.3,Curado,Cajueiro Seco
+rennes-L01,Rennes,France,metro,a,#ED1C24,15,8.1,J.F. Kennedy,La Poterie
+rennes-L02,Rennes,France,metro,b,#00893E,15,11.3,Saint-Jacques - Gaîté,Cesson - Viasilva
+rio-de-janeiro-L01,Rio de Janeiro,Brazil,metro,Line 1,#e77405,22,20.5,Uruguai / Tijuca,General Osório / Ipanema
+rio-de-janeiro-L02,Rio de Janeiro,Brazil,metro,Line 2,#028F34,25,29.2,Pavuna,Botafogo
+rio-de-janeiro-L03,Rio de Janeiro,Brazil,metro,Line 4,#FFCC29,6,12.1,General Osório / Ipanema,Jardim Oceânico / Barra da Tijuca
+rio-de-janeiro-L04,Rio de Janeiro,Brazil,metro,Corcovado Train,#D32232,4,3.2,Cosme Velho,Cristo Redentor
+riyadh-L01,Riyadh,Saudi Arabia,metro,Line 1,#00AEE6,25,34.7,SAB Bank,Ad Dar Al Baida
+riyadh-L02,Riyadh,Saudi Arabia,metro,Line 2,#EF3434,15,23.2,King Saud University,King Fahad Stadium
+riyadh-L03,Riyadh,Saudi Arabia,metro,Line 3,#ED872D,22,37.5,Jeddah Road,Khashm Al An
+riyadh-L04,Riyadh,Saudi Arabia,metro,Line 4,#FFD009,9,26.0,King Abdullah Financial District,Airport T1-2
+riyadh-L05,Riyadh,Saudi Arabia,metro,Line 5,#008000,12,11.8,Ministry of Education,National Museum
+riyadh-L06,Riyadh,Saudi Arabia,metro,Line 6,#7F00FF,10,26.0,An Naseem,King Abdullah Financial District
+rome-L01,Rome,Italy,metro,Line A,#F68B1F,27,18.1,Battistini,Anagnina
+rome-L02,Rome,Italy,metro,Line B,#3783C6,26,21.4,Rebibbia,Laurentina
+rome-L03,Rome,Italy,metro,Line C,#008751,24,19.7,Monte Compatri - Pantano,Colosseo
+rome-L04,Rome,Italy,metro,Metromare line,#7EB9E6,14,27.7,Porta San Paolo,Cristoforo Colombo
+rome-L05,Rome,Italy,metro,Roma Viterbo (Urbana) line,#7e7bb4,15,12.0,Flaminio,Montebello
+rotterdam-L01,Rotterdam,Netherlands,metro,Line A,#00AA50,20,16.5,Binnenhof,Schiedam Centrum
+rotterdam-L02,Rotterdam,Netherlands,metro,Line B,#FFD301,32,43.7,Nesselande,Hoek van Holland Strand
+rotterdam-L03,Rotterdam,Netherlands,metro,Line C,#EF1F1F,26,28.3,De Akkers,De Terp
+rotterdam-L04,Rotterdam,Netherlands,metro,Line D,#1BC5E9,17,19.5,De Akkers,Rotterdam Centraal
+rotterdam-L05,Rotterdam,Netherlands,metro,Line E,#1A389A,23,29.5,Den Haag Centraal,Slinge
+saarbrucken-L01,Saarbrücken,Germany,light rail,S 1,#EF7C00,43,40.8,Lebach-Jabach,Sarreguemines
+sacramento-L01,Sacramento,United States,light rail,Blue Line,#002666,28,30.8,Cosumnes River College,Watt/I-80
+sacramento-L02,Sacramento,United States,light rail,Gold Line,#ffba00,30,36.7,Historic Folsom,Sacramento Valley
+sacramento-L03,Sacramento,United States,light rail,Green Line,#006633,9,5.6,13th Street,7th & Richards/Township 9
+saint-petersburg-L01,Saint Petersburg,Russia,metro,Line 1,,20,30.6,Prospekt Veteranov,Devyatkino
+saint-petersburg-L02,Saint Petersburg,Russia,metro,Line 2,,17,32.5,Parnas,Kupchino
+saint-petersburg-L03,Saint Petersburg,Russia,metro,Line 3,,12,26.3,Rybatskoe,Begovaya
+saint-petersburg-L04,Saint Petersburg,Russia,metro,Line 4,,9,13.7,Ulitsa Dybenko,Gornyy institut
+saint-petersburg-L05,Saint Petersburg,Russia,metro,Line 5,,15,24.3,Shushary,Komendantskiy prospekt
+salt-lake-city-L01,Salt Lake City,United States,light rail,Line 701,#004a97,25,29.7,Salt Lake Central,Draper Town Center
+salt-lake-city-L02,Salt Lake City,United States,light rail,Line 703,#be2036,27,35.9,University Medical Center,Daybreak Parkway
+salt-lake-city-L03,Salt Lake City,United States,light rail,Line 704,#2eb566,19,19.6,Airport,West Valley Central
+salvador-L01,Salvador,Brazil,metro,Line 1,,10,14.2,Lapa,Águas Claras
+salvador-L02,Salvador,Brazil,metro,Line 2,,12,18.1,Acesso Norte,Aeroporto
+samara-L01,Samara,Russia,metro,Line 1,,10,10.9,Yungorodok,Alabinskaya
+san-diego-L01,San Diego,United States,light rail,Line 510,#005CB9,32,46.9,UTC Transit Center,San Ysidro
+san-diego-L02,San Diego,United States,light rail,Line 520,#F6821E,18,24.2,Courthouse,El Cajon
+san-diego-L03,San Diego,United States,light rail,Line 530,#04AA4F,24,30.1,El Cajon,12th & Imperial Transit Center
+san-diego-L04,San Diego,United States,light rail,Copper Line,#B06433,4,5.5,Santee Town Center,El Cajon
+san-fernando-L01,San Fernando,Spain,light rail,T1,#7bb932,21,22.6,Cádiz,Pelagatos
+san-francisco-L01,San Francisco,United States,metro,BART Blue Line,#00aeef,18,60.3,Dublin/Pleasanton,Daly City
+san-francisco-L02,San Francisco,United States,metro,BART Green Line,#4db848,22,83.6,Berryessa/North San José,Daly City
+san-francisco-L03,San Francisco,United States,metro,BART Orange Line,#faa61a,21,79.3,Richmond,Berryessa/North San José
+san-francisco-L04,San Francisco,United States,metro,BART Red Line,#ed1c24,24,55.7,Richmond,Millbrae
+san-francisco-L05,San Francisco,United States,metro,BART Yellow Line,#ffe800,27,79.9,Millbrae,Pittsburg/Bay Point Transfer
+san-francisco-L06,San Francisco,United States,metro,BART Yellow Line,#ffe800,3,13.6,Pittsburg/Bay Point Transfer,Antioch
+san-francisco-L07,San Francisco,United States,metro,Line J,#e18813,28,16.8,San Jose Avenue & Geneva Avenue,Church
+san-francisco-L08,San Francisco,United States,metro,Line K,#549dbf,23,13.6,San Jose Avenue & Geneva Avenue,Embarcadero
+san-francisco-L09,San Francisco,United States,metro,Line M,#008851,28,16.4,Embarcadero,San Jose Avenue & Geneva Avenue
+san-francisco-L10,San Francisco,United States,metro,Line N,#004988,37,15.9,Judah Street & La Playa Street,King Street & 4th Street
+san-francisco-L11,San Francisco,United States,metro,Line S,#ffcc00,13,10.9,West Portal,King Street & 4th Street
+san-francisco-L12,San Francisco,United States,metro,Line T,#d40843,22,10.4,Chinatown-Rose Pak,Sunnydale
+san-jose-L01,San Jose,United States,light rail,Blue Line,#3bb4e6,26,26.0,Baypointe,Santa Teresa
+san-jose-L02,San Jose,United States,light rail,Green Line,#a0cf65,26,21.4,Winchester,Old Ironsides
+san-jose-L03,San Jose,United States,light rail,Orange Line,#f79729,26,26.5,Alum Rock,Downtown Mountain View
+san-juan-L01,San Juan,Puerto Rico,metro,Tren Urbano line,,16,15.7,Sagrado Corazón,Bayamón
+santiago-L01,Santiago,Chile,metro,L1,#cc0000,27,18.7,Los Dominicos,San Pablo
+santiago-L02,Santiago,Chile,metro,L2,#ffbe2e,26,23.6,Vespucio Norte,Hospital El Pino
+santiago-L03,Santiago,Chile,metro,L3,#83441D,21,23.1,Plaza Quilicura,Fernando Castillo Velasco
+santiago-L04,Santiago,Chile,metro,L4,#292d91,23,22.9,Tobalaba,Plaza de Puente Alto
+santiago-L05,Santiago,Chile,metro,L4A,#0099ff,6,7.5,Vicuña Mackenna,La Cisterna
+santiago-L06,Santiago,Chile,metro,L5,#006633,30,28.5,Plaza de Maipú,Vicente Valdés
+santiago-L07,Santiago,Chile,metro,L6,#8e16a1,10,13.3,Cerrillos,Los Leones
+santo-domingo-L01,Santo Domingo,Dominican Republic,metro,Line 1,,16,12.2,Mamá Tingó,Centro de los Héroes
+santo-domingo-L02,Santo Domingo,Dominican Republic,metro,Line 2,,23,19.8,Pablo Adón Guzmán,Concepción Bona
+santos-L01,Santos,Brazil,light rail,L1,#005CA9,14,10.0,Terminal Barreiros,Terminal Porto
+santos-L02,Santos,Brazil,light rail,L2,#F26A21,22,16.0,Valongo,Terminal Barreiros
+sanya-L01,Sanya,China,light rail,Tram T1 Line,,15,7.9,Sanya,Jiangang Road
+sao-paulo-L01,São Paulo,Brazil,metro,Line 1,#1266af,23,19.8,Jabaquara - Comitê Paralímpico Brasileiro,Tucuruvi
+sao-paulo-L02,São Paulo,Brazil,metro,Line 2,#008162,14,14.4,Vila Prudente,Vila Madalena
+sao-paulo-L03,São Paulo,Brazil,metro,Line 3,#ef3f32,18,21.5,Palmeiras - Barra Funda,Corinthians-Itaquera
+sao-paulo-L04,São Paulo,Brazil,metro,Line 4,#FFD700,11,12.4,Luz,Vila Sônia - Professora Elizabeth Tenreiro
+sao-paulo-L05,São Paulo,Brazil,metro,Line 5,#9200C3,17,18.5,Capão Redondo,Chácara Klabin
+sao-paulo-L06,São Paulo,Brazil,metro,Line 6,#F96815,6,4.9,João Paulo I,Perdizes
+sao-paulo-L07,São Paulo,Brazil,metro,Line 15,#7b9192,11,13.6,Jardim Colonial,Vila Prudente
+sao-paulo-L08,São Paulo,Brazil,metro,Line 17,#DE7C00,7,5.4,Aeroporto de Congonhas,Morumbi
+sao-paulo-L09,São Paulo,Brazil,metro,Aeromóvel GRU,,4,2.0,GRU CPTM,GRU TPS3
+sapporo-L01,Sapporo,Japan,metro,Namboku Line,#008800,16,13.8,Asabu,Makomanai
+sapporo-L02,Sapporo,Japan,metro,Toho Line,,14,13.1,Sakaemachi,Fukuzumi
+sapporo-L03,Sapporo,Japan,metro,Tōzai Line,#FF8C00,19,19.3,Miyanosawa,Shin Sapporo
+sassari-L01,Sassari,Italy,light rail,Line 1,,8,3.7,Emiciclo Garibaldi,Santa Maria di Pisa
+sassari-L02,Sassari,Italy,light rail,Santa Maria di Pisa,,8,3.7,Santa Maria di Pisa,Emiciclo Garibaldi
+seattle-L01,Seattle,United States,light rail,Line 1,#3DAE2B,27,59.3,Federal Way Downtown,Lynnwood City Center
+seattle-L02,Seattle,United States,light rail,Line 2,#00A0DF,26,49.4,Downtown Redmond,Lynnwood City Center
+seattle-L03,Seattle,United States,light rail,Blue Line,#005793,3,0.8,A Gates,A Gates
+seattle-L04,Seattle,United States,light rail,Green Line,#34b55c,3,0.9,D Gates,D Gates
+sendai-L01,Sendai,Japan,metro,Sendai Subway Namboku Line,,17,13.8,Tomizawa,Izumi-Chuo
+sendai-L02,Sendai,Japan,metro,Sendai Subway Tozai Line,,13,12.2,Yagiyama Zoological Park,Arai
+seoul-L01,Seoul,South Korea,metro,Line 1,#004A85,135,252.0,Yeoncheon,Incheon
+seoul-L02,Seoul,South Korea,metro,Line 2,#00A23F,51,57.2,City Hall,City Hall
+seoul-L03,Seoul,South Korea,metro,Line 2,#F4A462,27,28.0,Geomdan Oryu,Unyeon
+seoul-L04,Seoul,South Korea,metro,Line 3,#ED6C00,44,54.6,Daehwa,Ogeum
+seoul-L05,Seoul,South Korea,metro,Line 4,#009BCE,51,80.6,Buramsan,Oido
+seoul-L06,Seoul,South Korea,metro,Line 5,#794698,56,56.6,Hanam Geomdansan,Banghwa
+seoul-L07,Seoul,South Korea,metro,Line 6,#7C4932,39,35.7,Eungam,Sinnae
+seoul-L08,Seoul,South Korea,metro,Line 7,#6E7E31,53,60.0,Jangam,Seongnam
+seoul-L09,Seoul,South Korea,metro,Line 8,#D11D70,24,28.9,Byeollae,Moran
+seoul-L10,Seoul,South Korea,metro,Line 9,#A49D87,38,36.9,Gaehwa,VHS Medical Center
+seoul-L11,Seoul,South Korea,metro,Gimpo Goldline,#957326,10,21.7,Gimpo Int'l Airport,Yangchon
+seoul-L12,Seoul,South Korea,metro,Line AM,,6,4.8,Incheon Int'l Airport Terminal 1,Yongyu
+seoul-L13,Seoul,South Korea,metro,Line U,#F0831E,15,10.0,Balgok,Tapseok
+seoul-L14,Seoul,South Korea,metro,Sillim Line,#6789CA,11,6.8,Gwanaksan,Saetgang
+seoul-L15,Seoul,South Korea,metro,Ui-Sinseol Line,#BACC50,12,10.9,Sinseol-dong,Bukhansan Ui
+seoul-L16,Seoul,South Korea,metro,Uijeongbugyeongjeoncheol,#F0831E,15,10.0,Balgok,Tapseok
+seoul-L17,Seoul,South Korea,metro,Wolmi Sea Train,,4,3.4,Wolmi Sea,Wolmi Sea
+seoul-L18,Seoul,South Korea,metro,Yongin Light Rail Transit,#44A436,15,16.4,Jeondae·Everland,Giheung
+sevilla-L01,Sevilla,Spain,metro,L1,,18,15.6,Cavaleri,Olivar de Quintos
+shanghai-L01,Shanghai,China,metro,Line 1,#E4002B,28,36.0,Fujin Road,Xinzhuang
+shanghai-L02,Shanghai,China,metro,Line 2,#97D700,32,60.9,Pudong Airport Terminal 1&2,Panxiang Road · Shanghai National Accounting Institute
+shanghai-L03,Shanghai,China,metro,Line 3,#FFD100,29,38.7,North Jiangyang Road,Shanghai South
+shanghai-L04,Shanghai,China,metro,Line 4,#5F259F,26,32.3,Yishan Road,Yishan Road
+shanghai-L05,Shanghai,China,metro,Line 5,#AC4FC6,19,31.2,Fengxian Xincheng,Xinzhuang
+shanghai-L06,Shanghai,China,metro,Line 6,#D9017A,28,31.1,Oriental Sports Center,Gangcheng Road
+shanghai-L07,Shanghai,China,metro,Line 7,#FF6900,33,41.2,Meilan Lake,Huamu Road
+shanghai-L08,Shanghai,China,metro,Line 8,#009FDF,30,35.3,Shendu Highway,Shiguang Road
+shanghai-L09,Shanghai,China,metro,Line 9,#71C5E8,34,61.5,Shanghai Songjiang,Caolu
+shanghai-L10,Shanghai,China,metro,Line 10,#C1A7E2,37,43.5,Hongqiao,Jilong Road
+shanghai-L11,Shanghai,China,metro,Line 12,#007B5F,32,38.2,Qixin Road,Jinhai Road
+shanghai-L12,Shanghai,China,metro,Line 13,#EF95CF,31,36.8,Zhangjiang Road,Jinyun Road
+shanghai-L13,Shanghai,China,metro,Line 14,#827a04,31,37.1,Guiqiao Road,Fengbang
+shanghai-L14,Shanghai,China,metro,Line 15,#BBA786,30,39.5,Zizhu Hi-tech Park,Gucun Park
+shanghai-L15,Shanghai,China,metro,Line 16,#2CD5C4,13,54.4,Dishui Lake,Longyang Road
+shanghai-L16,Shanghai,China,metro,Line 17,#C09C83,14,38.9,Hongqiao,Xicen
+shanghai-L17,Shanghai,China,metro,Line 18,#d6a461,31,42.6,Hangtou,Kangwen Road
+shanghai-L18,Shanghai,China,metro,Pujiang Line,#999999,6,5.3,Huizhen Road,Shendu Highway
+shaoxing-L01,Shaoxing,China,metro,Line 1,#c5003e,33,50.0,Fangquan,Guniangqiao
+shaoxing-L02,Shaoxing,China,metro,Line 2,#307FE2,9,10.1,People's Hospital,Tandu
+shenyang-L01,Shenyang,China,metro,Line 1,#B63F1F,32,41.1,Shisanhao Jie,Shuangma
+shenyang-L02,Shenyang,China,metro,Line 2,#E5703A,33,42.1,Taoxian Airport,Pu Tian Road
+shenyang-L03,Shenyang,China,metro,Line 3,#FF007F,27,34.4,Lida,Fangjialan
+shenyang-L04,Shenyang,China,metro,Line 4,#4B0082,23,30.4,Chuangxin Lu,Zhengxinlu
+shenyang-L05,Shenyang,China,metro,Line 9,#017CBF,23,27.2,Nujianggongyuan,Jianzhudaxue
+shenyang-L06,Shenyang,China,metro,Line 10,#62AA3C,21,26.1,Dingxianghu,Zhangshabu
+shenyang-L07,Shenyang,China,metro,Shenyang Metro Line 4,#4B0082,23,30.4,Zhengxinlu,Chuangxin Lu
+shenzhen-L01,Shenzhen,China,metro,Line 1,#00AB39,30,39.4,Luohu,Airport East
+shenzhen-L02,Shenzhen,China,metro,Line 1,#93CB44,12,6.7,Qinghu,Xiawei
+shenzhen-L03,Shenzhen,China,metro,Line 1,#1974D2,11,7.5,BYD North,Pingshan
+shenzhen-L04,Shenzhen,China,metro,Line 2,#DB6D1C,27,30.2,Wanxia,Liantang
+shenzhen-L05,Shenzhen,China,metro,Line 2,#00491E,15,8.1,Qinghu,Xinlan
+shenzhen-L06,Shenzhen,China,metro,Line 3,#00A2E1,38,49.4,Futian Bonded Area,Pingdi Liulian
+shenzhen-L07,Shenzhen,China,metro,Line 4,#DC241F,23,29.5,Futian Checkpoint,Niuhu
+shenzhen-L08,Shenzhen,China,metro,Line 5,#9950B2,37,47.2,Chiwan,Grand Theater
+shenzhen-L09,Shenzhen,China,metro,Line 6B,#428D89,7,9.3,SUAT,Guangmingcheng
+shenzhen-L10,Shenzhen,China,metro,Line 7,#0035AD,29,29.4,SZU Lihu Campus,Tai'an
+shenzhen-L11,Shenzhen,China,metro,Line 8,#DB6D1C,7,12.5,Xiyong,Shenwai Senior Campus
+shenzhen-L12,Shenzhen,China,metro,Line 9,#846E74,32,32.9,Qianwan,Wenjin
+shenzhen-L13,Shenzhen,China,metro,Line 10,#F8779E,24,27.8,Futian Checkpoint,Shuangyong Street
+shenzhen-L14,Shenzhen,China,metro,Line 11,#6A1D44,22,54.0,Hongling South,Bitou
+shenzhen-L15,Shenzhen,China,metro,Line 12,#A192B2,39,44.2,Songgang,Zuopaitai East
+shenzhen-L16,Shenzhen,China,metro,Line 13,#DE7C00,26,38.8,Shenzhen Bay Checkpoint,Lisonglang
+shenzhen-L17,Shenzhen,China,metro,Line 14,#f2c75c,18,46.3,Gangxia North,Shatian
+shenzhen-L18,Shenzhen,China,metro,Line 16,#1E22AA,32,36.0,Tianxin,Yuanshan Xikeng
+shenzhen-L19,Shenzhen,China,metro,Line 20,#88dbdf,5,7.6,Convention & Exhibition City,Airport North
+shenzhen-L20,Shenzhen,China,metro,Line 505,#E6180A,16,6.9,Sam Shing,Siu Hong
+shenzhen-L21,Shenzhen,China,metro,Line 507,#1A8539,15,5.3,Tuen Mun Ferry Pier,Tin King
+shenzhen-L22,Shenzhen,China,metro,Line 610,#8D3219,25,12.9,Tuen Mun Ferry Pier,Yuen Long
+shenzhen-L23,Shenzhen,China,metro,Line 614,#44ADC3,24,12.1,Yuen Long,Tuen Mun Ferry Pier
+shenzhen-L24,Shenzhen,China,metro,Line 614P,#F4858D,13,4.8,Tuen Mun Ferry Pier,Siu Hong
+shenzhen-L25,Shenzhen,China,metro,Line 615,#F4E619,26,13.5,Yuen Long,Tuen Mun Ferry Pier
+shenzhen-L26,Shenzhen,China,metro,Line 615P,#006684,16,6.1,Siu Hong,Tuen Mun Ferry Pier
+shenzhen-L27,Shenzhen,China,metro,Line 705,#8CC022,15,5.4,Tin Shui Wai,Tin Shui Wai
+shenzhen-L28,Shenzhen,China,metro,Line 706,#BA85BB,15,5.4,Tin Shui Wai,Tin Shui Wai
+shenzhen-L29,Shenzhen,China,metro,Line 751,#F58C14,23,10.7,Yau Oi,Tin Yat
+shenzhen-L30,Shenzhen,China,metro,Line 751P,#000000,15,7.7,Tin Yat,Siu Hong
+shenzhen-L31,Shenzhen,China,metro,Line 761P,#70147B,14,6.2,Yuen Long,Tin Yat
+shenzhen-L32,Shenzhen,China,metro,Dawn Express,#DB6D1C,13,49.5,Wanxia,Xiyong
+shenzhen-L33,Shenzhen,China,metro,Subway Line 2&8,#DB6D1C,43,58.5,Xiyong,Chiwan
+shenzhen-L34,Shenzhen,China,metro,Tuen Ma Line,#923011,11,32.4,Tuen Mun,East Tsim Sha Tsui
+shijiazhuang-L01,Shijiazhuang,China,metro,Line 1,#e53e30,30,39.2,Huai'anxilu,Dongyang
+shijiazhuang-L02,Shijiazhuang,China,metro,Line 2,#fec30a,15,14.6,Liuxinzhuang,Jiahua Road
+shijiazhuang-L03,Shijiazhuang,China,metro,Line 3,#00a1e0,22,25.5,Xisanzhuang,Lexiang
+shiraz-L01,Shiraz,Iran,metro,Line 1,#EE3C3C,20,22.1,Ehsan,Shahid Dastgheib
+shiraz-L02,Shiraz,Iran,metro,Line 2,#229954,7,7.0,Ghahramanan,Emam Hossein
+singapore-L01,Singapore,Singapore,metro,Bukit Panjang Line,#748477,13,6.5,Choa Chu Kang,Choa Chu Kang
+singapore-L02,Singapore,Singapore,metro,Circle Line,#fa9e0d,33,35.2,Prince Edward Road,Dhoby Ghaut
+singapore-L03,Singapore,Singapore,metro,Downtown Line,#0354a6,37,39.2,Bukit Panjang,Sungei Bedok
+singapore-L04,Singapore,Singapore,metro,East Coast Line,#9D5B25,29,38.5,Woodlands North,Sungei Bedok
+singapore-L05,Singapore,Singapore,metro,East-West Line,#009645,35,52.3,Tuas Link,Pasir Ris
+singapore-L06,Singapore,Singapore,metro,Jurong Region Line,,24,19.3,Peng Kang Hill,Choa Chu Kang
+singapore-L07,Singapore,Singapore,metro,North East Line,#9016b2,17,20.2,HarbourFront,Punggol Coast
+singapore-L08,Singapore,Singapore,metro,North-South Line,#dc241f,27,41.2,Marina South Pier,Jurong East
+singapore-L09,Singapore,Singapore,metro,Punggol Line,#748477,15,8.3,Punggol,Punggol
+singapore-L10,Singapore,Singapore,metro,Sengkang Line,#748477,14,9.4,Sengkang,Sengkang
+singapore-L11,Singapore,Singapore,metro,Sentosa Express,,4,1.7,VivoCity,Beach
+sobral-L01,Sobral,Brazil,light rail,Norte,,7,5.7,Novo Recanto,Cohab III
+sobral-L02,Sobral,Brazil,light rail,Sul,,6,5.2,Cohab II,Sumaré
+sofia-L01,Sofia,Bulgaria,metro,M1,#FF0000,16,16.4,Business park Sofia,Slivnitsa
+sofia-L02,Sofia,Bulgaria,metro,M2,,13,11.2,Obelya,Vitosha
+sofia-L03,Sofia,Bulgaria,metro,M3,,15,14.8,General Vladimir Vazov,Gorna banya
+sofia-L04,Sofia,Bulgaria,metro,M4,,19,20.4,Sofia Airport,Slivnitsa
+st-louis-L01,St. Louis,United States,light rail,MetroLink Blue Line,#5F5FA8,25,33.9,Shrewsbury-Lansdowne I-44,Fairview Heights
+st-louis-L02,St. Louis,United States,light rail,MetroLink Red Line,#F80000,30,61.5,Lambert Airport Terminal 1,MidAmerica Airport
+stockholm-L01,Stockholm,Sweden,metro,Line 10,,14,13.9,Kungsträdgården,Hjulsta
+stockholm-L02,Stockholm,Sweden,metro,Line 11,,11,14.0,Akalla,Kungsträdgården
+stockholm-L03,Stockholm,Sweden,metro,Line 13,,25,25.0,Norsborg,Ropsten
+stockholm-L04,Stockholm,Sweden,metro,Line 14,,18,18.1,Mörby centrum,Fruängen
+stockholm-L05,Stockholm,Sweden,metro,Line 17,,32,25.6,Hässelby strand,Skarpnäck
+stockholm-L06,Stockholm,Sweden,metro,Line 18,,35,28.0,Hässelby strand,Farsta strand
+stockholm-L07,Stockholm,Sweden,metro,Line 19,,35,27.2,Hässelby strand,Hagsätra
+stockholm-L08,Stockholm,Sweden,metro,Line 21,#B56631,13,8.7,Ropsten,Gåshaga brygga
+stockholm-L09,Stockholm,Sweden,metro,Line 30,#D77D00,26,17.2,Sickla,Solna
+stockholm-L10,Stockholm,Sweden,metro,Line 31,#D77D00,6,3.9,Bromma flygplats,Alviks strand
+stuttgart-L01,Stuttgart,Germany,light rail,U1,#C7956C,25,13.5,Heslach Vogelrain,Schwabenlandhalle
+stuttgart-L02,Stuttgart,Germany,light rail,U11,#CCCCCC,14,7.2,Hauptbahnhof,NeckarPark
+stuttgart-L03,Stuttgart,Germany,light rail,U12,#93BBE9,36,22.6,Dürrlewang,Remseck Neckargröningen
+stuttgart-L04,Stuttgart,Germany,light rail,U13,#EDA5B4,25,13.6,Hedelfingen,Feuerbach Pfostenwäldle
+stuttgart-L05,Stuttgart,Germany,light rail,U14,#69BE51,33,17.6,Vaihingen,Mühlhausen
+stuttgart-L06,Stuttgart,Germany,light rail,U15,#005AAB,32,16.7,Heumaden,Stammheim
+stuttgart-L07,Stuttgart,Germany,light rail,U19,#CCCCCC,10,5.4,Neugereut,NeckarPark
+stuttgart-L08,Stuttgart,Germany,light rail,U2,#F58220,28,13.4,Botnang,Neugereut
+stuttgart-L09,Stuttgart,Germany,light rail,U3,#935F39,11,7.5,Plieningen,Vaihingen
+stuttgart-L10,Stuttgart,Germany,light rail,U4,#7A68AE,21,9.1,Untertürkheim Bf,Hölderlinplatz
+stuttgart-L11,Stuttgart,Germany,light rail,U5,#00BAF2,23,14.2,Killesberg,Leinfelden Neuer Markt
+stuttgart-L12,Stuttgart,Germany,light rail,U6,#EC008C,43,27.0,Gerlingen,Flughafen/Messe
+stuttgart-L13,Stuttgart,Germany,light rail,U7,#0EB48D,36,22.6,Nellingen Ostfildern,Mönchfeld
+stuttgart-L14,Stuttgart,Germany,light rail,U8,#C3B47D,26,17.1,Nellingen Ostfildern,Vaihingen
+stuttgart-L15,Stuttgart,Germany,light rail,U9,#FFD503,28,12.6,Hedelfingen,Botnang
+suzhou-L01,Suzhou,China,metro,Line 1,#5CB439,24,24.7,Zhongnan Jie,Mudu
+suzhou-L02,Suzhou,China,metro,Line 2,#E60000,35,39.3,Qihe,Sangtian Dao
+suzhou-L03,Suzhou,China,metro,Line 3,#F57B00,35,40.5,Fengting Avenue,Suzhou Xinqu
+suzhou-L04,Suzhou,China,metro,Line 4,#0072CE,38,49.4,Longdaobang,Tongli
+suzhou-L05,Suzhou,China,metro,Line 5,#E93CAC,34,40.2,Yangchenghu South,Taihu Xiangshan
+suzhou-L06,Suzhou,China,metro,Line 6,#3FB9E4,30,33.5,Suzhou Xinqu,Nanxiebu
+suzhou-L07,Suzhou,China,metro,Line 7,#A77BCA,19,23.4,Hongzhuang,Changlou
+suzhou-L08,Suzhou,China,metro,Line 8,#A09200,28,33.4,Chefang,Xijinqiao
+suzhou-L09,Suzhou,China,metro,Line 11,#f1c6a6,52,69.0,Hengshan,Huaqiao
+sydney-L01,Sydney,Australia,metro,Kingsford Line,#781140,15,8.0,Juniors Kingsford,Circular Quay
+sydney-L02,Sydney,Australia,metro,L1,#BE1622,23,11.7,Central Grand Concourse,Dulwich Hill
+sydney-L03,Sydney,Australia,metro,L4,#BB2043,16,9.9,Westmead Light Rail,Carlingford Light Rail
+sydney-L04,Sydney,Australia,metro,North West & Bankstown Line,#168388,32,61.3,Bankstown,Tallawong
+sydney-L05,Sydney,Australia,metro,Randwick Line,#DD1E25,14,7.8,Randwick,Circular Quay
+szeged-L01,Szeged,Hungary,light rail,Line 1,#FDC434,21,28.6,Hódmezővásárhely vasútállomás,Szeged vasútállomás
+tabriz-L01,Tabriz,Iran,metro,Line 1,#147049,18,15.8,El Goli,Noor
+taichung-L01,Taichung,Taiwan,metro,Line 1,,18,16.1,Beitun Main,HSR Taichung
+taipei-L01,Taipei,Taiwan,metro,Circular Line,#ffd900,14,14.6,Dapinglin,New Taipei Industrial Park
+taipei-L02,Taipei,Taiwan,metro,Line A,#2C5AA5,22,47.4,Taipei main,Laojie River
+taipei-L03,Taipei,Taiwan,metro,Line G,#1e7b54,19,18.3,Xindian,Songshan
+taipei-L04,Taipei,Taiwan,metro,Line K,#c3b091,9,6.7,Shuangcheng,Shisizhang
+taipei-L05,Taipei,Taiwan,metro,Line V,#FEBEB5,11,7.1,Hongshulin,Kanding
+taipei-L06,Taipei,Taiwan,metro,Nangang-Banqiao-Tucheng Line,#007ec7,23,25.4,Dingpu,Taipei Nangang Exhibition Center
+taipei-L07,Taipei,Taiwan,metro,Sanying Line,#6DB7D0,12,11.5,Yingtao Fude,Dingpu
+taipei-L08,Taipei,Taiwan,metro,Wenhu Line,#A74C00,24,22.2,Taipei Nangang Exhibition Center,Taipei Zoo
+taipei-L09,Taipei,Taiwan,metro,Xinlu line,,26,27.8,Nanshijiao,Huilong
+taipei-L10,Taipei,Taiwan,metro,Xinyi line,#FF0000,28,27.8,Tamsui,Guangci/Fengtian Temple
+taiyuan-L01,Taiyuan,China,metro,Line 1,#1B5EAB,24,27.0,Helongwan,Taiyuan Airport Terminals 1 & 2
+taiyuan-L02,Taiyuan,China,metro,Line 2,#B31C21,22,23.1,Xiqiao,Jiancaoping
+taizhou-L01,Taizhou,China,metro,Taizhou Rail Transit Line,#0061AE,15,45.7,Chengnan,Taizhou
+tashkent-L01,Tashkent,Uzbekistan,metro,Line 1,,17,21.0,Chinor,Buyuk Ipak Yo'li
+tashkent-L02,Tashkent,Uzbekistan,metro,Line 2,,11,12.9,Beruniy,Do'stlik
+tashkent-L03,Tashkent,Uzbekistan,metro,Line 3,,8,9.0,Turkiston,rik
+tashkent-L04,Tashkent,Uzbekistan,metro,Line 4,#9933FF,15,24.3,Qipchok,Texnopark
+tbilisi-L01,Tbilisi,Georgia,metro,Line 1,#FF0000,16,19.0,Varketili,Akhmeteli Theatre
+tbilisi-L02,Tbilisi,Georgia,metro,Line 2,,7,7.1,State University,Square-2
+tehran-L01,Tehran,Iran,metro,Line 1,#FF0F04,32,77.9,Kahrizak,Tajrish
+tehran-L02,Tehran,Iran,metro,Line 2,#003380,22,22.8,Sadeghiyeh,Farhangsara
+tehran-L03,Tehran,Iran,metro,Line 3,#00aad4,25,29.8,Ghaem,Azadegan
+tehran-L04,Tehran,Iran,metro,Line 4,,22,22.5,Allameh Ja'fari,Shahid Kolahdouz
+tehran-L05,Tehran,Iran,metro,Line 6,#FF5599,26,29.3,Shahid Arman Aliverdi,Shohada-ye Dowlat Abad
+tehran-L06,Tehran,Iran,metro,Line 7,#6A00FF,22,24.5,Meydan-e Ketab,Varzeshgah-e Takhti
+tel-aviv-L01,Tel Aviv,Israel,light rail,Red Line,,34,23.1,HaKomemiyut,Petah Tikva CBS
+teresina-L01,Teresina,Brazil,light rail,Line 1,#8A8988,10,47.3,Engenheiro Alberto Tavares Silva,Altos
+thessaloniki-L01,Thessaloníki,Greece,metro,Line 1,#ff0000,13,7.7,Thessaloniki New,Nea Elvetia
+thessaloniki-L02,Thessaloníki,Greece,metro,Line 2,#0070ff,16,10.4,Mikra,Thessaloniki New
+tianjin-L01,Tianjin,China,metro,Line 1,#BD0016,29,38.7,Shuangqiaohe,Liuyuan
+tianjin-L02,Tianjin,China,metro,Line 2,#ECE114,20,25.3,Binhai International Airport,Caozhuang
+tianjin-L03,Tianjin,China,metro,Line 3,#128BBE,26,31.2,Nanzhan,Xiaodian
+tianjin-L04,Tianjin,China,metro,Line 4,#1c7736,30,37.0,Xizhan,Xiaojie
+tianjin-L05,Tianjin,China,metro,Line 5,#FB6F14,29,33.9,Beichenkejiyuanbei,Jinghuadongdao
+tianjin-L06,Tianjin,China,metro,Line 6,#9F216F,40,41.1,Nansunzhuang,Lushui Avenue
+tianjin-L07,Tianjin,China,metro,Line 7,#b17833,15,18.5,Gulou,Saidalu
+tianjin-L08,Tianjin,China,metro,Line 8,#602E7C,30,34.7,Zhongbei,Xianshuiguxi
+tianjin-L09,Tianjin,China,metro,Line 9,#063A91,21,50.5,Donghailu,Tianjin
+tianjin-L10,Tianjin,China,metro,Line 10,#B9CF09,21,20.1,Yudongcheng,Yutai
+tianjin-L11,Tianjin,China,metro,Line 11,#004998,21,20.9,Shuishanggongyuanxilu,Dongliliujinglu
+tianjin-L12,Tianjin,China,metro,Jinjing line,#F8B5C4,4,12.0,Jinghuadongdao,Tuanboyixueyuan
+tianshui-L01,Tianshui,China,light rail,Line 1,,12,12.6,Tianshui,Wulipu
+tokyo-L01,Tokyo,Japan,metro,Asakusa Line,#E85298,20,18.1,Nishi-magome,Oshiage
+tokyo-L02,Tokyo,Japan,metro,Chiyoda Line,#00A650,20,22.4,Kita-ayase,Yoyogi-Uehara
+tokyo-L03,Tokyo,Japan,metro,Fukutoshin Line,#9C5E31,16,19.0,Wakoshi,Shibuya
+tokyo-L04,Tokyo,Japan,metro,Ginza Line,#FF9500,19,13.5,Asakusa,Shibuya
+tokyo-L05,Tokyo,Japan,metro,Green Line,#048D58,10,12.4,Nakayama,Hiyoshi
+tokyo-L06,Tokyo,Japan,metro,Hanzōmon Line,#8F76D6,14,15.4,Shibuya,Oshiage
+tokyo-L07,Tokyo,Japan,metro,Hibiya Line,#B5B5AC,22,18.7,Naka-meguro,Kita-Senju
+tokyo-L08,Tokyo,Japan,metro,Ina Line,#10A899,13,12.6,Uchijuku,Dagong
+tokyo-L09,Tokyo,Japan,metro,Line S,,9,37.3,Toyosu,Kotesashi
+tokyo-L10,Tokyo,Japan,metro,Line U,#1662B8,16,12.5,Shimbashi,Toyosu
+tokyo-L11,Tokyo,Japan,metro,Marunouchi Line,#F62E36,28,26.1,Ogikubo,Ikebukuro
+tokyo-L12,Tokyo,Japan,metro,Mita Line,#0079C2,27,25.3,Meguro,Nishi-takashimadaira
+tokyo-L13,Tokyo,Japan,metro,Namboku Line,#00AC9B,19,20.0,Meguro,Akabane-iwabuchi
+tokyo-L14,Tokyo,Japan,metro,Oedo Line,#B6007A,38,37.1,Hikarigaoka,Tochomae
+tokyo-L15,Tokyo,Japan,metro,Saitama Rapid Railway Line,#3564AF,8,13.6,Akabane-iwabuchi,Urawa-misono
+tokyo-L16,Tokyo,Japan,metro,Seibu Yamaguchi Line,#EF473D,3,2.2,Tamako,Seibukyujo-mae
+tokyo-L17,Tokyo,Japan,metro,Shinjuku Line,#6CBB5A,21,23.1,Motoyawata,Shinsen-Shinjuku
+tokyo-L18,Tokyo,Japan,metro,Tama Monorail Line,#22625E,19,15.3,Kamikitadai,Tama Center
+tokyo-L19,Tokyo,Japan,metro,Tokyo Monorail Local,#003685,11,16.1,Monorail Hamamatsucho,Haneda Airport Terminal 2
+tokyo-L20,Tokyo,Japan,metro,Tokyo Monorail Rapid,#f16d00,7,14.7,Haneda Airport Terminal 2,Monorail Hamamatsucho
+tokyo-L21,Tokyo,Japan,metro,Tokyu Setagaya Line,#fcc70d,10,4.8,Sangen-jaya,Shimo-takaido
+tokyo-L22,Tokyo,Japan,metro,Tōyō Rapid Railway Line,#02AC39,9,16.0,Toyo-Katsutadai,Nishi-Funabashi
+tokyo-L23,Tokyo,Japan,metro,Tōzai Line,#009BBF,23,29.8,Nakano,Nishi-Funabashi
+tokyo-L24,Tokyo,Japan,metro,Tōzai Rapid Line,#009BBF,16,29.6,Nakano,Nishi-Funabashi
+tokyo-L25,Tokyo,Japan,metro,Yūrakuchō Line,#C1A470,24,27.2,Wakoshi,Shin-kiba
+toronto-L01,Toronto,Canada,metro,Line 1,#F8C300,38,37.1,Vaughan Metropolitan Centre,Finch
+toronto-L02,Toronto,Canada,metro,Line 2,#00923F,31,25.8,Kipling,Kennedy
+toronto-L03,Toronto,Canada,metro,Line 4,#A21A68,5,5.4,Don Mills,Sheppard-Yonge
+toronto-L04,Toronto,Canada,metro,Line 5,#FF7D24,25,18.7,Mount Dennis,Kennedy
+toronto-L05,Toronto,Canada,metro,Line 6,#8A999A,19,11.0,Humber College,Finch West
+toronto-L06,Toronto,Canada,metro,LINK,#336699,3,1.3,Terminal 1,Viscount
+toulouse-L01,Toulouse,France,metro,Line A,#DB001B,18,11.1,Balma-Gramont,Basso Cambo
+toulouse-L02,Toulouse,France,metro,Line B,#FFD900,20,13.6,Borderouge,Ramonville
+tunis-L01,Tunis,Tunisia,light rail,Line 1,,11,7.5,بن عروس,Place de Barcelone
+tunis-L02,Tunis,Tunisia,light rail,Line 2,,12,7.2,Ariana,ساحة الجمهورية
+tunis-L03,Tunis,Tunisia,light rail,Line 3,,12,7.4,Ibn Khaldoun,Place de Barcelone
+tunis-L04,Tunis,Tunisia,light rail,Line 4,,22,15.2,Kheireddine,Tunis Marine
+tunis-L05,Tunis,Tunisia,light rail,Line 5,,15,9.1,الانطلاقة,Place de Barcelone
+tunis-L06,Tunis,Tunisia,light rail,Line 6,,19,12.4,المروج 4,Tunis Marine
+tunis-L07,Tunis,Tunisia,light rail,TGM,,18,18.6,Tunis Marine,La Marsa Plage
+urumqi-L01,Ürümqi,China,metro,Line 1,#10069F,21,25.6,International Airport,Santunbei
+urumqi-L02,Ürümqi,China,metro,Line 2,#F3C445,10,12.0,Nanmen,Huashan Street
+utrecht-L01,Utrecht,Netherlands,light rail,Line 20,#ff0010,24,17.7,P+R Science Park,Nieuwegein-Zuid
+utrecht-L02,Utrecht,Netherlands,light rail,Line 21,#ff0010,28,21.2,P+R Science Park,IJsselstein-Zuid
+utrecht-L03,Utrecht,Netherlands,light rail,Line 22,#ff0010,9,6.4,P+R Science Park,CS Centrumzijde
+valencia-L01,Valencia,Spain,metro,Line 1,#FDC600,40,69.3,Castelló,Bétera
+valencia-L02,Valencia,Spain,metro,Line 2,#E70095,34,37.2,Torrent Avinguda,Llíria
+valencia-L03,Valencia,Spain,metro,Line 3,#DD052B,27,23.7,Aeroport,Rafelbunyol
+valencia-L04,Valencia,Spain,metro,Line 5,#009870,18,12.7,Aeroport,Marítim
+valencia-L05,Valencia,Spain,metro,Line 7,#f28c00,16,13.9,Marítim,Torrent Avinguda
+valencia-L06,Valencia,Spain,metro,Line 9,#B7814F,24,25.3,Alboraia Peris Aragó,Riba-roja de Túria
+valencia-ve-L01,Valencia,Venezuela,light rail,Line 1,#cc0000,9,6.1,Monumental,Francisco de Miranda
+vancouver-L01,Vancouver,Canada,metro,Canada Line,#009ac8,17,17.5,Richmond–Brighouse,Waterfront
+vancouver-L02,Vancouver,Canada,metro,Expo Line,#0060a9,24,32.9,King George,Waterfront
+vancouver-L03,Vancouver,Canada,metro,Millennium Line,#ffd520,17,23.6,Lafarge Lake–Douglas,VCC–Clark
+vienna-L01,Vienna,Austria,metro,U1,#E3000F,24,18.6,Oberlaa,Leopoldau
+vienna-L02,Vienna,Austria,metro,U2,#A862A4,21,15.7,Karlsplatz,Seestadt
+vienna-L03,Vienna,Austria,metro,U3,#EF7C00,21,12.9,Ottakring,Simmering
+vienna-L04,Vienna,Austria,metro,U4,#319F49,20,15.7,Hütteldorf,Heiligenstadt
+vienna-L05,Vienna,Austria,metro,U6,#9D6830,24,16.7,Siebenhirten,Floridsdorf
+vienna-L06,Vienna,Austria,metro,WLB,#005395,38,28.7,Baden Josefsplatz,"Oper, Karlsplatz"
+vista-L01,Vista,United States,light rail,Line 399,#1c3f94,15,33.0,Oceanside,Escondido Transit Center
+volgograd-L01,Volgograd,Russia,light rail,Line 2,,21,16.5,Elshanka,VGTZ
+volgograd-L02,Volgograd,Russia,light rail,Tramvay ST,,19,13.1,VGTZ,Ploshchad Chekistov
+warsaw-L01,Warsaw,Poland,metro,M1,,21,21.3,Młociny,Kabaty
+warsaw-L02,Warsaw,Poland,metro,M2,#c60c30,18,16.8,Bródno,Bemowo
+washington-L01,Washington,United States,metro,WMATA Blue Line,#009CDE,25,43.7,Franconia–Springfield,Downtown Largo
+washington-L02,Washington,United States,metro,WMATA Green Line,#00B140,21,33.9,Greenbelt,Branch Avenue
+washington-L03,Washington,United States,metro,WMATA Orange Line,#ED8B00,22,40.1,New Carrollton,Vienna/Fairfax–GMU
+washington-L04,Washington,United States,metro,WMATA Red Line,#BF0D3E,27,49.4,Glenmont,Shady Grove
+washington-L05,Washington,United States,metro,WMATA Silver Line,#919D9D,33,83.0,Downtown Largo,Ashburn
+washington-L06,Washington,United States,metro,WMATA Yellow Line,#FFD100,22,33.2,Greenbelt,Huntington
+wenzhou-L01,Wenzhou,China,metro,S1,#1B61AE,18,49.1,Tongling,Shuang'ou Avenue
+wenzhou-L02,Wenzhou,China,metro,S2,#E4222B,20,58.0,Dongshan,Qingdong Road
+wuhan-L01,Wuhan,China,metro,Line 1,#0067A1,32,36.9,Hankou North,Jinghe
+wuhan-L02,Wuhan,China,metro,Line 2,#EC9CBB,38,53.9,Tianhe International Airport,Fozuling
+wuhan-L03,Wuhan,China,metro,Line 3,#D3B466,24,28.4,Zhuanyang Boulevard,Hongtu Boulevard
+wuhan-L04,Wuhan,China,metro,Line 4,#A6D30B,37,47.8,Bailin,Wuhan
+wuhan-L05,Wuhan,China,metro,Line 5,#a43034,27,35.3,Hongxia,Wuhan
+wuhan-L06,Wuhan,China,metro,Line 6,#007128,32,40.5,Xincheng 11th Road,Dongfeng Motor Corporation
+wuhan-L07,Wuhan,China,metro,Line 7,#EB7C16,36,79.6,Huangpiguangchang,Qinglongshan Ditiexiaozhen
+wuhan-L08,Wuhan,China,metro,Line 8,#9DABAA,26,35.1,Jintan Road,Military Athletes' Village
+wuhan-L09,Wuhan,China,metro,Line 11,#F6D300,23,37.7,Jiang'an Road,Gedian South
+wuhan-L10,Wuhan,China,metro,Line 12,#00A3E9,37,56.1,Science Park,Gangduhuayuan
+wuhan-L11,Wuhan,China,metro,Line 16,#c24c6d,14,34.7,Hannan General Airport,South International Expo Centre
+wuhan-L12,Wuhan,China,metro,Line 19,#5ac1a7,7,19.9,Xinyuexi Park,West Square of Wuhan
+wuhan-L13,Wuhan,China,metro,Line 21,#B2007B,18,36.1,Zhongyi Road,Jintai
+wuhu-L01,Wuhu,China,monorail,Line 1,#e72718,25,28.3,Baimashan,Baoshunlu
+wuhu-L02,Wuhu,China,monorail,Line 2,#00a3e8,11,14.1,Jiuziguangchang,Wanchunhulu
+wuppertal-L01,Wuppertal,Germany,monorail,Line 60,#00FFFF,20,12.3,Vohwinkel Schwebebahn,Oberbarmen Bahnhof
+wuxi-L01,Wuxi,China,metro,Line 1,#f03b3f,27,31.5,Yanqiao,Nanfangquan
+wuxi-L02,Wuxi,China,metro,Line 2,#00a43c,21,24.4,Meiyuan Kaiyuan Temple,Wuxi Dong
+wuxi-L03,Wuxi,China,metro,Line 3,#00A9E0,21,26.3,Sumiao,Sunan Shuofang International Airport
+wuxi-L04,Wuxi,China,metro,Line 4,#800080,24,30.4,Xishi Road,Liutan
+wuxi-L05,Wuxi,China,metro,S1,#EE2737,10,28.8,Jiangyin Bund,Yanqiao
+xiamen-L01,Xiamen,China,metro,Line 1,#EC7000,24,28.5,Yannei,Zhenhai Road
+xiamen-L02,Xiamen,China,metro,Line 2,#4BB134,32,38.8,Wuyuanwan,Tianzhushan
+xiamen-L03,Xiamen,China,metro,Line 3,#0C89DE,21,24.9,Caicuo,Xiamen
+xiamen-L04,Xiamen,China,metro,Line 4,#DA291C,8,28.9,Qianwu,Jimei Software Park North
+xiamen-L05,Xiamen,China,metro,Line 6,#93328E,17,24.6,Huaqiao University,Jiaojiang Road
+xian-L01,Xi’an,China,metro,Line 1,#0077C8,30,40.8,Xianyang West Raliway,Fangzhicheng
+xian-L02,Xi’an,China,metro,Line 2,#EF3340,25,32.9,Caotan,Changninggong
+xian-L03,Xi’an,China,metro,Line 3,#B688A9,26,36.1,Yuhuazhai,Baoshuiqu
+xian-L04,Xi’an,China,metro,Line 4,#39B09E,29,32.4,Xi'an North,Hangtianxincheng
+xian-L05,Xi’an,China,metro,Line 5,#A6E35F,34,42.5,Chuangxingang,Xi'an East
+xian-L06,Xi’an,China,metro,Line 6,#485CC7,32,36.5,Fangzhicheng,Xi'an South
+xian-L07,Xi’an,China,metro,Line 8,#E6B10B,37,47.3,East Dengjiapo,East Dengjiapo
+xian-L08,Xi’an,China,metro,Line 9,#FF9E1B,15,23.5,Fangzhicheng,Qinling West
+xian-L09,Xi’an,China,metro,Line 10,#009F4D,17,31.6,Jingshangcun,Zhaohuiguangchang
+xian-L10,Xi’an,China,metro,Line 14,#00C1D5,18,37.7,Heshao,Airport West
+xian-L11,Xi’an,China,metro,Line 15,#E06287,13,18.9,Xiliu,Dongzhaoyu
+xian-L12,Xi’an,China,metro,Line 16,#EA8464,9,13.4,Qinchuangyuanzhongxin,Shijingli
+xian-L13,Xi’an,China,metro,Xi'an Gaoxin Sky Shuttle Line,#00a5ff,18,16.4,Yuhuazhai,Hengye Avenue
+xuzhou-L01,Xuzhou,China,metro,Line 1,#a23337,18,20.3,Luwo,Xuzhoudong
+xuzhou-L02,Xuzhou,China,metro,Line 2,#EF8200,20,22.9,Keyunbei,Xinchengqudong
+xuzhou-L03,Xuzhou,China,metro,Line 3,#008BD5,22,24.1,Zhenxingdadao,Yinshan
+xuzhou-L04,Xuzhou,China,metro,Line 6,#541f7f,16,20.8,Xuzhou East,Xuzhou Tongshan District Hospital of TCM
+yangon-L01,Yangon,Myanmar,light rail,Circular line,,19,39.5,Pazundaung,Pagoda Road
+yangon-L02,Yangon,Myanmar,light rail,Computer University line,,19,27.1,Computer University,Pagoda Road
+yangon-L03,Yangon,Myanmar,light rail,Eastern University line,,5,17.5,Aung Thu Kha,Mahlwagon
+yangon-L04,Yangon,Myanmar,light rail,Insein - Hlaw Karr line,,5,10.1,Insein,Thar Du Kan
+yangon-L05,Yangon,Myanmar,light rail,Thilawa line,,5,17.5,Aung Thu Kha,Mahlwagon
+yekaterinburg-L01,Yekaterinburg,Russia,metro,Line 1,#1c8c3a,9,12.3,Prospekt Kosmonavtov,Botanicheskaya
+yerevan-L01,Yerevan,Armenia,metro,Line 1,,9,9.6,Garegin Nzhdeh Square,Barekamutyun
+yinchuan-L01,Yinchuan,China,monorail,Yinchuan Flower Expo Park Monorail,,8,4.5,Four Seasons Exploer,Flower-Garden North Entrance
+yokohama-L01,Yokohama,Japan,metro,Blue Line,#005ba5,32,37.9,Azamino,Shonandai
+yokohama-L02,Yokohama,Japan,metro,Enoshima Electric Railway,,15,9.4,Kamakura,Fujisawa
+yokohama-L03,Yokohama,Japan,metro,Kanazawa Seaside Line,#004EA2,14,9.7,Kanazawa-Hakkei,Shin-Sugita
+yokohama-L04,Yokohama,Japan,metro,Shonan Monorail Enoshima Line,#FF0000,8,6.2,Ōfuna,Shonan-Enoshima
+yokohama-L05,Yokohama,Japan,metro,Yokohama Minatomirai Line,#C61094,6,3.8,Yokohama,Motomachi-chukagai
+zhengzhou-L01,Zhengzhou,China,metro,Line 1,#E60012,30,38.3,Henan University of Technology,New Campus of Henan University
+zhengzhou-L02,Zhengzhou,China,metro,Line 2,#FFF100,22,30.0,Jiahe,Nansihuan
+zhengzhou-L03,Zhengzhou,China,metro,Line 3,#F39939,25,30.0,Henan Sports Center,Binhe Xincheng Nan
+zhengzhou-L04,Zhengzhou,China,metro,Line 4,#00A0E9,26,27.9,Laoyachen,Langzhuang
+zhengzhou-L05,Zhengzhou,China,metro,Line 5,,32,38.9,Yueji Gongyuan,Yueji Gongyuan
+zhengzhou-L06,Zhengzhou,China,metro,Line 6,#920783,28,41.1,Qinghuafuzhong,Jiayu
+zhengzhou-L07,Zhengzhou,China,metro,Line 7,#D6A053,20,26.0,Nangangliu,Dongzhao
+zhengzhou-L08,Zhengzhou,China,metro,Line 8,#E5E289,28,49.0,Lumiao,Tianjianhu
+zhengzhou-L09,Zhengzhou,China,metro,Line 9,#A2AE73,17,36.0,Gangquhuizhan,Nansihuan
+zhengzhou-L10,Zhengzhou,China,metro,Line 10,#BE6254,12,20.9,ZHENGZHOUXI,Zhengzhou
+zhengzhou-L11,Zhengzhou,China,metro,Line 12,#1A60A5,11,15.9,Longzihu Dong,Lianghu
+zhengzhou-L12,Zhengzhou,China,metro,Zhengxu Line,#0B4355,26,64.3,Chang'an Lu Bei,Xuchangdong
+zhengzhou-L13,Zhengzhou,China,metro,Zhengzhou Metro Line 14,#B289BC,5,5.0,Tielu,Lianhu
+ziyang-L01,Ziyang,China,metro,Line 18,#006272,3,50.9,Tianfu International Airport North,South
+ziyang-L02,Ziyang,China,metro,Chengdu Intercity Railway Line,#9D9D9E,6,35.7,Ziyang North,Futian
+zurich-L01,Zürich,Switzerland,light rail,S18,#EB3C2E,20,15.6,Bahnhof Stadelhofen,Esslingen

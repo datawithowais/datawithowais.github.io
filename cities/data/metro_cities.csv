@@ -1,0 +1,291 @@
+﻿city_id,city,country,system_type,network_name,lines,stations,interchange_stations,median_station_spacing_km,longest_station_gap_km,map_url
+abuja,Abuja,Nigeria,light rail,Abuja Rail Mass Transit,2,12,1,2.28,7.95,https://datawithowais.github.io/cities/abuja/
+adana,Adana,Turkey,metro,Adana Metrosu,1,9,0,1.11,4.35,https://datawithowais.github.io/cities/adana/
+addis-ababa,Addis Ababa,Ethiopia,light rail,Addis Ababa Light Rail,2,39,5,0.75,1.91,https://datawithowais.github.io/cities/addis-ababa/
+ahmedabad,Ahmedabad,India,metro,Ahmedabad Metro,4,53,3,1.09,2.50,https://datawithowais.github.io/cities/ahmedabad/
+algiers,Algiers,Algeria,metro,Métro d'Alger,1,19,0,0.85,1.20,https://datawithowais.github.io/cities/algiers/
+almaty,Almaty,Kazakhstan,metro,Almaty Metro,1,12,0,1.20,2.34,https://datawithowais.github.io/cities/almaty/
+altea,Altea,Spain,light rail,TRAM Metropolità d'Alacant,1,17,0,1.80,8.13,https://datawithowais.github.io/cities/altea/
+amsterdam,Amsterdam,Netherlands,metro,Stadsvervoer Amsterdam,5,39,27,0.88,2.02,https://datawithowais.github.io/cities/amsterdam/
+ankara,Ankara,Turkey,metro,Ankara Metrosu,9,54,44,1.14,2.69,https://datawithowais.github.io/cities/ankara/
+arhus,Århus,Denmark,light rail,Midttrafik,2,51,4,1.22,11.43,https://datawithowais.github.io/cities/arhus/
+astana,Astana,Kazakhstan,light rail,Astana LRT,2,18,18,1.09,2.58,https://datawithowais.github.io/cities/astana/
+athens,Athens,Greece,metro,Athens Metro,3,66,5,1.00,8.32,https://datawithowais.github.io/cities/athens/
+atlanta,Atlanta,United States,metro,MARTA and ATL SkyTrain,6,48,22,1.33,7.01,https://datawithowais.github.io/cities/atlanta/
+baku,Baku,Azerbaijan,metro,Bakı Metropoliteni,3,24,1,1.47,2.35,https://datawithowais.github.io/cities/baku/
+baltimore,Baltimore,United States,metro,Baltimore Light RailLink and Baltimore Metro SubwayLink,2,48,1,1.04,6.10,https://datawithowais.github.io/cities/baltimore/
+bangkok,Bangkok,Thailand,metro,Metropolitan Rapid Transit and BTS Skytrain,7,162,8,1.12,2.87,https://datawithowais.github.io/cities/bangkok/
+barcelona,Barcelona,Spain,metro,Metro de Barcelona,13,159,30,0.71,2.33,https://datawithowais.github.io/cities/barcelona/
+bari,Bari,Italy,light rail,Bari,1,8,0,1.24,5.92,https://datawithowais.github.io/cities/bari/
+beau-bassin-rose-hill,Beau Bassin-Rose Hill,Mauritius,light rail,,1,22,0,1.13,4.27,https://datawithowais.github.io/cities/beau-bassin-rose-hill/
+beijing,Beijing,China,metro,Beijing Subway,31,425,129,1.37,24.89,https://datawithowais.github.io/cities/beijing/
+belo-horizonte,Belo Horizonte,Brazil,metro,Metrô de Belo Horizonte,1,21,0,1.31,2.07,https://datawithowais.github.io/cities/belo-horizonte/
+bengaluru,Bengaluru,India,metro,Namma Metro,4,88,3,1.05,2.04,https://datawithowais.github.io/cities/bengaluru/
+bergen,Bergen,Norway,light rail,Skyss,3,33,7,0.69,3.08,https://datawithowais.github.io/cities/bergen/
+berlin,Berlin,Germany,metro,Verkehrsverbund Berlin-Brandenburg,23,310,116,0.97,8.02,https://datawithowais.github.io/cities/berlin/
+bhopal,Bhopal,India,metro,Bhoj Metro,1,8,0,0.80,0.90,https://datawithowais.github.io/cities/bhopal/
+bielefeld,Bielefeld,Germany,metro,WestfalenTarif,4,63,4,0.51,1.11,https://datawithowais.github.io/cities/bielefeld/
+bilbao,Bilbao,Spain,metro,Metro Bilbao,3,48,12,0.80,2.65,https://datawithowais.github.io/cities/bilbao/
+bochum,Bochum,Germany,metro,VRR,1,22,0,0.64,1.17,https://datawithowais.github.io/cities/bochum/
+boston,Boston,United States,metro,MBTA,5,119,7,0.66,5.28,https://datawithowais.github.io/cities/boston/
+brasilia,Brasília,Brazil,metro,Metrô-DF,2,27,14,1.21,3.77,https://datawithowais.github.io/cities/brasilia/
+brescia,Brescia,Italy,metro,Metropolitana di Brescia,1,17,0,0.77,1.25,https://datawithowais.github.io/cities/brescia/
+brussels,Brussels,Belgium,metro,IBXL,4,60,28,0.59,1.17,https://datawithowais.github.io/cities/brussels/
+bucharest,Bucharest,Romania,metro,Metrorex,5,63,7,1.19,1.86,https://datawithowais.github.io/cities/bucharest/
+budapest,Budapest,Hungary,metro,BHÉV and Budapesti metró,10,122,12,0.91,4.92,https://datawithowais.github.io/cities/budapest/
+buenos-aires,Buenos Aires,Argentina,metro,Subte de Buenos Aires and Mitre,7,100,2,0.68,2.17,https://datawithowais.github.io/cities/buenos-aires/
+buffalo,Buffalo,United States,light rail,NFTA,1,14,0,0.70,1.74,https://datawithowais.github.io/cities/buffalo/
+bursa,Bursa,Turkey,metro,BursaRay,2,40,13,0.94,1.81,https://datawithowais.github.io/cities/bursa/
+busan,Busan,South Korea,metro,Busan Metro,5,127,8,0.93,3.09,https://datawithowais.github.io/cities/busan/
+cagliari,Cagliari,Italy,light rail,Cagliari,2,13,1,0.64,4.12,https://datawithowais.github.io/cities/cagliari/
+cairo,Cairo,Egypt,metro,,5,111,5,1.15,3.70,https://datawithowais.github.io/cities/cairo/
+calgary,Calgary,Canada,light rail,CTrain,2,45,8,1.13,3.81,https://datawithowais.github.io/cities/calgary/
+canberra,Canberra,Australia,light rail,Canberra Metro,1,14,0,0.78,1.41,https://datawithowais.github.io/cities/canberra/
+caracas,Caracas,Venezuela,metro,Metro de Caracas and Metro de Los Teques,6,53,14,0.97,7.23,https://datawithowais.github.io/cities/caracas/
+catania,Catania,Italy,metro,Metropolitana di Catania,1,12,0,0.68,0.99,https://datawithowais.github.io/cities/catania/
+changchun,Changchun,China,metro,Changchun Rail Transit,8,147,25,1.12,2.43,https://datawithowais.github.io/cities/changchun/
+changsha,Changsha,China,metro,Changsha Metro,8,160,19,1.20,9.10,https://datawithowais.github.io/cities/changsha/
+changzhou,Changzhou,China,metro,Changzhou Metro,2,43,1,1.14,2.16,https://datawithowais.github.io/cities/changzhou/
+charleroi,Charleroi,Belgium,light rail,TECC,4,48,24,0.54,1.64,https://datawithowais.github.io/cities/charleroi/
+charlotte,Charlotte,United States,light rail,LYNX,1,26,0,1.25,2.07,https://datawithowais.github.io/cities/charlotte/
+chemnitz,Chemnitz,Germany,light rail,Verkehrsverbund Mittelsachsen,4,63,24,1.33,5.73,https://datawithowais.github.io/cities/chemnitz/
+chengdu,Chengdu,China,metro,Chengdu Metro,16,354,81,1.22,18.18,https://datawithowais.github.io/cities/chengdu/
+chennai,Chennai,India,metro,Chennai Metro,5,72,19,1.11,17.16,https://datawithowais.github.io/cities/chennai/
+chiba,Chiba,Japan,monorail,,2,24,0,0.78,1.29,https://datawithowais.github.io/cities/chiba/
+chicago,Chicago,United States,metro,CTA and ATS,9,145,24,0.88,6.27,https://datawithowais.github.io/cities/chicago/
+chongqing,Chongqing,China,metro,Chongqing Rail Transit and Chongqing Skyshuttle,15,300,58,1.46,10.39,https://datawithowais.github.io/cities/chongqing/
+chuzhou,Chuzhou,China,metro,,1,10,0,3.11,9.57,https://datawithowais.github.io/cities/chuzhou/
+cleveland,Cleveland,United States,metro,RTA,3,49,13,0.62,2.84,https://datawithowais.github.io/cities/cleveland/
+cochabamba,Cochabamba,Bolivia,light rail,Mi Tren,3,36,4,1.01,1.83,https://datawithowais.github.io/cities/cochabamba/
+copenhagen,Copenhagen,Denmark,metro,Takst Sjælland and Movia,13,153,56,1.18,10.85,https://datawithowais.github.io/cities/copenhagen/
+daegu,Daegu,South Korea,metro,Daegu Metropolitan Subway and Daegu Metro,3,91,3,0.88,5.65,https://datawithowais.github.io/cities/daegu/
+daejeon,Daejeon,South Korea,metro,Daejeon Metro,1,22,0,0.88,1.52,https://datawithowais.github.io/cities/daejeon/
+dalian,Dalian,China,metro,Dalian Metro,6,104,3,1.36,9.28,https://datawithowais.github.io/cities/dalian/
+dallas,Dallas,United States,light rail,DART,4,65,27,1.86,6.83,https://datawithowais.github.io/cities/dallas/
+delhi,Delhi,India,metro,Delhi Metro and Noida Metro,14,295,34,1.23,8.36,https://datawithowais.github.io/cities/delhi/
+denver,Denver,United States,light rail,RTD,6,57,28,1.50,4.17,https://datawithowais.github.io/cities/denver/
+dhaka,Dhaka,Bangladesh,metro,Dhaka Metro Rail,1,16,0,1.11,2.19,https://datawithowais.github.io/cities/dhaka/
+doha,Doha,Qatar,metro,Doha Metro,3,37,2,1.60,7.90,https://datawithowais.github.io/cities/doha/
+dongguan,Dongguan,China,metro,Dongguan Rail Transit,5,54,14,1.75,4.83,https://datawithowais.github.io/cities/dongguan/
+douglas,Douglas,Isle of Man,light rail,Isle of Man Public Transport,2,61,1,0.40,4.35,https://datawithowais.github.io/cities/douglas/
+dubai,Dubai,United Arab Emirates,metro,Dubai Metro,4,56,25,1.25,5.04,https://datawithowais.github.io/cities/dubai/
+dusseldorf,Düsseldorf,Germany,metro,Verkehrsverbund Rhein-Ruhr and VRR,13,169,71,0.56,3.24,https://datawithowais.github.io/cities/dusseldorf/
+edmonton,Edmonton,Canada,light rail,Edmonton Transit Service,3,29,7,1.07,3.12,https://datawithowais.github.io/cities/edmonton/
+essen,Essen,Germany,metro,VRR,3,43,11,0.61,0.99,https://datawithowais.github.io/cities/essen/
+fortaleza,Fortaleza,Brazil,metro,Metrofor,3,40,1,1.22,3.76,https://datawithowais.github.io/cities/fortaleza/
+frankfurt-am-main,Frankfurt am Main,Germany,metro,Rhein-Main-Verkehrsverbund and Fraport,11,91,41,0.61,2.62,https://datawithowais.github.io/cities/frankfurt-am-main/
+fukui-shi,Fukui-shi,Japan,light rail,,1,19,0,0.96,2.19,https://datawithowais.github.io/cities/fukui-shi/
+fukuoka,Fukuoka,Japan,metro,,3,36,2,0.81,1.77,https://datawithowais.github.io/cities/fukuoka/
+fuzhou,Fuzhou,China,metro,Fuzhou Metro,6,104,15,1.25,11.83,https://datawithowais.github.io/cities/fuzhou/
+genoa,Genoa,Italy,metro,AMT Genova and Metropolitana di Genova,2,16,1,0.44,2.03,https://datawithowais.github.io/cities/genoa/
+glasgow,Glasgow,United Kingdom,metro,Strathclyde Partnership for Transport,2,15,15,0.67,0.90,https://datawithowais.github.io/cities/glasgow/
+gold-coast,Gold Coast,Australia,light rail,Translink,1,27,0,0.82,2.99,https://datawithowais.github.io/cities/gold-coast/
+granada,Granada,Spain,light rail,Metro de Granada,1,26,0,0.54,1.18,https://datawithowais.github.io/cities/granada/
+guadalajara,Guadalajara,Mexico,metro,Mi Tren,4,55,1,0.97,3.94,https://datawithowais.github.io/cities/guadalajara/
+guangzhou,Guangzhou,China,metro,Guangzhou Metro and Foshan Metro,25,408,82,1.40,23.96,https://datawithowais.github.io/cities/guangzhou/
+guiyang,Guiyang,China,metro,,4,93,6,1.27,5.68,https://datawithowais.github.io/cities/guiyang/
+gwangju,Gwangju,South Korea,metro,Gwangju Metro,2,55,1,0.83,2.70,https://datawithowais.github.io/cities/gwangju/
+hamburg,Hamburg,Germany,metro,Hamburger Verkehrsverbund,8,155,40,1.20,6.67,https://datawithowais.github.io/cities/hamburg/
+hamhung,Hamhŭng,North Korea,light rail,,1,9,0,2.17,2.62,https://datawithowais.github.io/cities/hamhung/
+hangu,Hangu,China,metro,Tianjin Metro,1,10,0,2.21,3.99,https://datawithowais.github.io/cities/hangu/
+hangzhou,Hangzhou,China,metro,Hangzhou Metro,14,283,48,1.42,23.10,https://datawithowais.github.io/cities/hangzhou/
+hannover,Hannover,Germany,light rail,Großraum-Verkehr Hannover,15,194,91,0.56,1.30,https://datawithowais.github.io/cities/hannover/
+hanoi,Hanoi,Vietnam,metro,Hanoi Metro,2,20,0,1.11,1.48,https://datawithowais.github.io/cities/hanoi/
+harbin,Harbin,China,metro,,3,73,5,1.00,3.35,https://datawithowais.github.io/cities/harbin/
+hefei,Hefei,China,metro,Hefei Metro,9,204,24,1.16,11.24,https://datawithowais.github.io/cities/hefei/
+heilbronn,Heilbronn,Germany,light rail,Heilbronner Hohenloher Haller Nahverkehr,3,60,14,1.33,6.58,https://datawithowais.github.io/cities/heilbronn/
+helsinki,Helsinki,Finland,metro,HSL,3,61,16,0.86,2.11,https://datawithowais.github.io/cities/helsinki/
+hiroshima,Hiroshima,Japan,metro,,2,25,0,0.79,1.61,https://datawithowais.github.io/cities/hiroshima/
+ho-chi-minh-city,Ho Chi Minh City,Vietnam,metro,Ho Chi Minh City Metro,2,14,14,1.46,2.34,https://datawithowais.github.io/cities/ho-chi-minh-city/
+hohhot,Hohhot,China,metro,Hohhot Metro,2,43,1,1.15,2.06,https://datawithowais.github.io/cities/hohhot/
+hong-kong,Hong Kong,Hong Kong,metro,MTR,10,100,20,1.07,18.20,https://datawithowais.github.io/cities/hong-kong/
+honolulu,Honolulu,United States,metro,City and County of Honolulu,1,13,0,2.05,3.64,https://datawithowais.github.io/cities/honolulu/
+houston,Houston,United States,light rail,Metro and IAH,4,45,5,0.72,1.91,https://datawithowais.github.io/cities/houston/
+hyderabad,Hyderabad,India,metro,Hyderabad Metro,3,57,3,1.05,1.70,https://datawithowais.github.io/cities/hyderabad/
+indore,Indore,India,metro,Indore Metro,1,17,0,1.02,1.78,https://datawithowais.github.io/cities/indore/
+isfahan,Isfahan,Iran,metro,,1,20,0,1.00,1.68,https://datawithowais.github.io/cities/isfahan/
+istanbul,Istanbul,Turkey,metro,İstanbul Metrosu,12,165,19,1.16,9.62,https://datawithowais.github.io/cities/istanbul/
+izmir,İzmir,Turkey,metro,İzmir Metro,1,24,0,1.01,1.48,https://datawithowais.github.io/cities/izmir/
+jacksonville,Jacksonville,United States,monorail,JTA,2,8,3,0.43,1.06,https://datawithowais.github.io/cities/jacksonville/
+jaipur,Jaipur,India,metro,Jaipur Metro,1,11,0,1.03,1.42,https://datawithowais.github.io/cities/jaipur/
+jakarta,Jakarta,Indonesia,metro,Jabodebek LRT and MRT Jakarta,4,42,8,1.27,5.63,https://datawithowais.github.io/cities/jakarta/
+jerusalem,Jerusalem,Israel,light rail,Jerusalem,3,58,15,0.49,6.67,https://datawithowais.github.io/cities/jerusalem/
+jinan,Jinan,China,metro,,8,130,41,1.29,3.84,https://datawithowais.github.io/cities/jinan/
+jinhua,Jinhua,China,metro,,2,27,1,2.43,8.91,https://datawithowais.github.io/cities/jinhua/
+joao-pessoa,João Pessoa,Brazil,light rail,CBTU,1,13,0,2.02,4.32,https://datawithowais.github.io/cities/joao-pessoa/
+juazeiro-do-norte,Juazeiro do Norte,Brazil,light rail,VLT do Cariri,1,9,0,1.55,1.95,https://datawithowais.github.io/cities/juazeiro-do-norte/
+kanayannur,Kanayannur,India,metro,Kochi Metro,1,25,0,1.05,2.03,https://datawithowais.github.io/cities/kanayannur/
+kanpur,Kanpur,India,metro,Kanpur Metro,1,14,0,0.91,1.92,https://datawithowais.github.io/cities/kanpur/
+kaohsiung,Kaohsiung,Taiwan,metro,Kaohsiung Metro,3,75,2,0.73,2.38,https://datawithowais.github.io/cities/kaohsiung/
+karlsruhe,Karlsruhe,Germany,light rail,Karlsruher Verkehrsverbund,11,236,115,0.85,6.14,https://datawithowais.github.io/cities/karlsruhe/
+kazan,Kazan,Russia,metro,,1,11,0,1.56,2.43,https://datawithowais.github.io/cities/kazan/
+kharkiv,Kharkiv,Ukraine,metro,,4,30,13,1.40,2.39,https://datawithowais.github.io/cities/kharkiv/
+kitakyushu,Kitakyushu,Japan,light rail,,2,34,0,0.76,1.29,https://datawithowais.github.io/cities/kitakyushu/
+kitchener,Kitchener,Canada,light rail,Ion,1,19,0,0.79,1.77,https://datawithowais.github.io/cities/kitchener/
+kobe,Kobe,Japan,metro,,2,26,1,1.10,6.67,https://datawithowais.github.io/cities/kobe/
+kolkata,Kolkata,India,metro,Kolkata Metro,5,55,2,1.14,2.17,https://datawithowais.github.io/cities/kolkata/
+kosice,Košice,Slovakia,light rail,MHD Košice,7,48,21,0.42,7.76,https://datawithowais.github.io/cities/kosice/
+kryvyy-rih,Kryvyy Rih,Ukraine,light rail,,4,31,12,0.59,3.23,https://datawithowais.github.io/cities/kryvyy-rih/
+kuala-lumpur,Kuala Lumpur,Malaysia,metro,Rapid KL and RapidRail,7,154,21,1.26,4.96,https://datawithowais.github.io/cities/kuala-lumpur/
+kunming,Kunming,China,metro,Kunming Metro,6,104,11,1.21,9.10,https://datawithowais.github.io/cities/kunming/
+kyiv,Kyiv,Ukraine,metro,,8,96,24,1.04,3.29,https://datawithowais.github.io/cities/kyiv/
+kyoto,Kyoto,Japan,metro,Kyoto Municipal Subway,2,31,1,0.98,1.63,https://datawithowais.github.io/cities/kyoto/
+la-plata,La Plata,Argentina,light rail,Roca,1,11,0,1.15,2.82,https://datawithowais.github.io/cities/la-plata/
+lanzhou,Lanzhou,China,metro,,2,26,2,1.12,2.38,https://datawithowais.github.io/cities/lanzhou/
+las-vegas,Las Vegas,United States,light rail,Las Vegas Monorail and Mandalay Bay Tram,2,11,0,0.43,1.74,https://datawithowais.github.io/cities/las-vegas/
+lausanne,Lausanne,Switzerland,metro,Mobilis,2,29,1,0.41,0.99,https://datawithowais.github.io/cities/lausanne/
+lille,Lille,France,metro,Ilévia,2,60,2,0.67,1.17,https://datawithowais.github.io/cities/lille/
+lima,Lima,Peru,metro,Metro de Lima y Callao,2,31,0,1.24,1.86,https://datawithowais.github.io/cities/lima/
+lisbon,Lisbon,Portugal,metro,Metropolitano de Lisboa and Metropolitano Sul do Tejo,7,69,21,0.66,1.44,https://datawithowais.github.io/cities/lisbon/
+liuzhou,Liuzhou,China,monorail,,2,45,1,1.33,26.64,https://datawithowais.github.io/cities/liuzhou/
+london,London,United Kingdom,metro,London Underground and Docklands Light Railway,12,312,80,1.01,7.16,https://datawithowais.github.io/cities/london/
+los-angeles,Los Angeles,United States,metro,Metro Rail,6,109,13,1.54,6.55,https://datawithowais.github.io/cities/los-angeles/
+lucknow,Lucknow,India,metro,Lucknow Metro,1,21,0,0.89,2.07,https://datawithowais.github.io/cities/lucknow/
+luoyang,Luoyang,China,metro,Luoyang Subway,2,33,1,1.19,2.47,https://datawithowais.github.io/cities/luoyang/
+lusail,Lusail,Qatar,light rail,Lusail Tram and Lusail LRT,4,26,18,0.58,1.64,https://datawithowais.github.io/cities/lusail/
+lyon,Lyon,France,metro,TCL and Rhônexpress,5,45,5,0.76,8.55,https://datawithowais.github.io/cities/lyon/
+macau,Macau,Macao,light rail,Macao Light Rapid Transit,1,13,0,0.63,3.10,https://datawithowais.github.io/cities/macau/
+maceio,Maceió,Brazil,light rail,VLT,2,15,0,1.43,5.46,https://datawithowais.github.io/cities/maceio/
+madrid,Madrid,Spain,metro,Metro de Madrid and Metro Ligero de Madrid,15,276,40,0.75,5.55,https://datawithowais.github.io/cities/madrid/
+makkah,Makkah,Saudi Arabia,metro,,1,9,0,1.05,5.77,https://datawithowais.github.io/cities/makkah/
+malaga,Málaga,Spain,light rail,,2,19,2,0.59,0.93,https://datawithowais.github.io/cities/malaga/
+marseille,Marseille,France,metro,RTM,2,29,2,0.69,1.02,https://datawithowais.github.io/cities/marseille/
+mashhad,Mashhad,Iran,metro,,3,38,3,0.99,2.26,https://datawithowais.github.io/cities/mashhad/
+medellin,Medellín,Colombia,metro,Metro de Medellín,2,28,1,1.15,2.05,https://datawithowais.github.io/cities/medellin/
+mendoza,Mendoza,Argentina,light rail,MendoTRAN,4,31,31,0.74,0.98,https://datawithowais.github.io/cities/mendoza/
+mexico-city,Mexico City,Mexico,metro,STC Metro and STE Tren Ligero,13,183,27,0.99,2.35,https://datawithowais.github.io/cities/mexico-city/
+miami,Miami,United States,metro,MDT,5,42,22,0.52,3.27,https://datawithowais.github.io/cities/miami/
+milan,Milan,Italy,metro,STIBM,5,125,9,0.67,3.35,https://datawithowais.github.io/cities/milan/
+minneapolis,Minneapolis,United States,light rail,Metro Transit,2,37,5,0.80,1.78,https://datawithowais.github.io/cities/minneapolis/
+minsk,Minsk,Belarus,metro,,3,36,0,1.20,2.06,https://datawithowais.github.io/cities/minsk/
+monterrey,Monterrey,Mexico,metro,Metrorrey,3,39,2,0.98,1.80,https://datawithowais.github.io/cities/monterrey/
+montreal,Montréal,Canada,metro,REM and Montreal Metro,7,89,27,0.88,7.89,https://datawithowais.github.io/cities/montreal/
+moscow,Moscow,Russia,metro,Moscow Metro,17,242,34,1.67,5.23,https://datawithowais.github.io/cities/moscow/
+mulhouse,Mulhouse,France,light rail,TER Grand Est,1,18,0,0.67,4.58,https://datawithowais.github.io/cities/mulhouse/
+mumbai,Mumbai,India,metro,Mumbai Metro and MMMOCL,8,124,1,1.03,1.91,https://datawithowais.github.io/cities/mumbai/
+munich,Munich,Germany,metro,Münchner Verkehrs- und Tarifverbund and Münchner VerkehrsVerbund,8,96,41,0.82,4.07,https://datawithowais.github.io/cities/munich/
+nagoya,Nagoya,Japan,metro,Nagoya Municipal Subway,6,96,13,0.98,1.54,https://datawithowais.github.io/cities/nagoya/
+nagpur,Nagpur,India,metro,Nagpur Metro,2,37,1,0.88,2.02,https://datawithowais.github.io/cities/nagpur/
+naha,Naha,Japan,monorail,,1,19,0,0.86,1.67,https://datawithowais.github.io/cities/naha/
+nanchang,Nanchang,China,metro,Nanchang Metro,4,103,9,1.18,6.46,https://datawithowais.github.io/cities/nanchang/
+nanjing,Nanjing,China,metro,Nanjing Metro,18,264,46,1.45,23.94,https://datawithowais.github.io/cities/nanjing/
+nanning,Nanning,China,metro,Nanning Rail Transit,5,95,11,1.16,2.75,https://datawithowais.github.io/cities/nanning/
+nantes,Nantes,France,light rail,TER Pays de la Loire,2,18,1,3.84,12.61,https://datawithowais.github.io/cities/nantes/
+nantong,Nantong,China,metro,,2,43,2,1.25,2.82,https://datawithowais.github.io/cities/nantong/
+naples,Naples,Italy,metro,Circumvesuviana and Metropolitana di Napoli,8,123,28,1.16,5.80,https://datawithowais.github.io/cities/naples/
+natal,Natal,Brazil,light rail,CBTU Natal,2,26,2,2.27,9.15,https://datawithowais.github.io/cities/natal/
+new-york,New York,United States,metro,NYC Subway and PATH,35,484,283,0.73,7.87,https://datawithowais.github.io/cities/new-york/
+newcastle-upon-tyne,Newcastle upon Tyne,United Kingdom,light rail,Tyne and Wear Metro,2,60,12,1.10,3.68,https://datawithowais.github.io/cities/newcastle-upon-tyne/
+ningbo,Ningbo,China,metro,,9,179,30,1.30,13.65,https://datawithowais.github.io/cities/ningbo/
+nizhniy-novgorod,Nizhniy Novgorod,Russia,metro,,2,15,1,1.28,3.00,https://datawithowais.github.io/cities/nizhniy-novgorod/
+norfolk,Norfolk,United States,light rail,HRT,1,11,0,0.91,2.06,https://datawithowais.github.io/cities/norfolk/
+novosibirsk,Novosibirsk,Russia,metro,,2,14,0,1.19,1.75,https://datawithowais.github.io/cities/novosibirsk/
+nuremberg,Nuremberg,Germany,metro,Verkehrsverbund Großraum Nürnberg,3,49,6,0.67,2.19,https://datawithowais.github.io/cities/nuremberg/
+osaka,Osaka,Japan,metro,Osaka Metro,12,134,25,1.08,5.43,https://datawithowais.github.io/cities/osaka/
+oslo,Oslo,Norway,metro,Ruter,5,95,39,0.76,2.02,https://datawithowais.github.io/cities/oslo/
+ottawa,Ottawa,Canada,light rail,O-Train,3,26,2,0.98,4.70,https://datawithowais.github.io/cities/ottawa/
+palembang,Palembang,Indonesia,light rail,LRT Palembang,1,14,0,1.48,2.89,https://datawithowais.github.io/cities/palembang/
+palma,Palma,Spain,light rail,Metro de Palma,2,18,2,0.77,1.90,https://datawithowais.github.io/cities/palma/
+panama-city,Panama City,Panama,metro,Metro de Panamá,3,32,2,1.14,2.19,https://datawithowais.github.io/cities/panama-city/
+panevezys,Panevėžys,Lithuania,light rail,,1,13,0,5.10,12.30,https://datawithowais.github.io/cities/panevezys/
+paris,Paris,France,metro,Métro de Paris and CDGVAL,20,345,61,0.54,5.16,https://datawithowais.github.io/cities/paris/
+philadelphia,Philadelphia,United States,metro,SEPTA and NJ Transit,6,107,8,0.88,7.09,https://datawithowais.github.io/cities/philadelphia/
+phoenix,Phoenix,United States,light rail,Valley Metro Rail and Valley Metro,2,57,0,0.99,2.82,https://datawithowais.github.io/cities/phoenix/
+pittsburgh,Pittsburgh,United States,light rail,Pittsburgh Regional Transit,3,51,24,0.57,1.80,https://datawithowais.github.io/cities/pittsburgh/
+poprad,Poprad,Slovakia,light rail,Tatranské elektrické železnice,2,20,1,1.26,3.61,https://datawithowais.github.io/cities/poprad/
+portland,Portland,United States,light rail,Metropolitan Area Express,5,93,33,0.80,5.00,https://datawithowais.github.io/cities/portland/
+porto,Porto,Portugal,light rail,Metropolitano do Porto,6,85,28,0.67,2.03,https://datawithowais.github.io/cities/porto/
+porto-alegre,Porto Alegre,Brazil,metro,Trensurb,1,22,0,1.84,4.10,https://datawithowais.github.io/cities/porto-alegre/
+potenza,Potenza,Italy,light rail,FAL,1,13,0,1.04,7.80,https://datawithowais.github.io/cities/potenza/
+prague,Prague,Czechia,metro,Pražské metro,3,57,3,1.06,2.17,https://datawithowais.github.io/cities/prague/
+pune,Pune,India,metro,Pune Metro,3,46,1,0.96,3.42,https://datawithowais.github.io/cities/pune/
+pyongyang,Pyongyang,North Korea,metro,,2,18,0,1.23,4.45,https://datawithowais.github.io/cities/pyongyang/
+qingdao,Qingdao,China,metro,Qingdao Metro,9,185,22,1.32,32.90,https://datawithowais.github.io/cities/qingdao/
+quezon-city,Quezon City,Philippines,metro,Manila LRT and Manila MRT,3,51,1,1.08,2.29,https://datawithowais.github.io/cities/quezon-city/
+quito,Quito,Ecuador,metro,Metro de Quito,1,15,0,1.31,2.27,https://datawithowais.github.io/cities/quito/
+recife,Recife,Brazil,metro,Metrô do Recife,6,36,17,1.30,6.39,https://datawithowais.github.io/cities/recife/
+rennes,Rennes,France,metro,FR:STAR,2,28,2,0.72,1.11,https://datawithowais.github.io/cities/rennes/
+rio-de-janeiro,Rio de Janeiro,Brazil,metro,Metrô Rio and Estrada de Ferro do Corcovado,4,46,11,1.12,5.92,https://datawithowais.github.io/cities/rio-de-janeiro/
+riyadh,Riyadh,Saudi Arabia,metro,Riyadh Metro,6,82,10,1.34,8.96,https://datawithowais.github.io/cities/riyadh/
+rome,Rome,Italy,metro,ATAC and COTRAL,5,100,6,0.83,3.96,https://datawithowais.github.io/cities/rome/
+rotterdam,Rotterdam,Netherlands,metro,Rail Rotterdam,5,71,32,1.10,8.29,https://datawithowais.github.io/cities/rotterdam/
+saarbrucken,Saarbrücken,Germany,light rail,saarVV,1,43,0,0.61,2.76,https://datawithowais.github.io/cities/saarbrucken/
+sacramento,Sacramento,United States,light rail,SacRT,3,53,9,0.98,5.41,https://datawithowais.github.io/cities/sacramento/
+saint-petersburg,Saint Petersburg,Russia,metro,Saint Petersburg Metro,5,71,2,1.80,3.41,https://datawithowais.github.io/cities/saint-petersburg/
+salt-lake-city,Salt Lake City,United States,light rail,TRAX,3,52,14,1.08,3.38,https://datawithowais.github.io/cities/salt-lake-city/
+salvador,Salvador,Brazil,metro,Metrô de Salvador,2,21,1,1.62,2.90,https://datawithowais.github.io/cities/salvador/
+samara,Samara,Russia,metro,,1,10,0,1.18,1.54,https://datawithowais.github.io/cities/samara/
+san-diego,San Diego,United States,light rail,SDMTS,4,63,13,1.31,6.93,https://datawithowais.github.io/cities/san-diego/
+san-fernando,San Fernando,Spain,light rail,,1,21,0,0.65,5.63,https://datawithowais.github.io/cities/san-fernando/
+san-francisco,San Francisco,United States,metro,Muni and BART,12,158,50,0.43,13.02,https://datawithowais.github.io/cities/san-francisco/
+san-jose,San Jose,United States,light rail,VTA,3,59,19,0.96,2.58,https://datawithowais.github.io/cities/san-jose/
+san-juan,San Juan,Puerto Rico,metro,ATI,1,16,0,0.87,2.30,https://datawithowais.github.io/cities/san-juan/
+santiago,Santiago,Chile,metro,Metro de Santiago,7,126,17,0.92,1.99,https://datawithowais.github.io/cities/santiago/
+santo-domingo,Santo Domingo,Dominican Republic,metro,Metro de Santo Domingo,2,38,1,0.82,1.80,https://datawithowais.github.io/cities/santo-domingo/
+santos,Santos,Brazil,light rail,VLT da Baixada Santista,2,23,13,0.72,1.67,https://datawithowais.github.io/cities/santos/
+sanya,Sanya,China,light rail,,1,15,0,0.50,1.01,https://datawithowais.github.io/cities/sanya/
+sao-paulo,São Paulo,Brazil,metro,Metrô de São Paulo and Aeromóvel GRU,9,102,9,1.05,2.27,https://datawithowais.github.io/cities/sao-paulo/
+sapporo,Sapporo,Japan,metro,,3,46,2,1.00,1.75,https://datawithowais.github.io/cities/sapporo/
+sassari,Sassari,Italy,light rail,ARST,2,8,8,0.40,1.55,https://datawithowais.github.io/cities/sassari/
+seattle,Seattle,United States,light rail,Link and SEA Underground,4,45,14,1.58,6.50,https://datawithowais.github.io/cities/seattle/
+sendai,Sendai,Japan,metro,,2,29,1,0.90,1.51,https://datawithowais.github.io/cities/sendai/
+seoul,Seoul,South Korea,metro,Seoul Metropolitan Subway and Seoul Metropolitan Subway System,18,527,73,1.05,9.00,https://datawithowais.github.io/cities/seoul/
+sevilla,Sevilla,Spain,metro,Metro de Sevilla,1,18,0,0.69,1.92,https://datawithowais.github.io/cities/sevilla/
+shanghai,Shanghai,China,metro,Shanghai Metro,18,386,80,1.29,9.18,https://datawithowais.github.io/cities/shanghai/
+shaoxing,Shaoxing,China,metro,Shaoxing Metro,2,41,1,1.39,3.59,https://datawithowais.github.io/cities/shaoxing/
+shenyang,Shenyang,China,metro,Shenyang Metro,7,145,32,1.28,3.13,https://datawithowais.github.io/cities/shenyang/
+shenzhen,Shenzhen,China,metro,Shenzhen Metro and Light Rail,34,436,153,1.04,8.80,https://datawithowais.github.io/cities/shenzhen/
+shijiazhuang,Shijiazhuang,China,metro,Shijiazhuang Metro,3,64,3,1.20,3.47,https://datawithowais.github.io/cities/shijiazhuang/
+shiraz,Shiraz,Iran,metro,,2,26,1,1.05,2.58,https://datawithowais.github.io/cities/shiraz/
+singapore,Singapore,Singapore,metro,Mass Rapid Transit and Singapore Rail,11,212,31,1.02,4.21,https://datawithowais.github.io/cities/singapore/
+sobral,Sobral,Brazil,light rail,Metrô de Sobral,2,12,1,1.04,1.27,https://datawithowais.github.io/cities/sobral/
+sofia,Sofia,Bulgaria,metro,,4,50,13,1.00,2.54,https://datawithowais.github.io/cities/sofia/
+st-louis,St. Louis,United States,light rail,MetroLink,2,39,16,1.37,5.81,https://datawithowais.github.io/cities/st-louis/
+stockholm,Stockholm,Sweden,metro,SL,10,132,43,0.81,4.53,https://datawithowais.github.io/cities/stockholm/
+stuttgart,Stuttgart,Germany,light rail,Verkehrs- und Tarifverbund Stuttgart,15,201,104,0.52,2.88,https://datawithowais.github.io/cities/stuttgart/
+suzhou,Suzhou,China,metro,Suzhou Rail Transit,9,235,51,1.15,4.41,https://datawithowais.github.io/cities/suzhou/
+sydney,Sydney,Australia,metro,Sydney Light Rail and Sydney Metro,5,88,11,0.78,6.19,https://datawithowais.github.io/cities/sydney/
+szeged,Szeged,Hungary,light rail,Szeged,1,21,0,0.37,11.62,https://datawithowais.github.io/cities/szeged/
+tabriz,Tabriz,Iran,metro,,1,18,0,0.88,1.42,https://datawithowais.github.io/cities/tabriz/
+taichung,Taichung,Taiwan,metro,Taichung Mass Rapid Transit,1,18,0,0.91,1.47,https://datawithowais.github.io/cities/taichung/
+taipei,Taipei,Taiwan,metro,Taipei Metro and Taoyuan Metro,10,165,22,1.00,7.85,https://datawithowais.github.io/cities/taipei/
+taiyuan,Taiyuan,China,metro,Taiyuan Metro,2,45,1,1.05,2.81,https://datawithowais.github.io/cities/taiyuan/
+taizhou,Taizhou,China,metro,,1,15,0,2.38,8.09,https://datawithowais.github.io/cities/taizhou/
+tashkent,Tashkent,Uzbekistan,metro,,4,51,0,1.25,3.40,https://datawithowais.github.io/cities/tashkent/
+tbilisi,Tbilisi,Georgia,metro,Tbilisi Metro,2,23,0,1.21,1.91,https://datawithowais.github.io/cities/tbilisi/
+tehran,Tehran,Iran,metro,,6,134,15,1.10,22.90,https://datawithowais.github.io/cities/tehran/
+tel-aviv,Tel Aviv,Israel,light rail,Tel Aviv LRT,1,34,0,0.56,1.70,https://datawithowais.github.io/cities/tel-aviv/
+teresina,Teresina,Brazil,light rail,Metrô de Teresina,1,10,0,1.17,34.79,https://datawithowais.github.io/cities/teresina/
+thessaloniki,Thessaloníki,Greece,metro,Thessaloniki Metro,2,18,11,0.71,1.06,https://datawithowais.github.io/cities/thessaloniki/
+tianjin,Tianjin,China,metro,Tianjin Metro,12,244,38,1.17,8.97,https://datawithowais.github.io/cities/tianjin/
+tianshui,Tianshui,China,light rail,,1,12,0,1.10,1.55,https://datawithowais.github.io/cities/tianshui/
+tokyo,Tokyo,Japan,metro,Tokyo Metro and Toei Subway,25,317,77,0.99,9.55,https://datawithowais.github.io/cities/tokyo/
+toronto,Toronto,Canada,metro,TTC and GTAA,6,113,8,0.72,2.63,https://datawithowais.github.io/cities/toronto/
+toulouse,Toulouse,France,metro,Tisséo,2,37,1,0.68,1.20,https://datawithowais.github.io/cities/toulouse/
+tunis,Tunis,Tunisia,light rail,TGM,7,82,17,0.61,9.07,https://datawithowais.github.io/cities/tunis/
+urumqi,Ürümqi,China,metro,,2,30,1,1.21,2.87,https://datawithowais.github.io/cities/urumqi/
+utrecht,Utrecht,Netherlands,light rail,Utrecht Binnen,3,32,20,0.71,1.90,https://datawithowais.github.io/cities/utrecht/
+valencia,Valencia,Spain,metro,Metrovalencia,6,97,37,1.01,4.12,https://datawithowais.github.io/cities/valencia/
+valencia-ve,Valencia,Venezuela,light rail,Metro de Valencia,1,9,0,0.69,1.18,https://datawithowais.github.io/cities/valencia-ve/
+vancouver,Vancouver,Canada,metro,TransLink,3,54,4,1.31,3.70,https://datawithowais.github.io/cities/vancouver/
+vienna,Vienna,Austria,metro,VOR,6,135,11,0.72,1.78,https://datawithowais.github.io/cities/vienna/
+vista,Vista,United States,light rail,NCTD,1,15,0,2.23,3.60,https://datawithowais.github.io/cities/vista/
+volgograd,Volgograd,Russia,light rail,,2,22,18,0.77,1.69,https://datawithowais.github.io/cities/volgograd/
+warsaw,Warsaw,Poland,metro,ZTM Warszawa,2,38,1,1.07,1.49,https://datawithowais.github.io/cities/warsaw/
+washington,Washington,United States,metro,Washington Metro,6,92,40,1.62,11.36,https://datawithowais.github.io/cities/washington/
+wenzhou,Wenzhou,China,metro,Wenzhou Metro,2,36,2,2.68,7.56,https://datawithowais.github.io/cities/wenzhou/
+wuhan,Wuhan,China,metro,Wuhan Metro,13,297,49,1.40,9.55,https://datawithowais.github.io/cities/wuhan/
+wuhu,Wuhu,China,monorail,,2,35,1,1.17,2.10,https://datawithowais.github.io/cities/wuhu/
+wuppertal,Wuppertal,Germany,monorail,VRR,1,20,0,0.66,0.96,https://datawithowais.github.io/cities/wuppertal/
+wuxi,Wuxi,China,metro,Wuxi Metro,5,94,9,1.27,7.09,https://datawithowais.github.io/cities/wuxi/
+xiamen,Xiamen,China,metro,,5,92,10,1.09,7.81,https://datawithowais.github.io/cities/xiamen/
+xian,Xi’an,China,metro,Xi'an Metro,13,262,39,1.27,4.96,https://datawithowais.github.io/cities/xian/
+xuzhou,Xuzhou,China,metro,Xuzhou Metro,4,71,5,1.13,2.41,https://datawithowais.github.io/cities/xuzhou/
+yangon,Yangon,Myanmar,light rail,MR,5,27,23,1.66,10.86,https://datawithowais.github.io/cities/yangon/
+yekaterinburg,Yekaterinburg,Russia,metro,,1,9,0,1.35,2.28,https://datawithowais.github.io/cities/yekaterinburg/
+yerevan,Yerevan,Armenia,metro,,1,9,0,1.18,1.88,https://datawithowais.github.io/cities/yerevan/
+yinchuan,Yinchuan,China,monorail,,1,8,0,0.62,0.88,https://datawithowais.github.io/cities/yinchuan/
+yokohama,Yokohama,Japan,metro,,5,74,1,0.85,2.22,https://datawithowais.github.io/cities/yokohama/
+zhengzhou,Zhengzhou,China,metro,Zhengzhou Metro,13,231,50,1.41,8.61,https://datawithowais.github.io/cities/zhengzhou/
+ziyang,Ziyang,China,metro,Chengdu Metro,2,9,0,3.44,48.35,https://datawithowais.github.io/cities/ziyang/
+zurich,Zürich,Switzerland,light rail,ZVV,1,20,0,0.72,1.52,https://datawithowais.github.io/cities/zurich/
