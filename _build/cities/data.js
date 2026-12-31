@@ -4,7 +4,8 @@ const un=s=>s.replace(/&#x27;|&#39;/g,"'").replace(/&amp;/g,"&").replace(/&quot;
 const q=v=>{v=v==null?"":String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
 const km=(a,b)=>Math.hypot((a[2]-b[2])*110.57,(a[3]-b[3])*111.32*Math.cos((a[2]+b[2])/2*Math.PI/180));
 const C=[],S=[],L=[],Q=[];const bad=[];
-for(const c of fs.readdirSync(R+"cities").filter(d=>fs.existsSync(R+"cities/"+d+"/map.json")).sort()){
+const LIST=JSON.parse(fs.readFileSync(R+"cities/cities.json","utf8")).map(x=>x[1]);   // only cities in the current list, never an old folder
+for(const c of LIST.filter(d=>fs.existsSync(R+"cities/"+d+"/map.json")).sort()){
  const j=JSON.parse(fs.readFileSync(R+"cities/"+c+"/map.json","utf8")),h=fs.readFileSync(R+"cities/"+c+"/index.html","utf8");
  const t=un((h.match(/This map shows[\s\S]*?<\/p>/)||[""])[0].replace(/<[^>]+>/g,"")).replace(/\s+/g," ").trim();
  const m=t.match(/^This map shows ([\d,]+) (metro|light rail|monorail) lines? and ([\d,]+) stations? in (.+?), ([A-Z][^,.]+?)(?:, run as (.+?))?\.(?: |$)/);
